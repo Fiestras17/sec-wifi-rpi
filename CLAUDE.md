@@ -32,7 +32,7 @@ Nodo de referencia ya montado: **SEC2**. El resto de nodos se replican a partir 
 
 ## Red en estrella + CSI (desde el 19/11) — LEER PRIMERO
 
-- Estado, datos de las pruebas, tareas pendientes (7: `csi_matrix.py`, 8: experimento quieto/movimiento) y guía de despliegue manual en **`INFORME_estrella_CSI.md`** (esta carpeta). Copias: código en `sensado/`, pcaps en `sensado/capturas/` y diagnósticos en `diag_SEC1/` y `diag_SEC2/`.
+- Estado, datos de las pruebas y guía de despliegue manual en **`INFORME_estrella_CSI.md`** (esta carpeta). Copias: código en `sensado/`, pcaps en `sensado/capturas/` y diagnósticos en `diag_SEC1/` y `diag_SEC2/`.
 - **SEC1** = punto de acceso `tfg-star` (Tenda `wtenda` 02:00:00:00:00:01, 10.20.0.1, canal 36/20, driver kilam994 MCU0). **SEC2** = cliente (`wtenda` 02:00:00:00:00:02, 10.20.0.20 por DHCP, driver legacy-mcu1). nexmon_csi en el `wlan0` de los dos.
 - Scripts en `~/sensado/{red,csi}` de cada nodo. **Nada es persistente:** tras arrancar hay que lanzar `ap_up.sh`, `sta_up.sh` y `csi_setup.sh`. Si una placa tiene la mesh antigua (`batman.service`, IBSS `mesh-net` en `wlan0`, canal 1), la CSI sale vacía: `sudo bash ~/sensado/red/mesh_off.sh` una vez por placa (#19).
 - Solo hay un cable Ethernet (en el PC del usuario). Con el cable en SEC2 se llega a SEC1 por `ssh sec1w` (ProxyJump por la WiFi; SEC1 no tiene internet por esa vía).
