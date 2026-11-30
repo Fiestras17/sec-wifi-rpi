@@ -1,0 +1,66 @@
+== lineas 125-160 y 240-252
+
+# ----------------------------------------------------------------------------
+# Remove conflicting prior installs  (the key fix vs. the original script)
+# ----------------------------------------------------------------------------
+remove_conflicts() {
+    step "Removing conflicting previous installs..."
+
+    # 1. Vendor .deb packages that ship their own (often mismatched) driver.
+    if command -v dpkg &>/dev/null; then
+        for pkg in "${CONFLICT_PACKAGES[@]}"; do
+            if dpkg -l "$pkg" 2>/dev/null | grep -qE '^[a-z]{2}'; then
+                warn "Found conflicting package: $pkg — purging."
+                modprobe -r "$MODULE_NAME" aic_load_fw 2>/dev/null || true
+                dpkg --purge --force-all "$pkg" >>"$LOG_FILE" 2>&1 || \
+                    apt-get purge -y "$pkg" >>"$LOG_FILE" 2>&1 || \
+                    warn "Could not fully purge $pkg (continuing)."
+            fi
+        done
+    fi
+
+    # 2. Stale non-DKMS source tree from the vendor .deb.
+    if [[ -d /usr/src/AIC8800 ]]; then
+        info "Removing stale /usr/src/AIC8800 ..."
+        rm -rf /usr/src/AIC8800
+    fi
+
+    # 3. Stale module files installed directly under kernel/drivers (non-DKMS).
+    local stale
+    stale="/lib/modules/$(uname -r)/kernel/drivers/net/wireless/aic8800"
+    if [[ -d "$stale" ]]; then
+        info "Removing stale modules in $stale ..."
+        rm -rf "$stale"
+    fi
+
+    # 4. Old DKMS registration of this driver (any version).
+    if command -v dkms &>/dev/null; then
+    ok "Firmware and rules installed."
+}
+
+# ----------------------------------------------------------------------------
+# DKMS build + install
+# ----------------------------------------------------------------------------
+install_via_dkms() {
+    step "Building and installing the driver via DKMS..."
+
+    rm -rf "$SRC_DIR"
+    mkdir -p "$SRC_DIR"
+    cp -r "${SCRIPT_DIR}/drivers" "${SCRIPT_DIR}/dkms.conf" "$SRC_DIR/"
+
+== simulacion apt (sin sudo)
+Inst dnsmasq (2.91-1+deb13u2 Debian:13.7/stable [all])
+Inst hostapd (2:2.10-24+rpt3 Raspberry Pi Foundation:stable [arm64])
+Inst libsctp1 (1.0.21+dfsg-1 Debian:13.7/stable [arm64])
+Inst libiperf0 (3.18-2+deb13u2 Debian:13.7/stable [arm64])
+Inst iperf3 (3.18-2+deb13u2 Debian:13.7/stable [arm64])
+Inst dkms (3.2.2-1~deb13u1 Debian:13.7/stable [all])
+Inst libefivar1t64 (38-3.1+b1 Debian:13.7/stable [arm64])
+Inst mokutil (0.7.2-1 Debian:13.7/stable [arm64])
+Inst tcpdump (4.99.5-2 Debian:13.7/stable [arm64])
+== bat0
+4: bat0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UNKNOWN mode DEFAULT group default qlen 1000
+    link/ether 66:f3:88:65:17:26 brd ff:ff:ff:ff:ff:ff promiscuity 0 allmulti 0 minmtu 68 maxmtu 65503 
+    batadv addrgenmode eui64 numtxqueues 1 numrxqueues 1 gso_max_size 65536 gso_max_segs 65535 tso_max_size 65536 tso_max_segs 65535 gro_max_size 65536 gso_ipv4_max_size 65536 gro_ipv4_max_size 65536 
+batman-adv.conf
+modules.conf

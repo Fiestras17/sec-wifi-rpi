@@ -1,0 +1,45 @@
+inicio Thu 19 Nov 15:15:44 CET 2026
+== escaneo desde wlan0
+SSID             BSSID              CHAN  SIGNAL  SECURITY    
+tfg-star         02:00:00:00:00:01  36    100     WPA2        
+-- t=30s throttled=0x0 hostapd=1 iface=UP usb=1
+-- t=60s throttled=0x0 hostapd=1 iface=UP usb=1
+-- t=90s throttled=0x0 hostapd=1 iface=UP usb=1
+-- t=120s throttled=0x0 hostapd=1 iface=UP usb=1
+-- t=150s throttled=0x0 hostapd=1 iface=UP usb=1
+-- t=180s throttled=0x0 hostapd=1 iface=UP usb=1
+-- t=210s throttled=0x0 hostapd=1 iface=UP usb=1
+-- t=240s throttled=0x0 hostapd=1 iface=UP usb=1
+-- t=270s throttled=0x0 hostapd=1 iface=UP usb=1
+-- t=300s throttled=0x0 hostapd=1 iface=UP usb=1
+== dmesg sospechoso (desde el arranque del AP)
+[  267.628129] usb 1-1.2: USB disconnect, device number 3
+[  268.357598] usb 1-1.2: new high-speed USB device number 4 using xhci_hcd
+[  268.446239] usb 1-1.2: New USB device found, idVendor=a69c, idProduct=8d80, bcdDevice= 1.00
+[  268.446249] usb 1-1.2: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[  268.446254] usb 1-1.2: Product: AIC Wlan
+[  268.446259] usb 1-1.2: Manufacturer: aicsemi
+[  268.446263] usb 1-1.2: SerialNumber: 20220103
+[  270.813042] AICWFDBG(LOGERROR)	Read FW mem: 00120198
+[  270.821295] AICWFDBG(LOGERROR)	120198=177158
+[  270.825734] AICWFDBG(LOGERROR)	1201a0=177c00
+[  271.103996] usb 1-1.2: USB disconnect, device number 4
+[  271.104123] aicwf_usb_disconnect enter 
+[  271.808776] usb 1-1.2: new high-speed USB device number 5 using xhci_hcd
+[  271.897387] usb 1-1.2: New USB device found, idVendor=2604, idProduct=001f, bcdDevice= 1.00
+[  271.897396] usb 1-1.2: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[  271.897402] usb 1-1.2: Product: AIC 8800D80
+[  271.897406] usb 1-1.2: Manufacturer: AICSemi
+[  271.897410] usb 1-1.2: SerialNumber: 20220103
+[  273.552964] usb 1-1.2 wtenda: renamed from wlan1
+[  420.138337] usb 1-1.2 wtenda: AP started: ch=0, bcmc_idx=32 channel=5180 bw=1
+== hostapd log
+wtenda: interface state UNINITIALIZED->ENABLED
+wtenda: AP-ENABLED 
+wtenda: interface state ENABLED->DISABLED
+wtenda: AP-DISABLED 
+wtenda: CTRL-EVENT-TERMINATING 
+nl80211: deinit ifname=wtenda disabled_11b_rates=0
+wtenda: interface state UNINITIALIZED->ENABLED
+wtenda: AP-ENABLED 
+fin Thu 19 Nov 15:20:51 CET 2026

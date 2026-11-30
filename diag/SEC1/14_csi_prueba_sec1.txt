@@ -1,0 +1,22 @@
+== instalacion
+makecsiparams: OK
++ printf '[keyfile]\nunmanaged-devices=interface-name:wtenda;interface-name:wlan0\n'
+unmanaged-devices=interface-name:wtenda;interface-name:wlan0
+Nov 19 15:40:20 SEC1 kernel: brcmfmac: brcmf_c_preinit_dcmds: Firmware: BCM4345/6 wl0: Nov 10 2026 17:57:16 version 7.45.189 (nexmon.org/csi: -3)
+wlan0:wifi:unmanaged:
+1
+wlan0            DOWN           dc:a6:32:50:2f:db <BROADCAST,MULTICAST> 
+FIN_T4
+== reloj antes: 1795099278.077880654  SEC2: 1795100049.579152308
+reloj ajustado a SEC2 (+ latencia ssh)
+Thu 19 Nov 15:54:09 CET 2026
+CSI: wlan0 canal 36/20, emisor 02:00:00:00:00:02, params JNABEQAAAQACAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAA==
+chanspec: 0xd024, 36
+177 packets received by filter
+0 packets dropped by kernel
+tramas CSI 160 en 10.0 s (16.0/s)
+  02:00:00:00:00:02: 160 (16.0/s) RSSI min/med/max -62/-54/-47
+FC {'0x88': 160}  nsub {64: 160}
+== AP
+1
+throttled=0x0

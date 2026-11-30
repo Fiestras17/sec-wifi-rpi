@@ -1,0 +1,34 @@
+== modos
+		 * managed
+		 * AP
+		 * AP/VLAN
+		 * monitor
+		 * mesh point
+		 * P2P-client
+		 * P2P-GO
+		 * P2P-device
+== combinaciones
+	valid interface combinations:
+		 * #{ managed, mesh point } <= 1, #{ AP } <= 1, #{ P2P-client, P2P-GO } <= 1, #{ P2P-device } <= 1,
+		   total <= 4, #channels <= 3
+	Device supports TX status socket option.
+	Device supports SAE with AUTHENTICATE command
+	Device supports scan flush.
+	Device supports per-vif TX power setting
+	Userspace should do OBSS scan and generate 20/40 coex reports
+	Driver supports a userspace MPM
+	Device supports active monitor (which will ACK incoming frames)
+	Driver/device bandwidth changes during BSS lifetime (AP/GO mode)
+	max # scan plans: 1
+== canales 1 y 36-48
+== reg
+global
+country ES: DFS-ETSI
+	(2400 - 2483 @ 40), (N/A, 20), (N/A)
+	(5150 - 5250 @ 80), (N/A, 23), (N/A), NO-OUTDOOR, AUTO-BW
+--
+phy#1 (self-managed)
+country 00: DFS-UNSET
+	(2380 - 2520 @ 40), (N/A, 20), (N/A)
+	(5140 - 5980 @ 80), (N/A, 20), (N/A)
+SUDO_OK

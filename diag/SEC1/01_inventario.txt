@@ -1,0 +1,100 @@
+## Thu 19 Nov 12:49:36 CET 2026
+Linux SEC1 6.18.50+rpt-rpi-v8 #1 SMP PREEMPT Debian 1:6.18.50-1+rpt1 (2026-09-11) aarch64 GNU/Linux
+aarch64
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+/lib/modules/6.18.50+rpt-rpi-v8/build
+initramfs_2712
+initramfs8
+kernel_2712.img
+kernel8.img
+ii linux-headers-6.18.50+rpt-common-rpi 1:6.18.50-1+rpt1
+ii linux-headers-6.18.50+rpt-rpi-2712 1:6.18.50-1+rpt1
+ii linux-headers-6.18.50+rpt-rpi-v8 1:6.18.50-1+rpt1
+ii linux-headers-rpi-2712 1:6.18.50-1+rpt1
+ii linux-headers-rpi-v8 1:6.18.50-1+rpt1
+ii linux-image-6.18.50+rpt-rpi-2712 1:6.18.50-1+rpt1
+ii linux-image-6.18.50+rpt-rpi-v8 1:6.18.50-1+rpt1
+ii linux-image-rpi-2712 1:6.18.50-1+rpt1
+ii linux-image-rpi-v8 1:6.18.50-1+rpt1
+throttled=0x0
+Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+Bus 001 Device 002: ID 2109:3431 VIA Labs, Inc. Hub
+Bus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
+lo               UNKNOWN        00:00:00:00:00:00 <LOOPBACK,UP,LOWER_UP> 
+eth0             UP             dc:a6:32:50:2f:da <BROADCAST,MULTICAST,UP,LOWER_UP> 
+wlan0            DORMANT        dc:a6:32:50:2f:db <NO-CARRIER,BROADCAST,MULTICAST,UP,LOWER_UP> 
+bat0             UNKNOWN        66:f3:88:65:17:26 <BROADCAST,MULTICAST,UP,LOWER_UP> 
+diag/inv.sh: line 12: iw: command not found
+eth0:ethernet:connected:netplan-eth0
+lo:loopback:connected (externally):lo
+wlan0:wifi:disconnected:
+p2p-dev-wlan0:wifi-p2p:disconnected:
+bat0:batadv:unmanaged:
+rtt min/avg/max/mdev = 19.225/19.374/19.523/0.149 ms
+PKG git ok
+PKG dkms FALTA
+PKG build-essential ok
+PKG bc ok
+PKG usb-modeswitch ok
+PKG iw ok
+PKG hostapd FALTA
+PKG dnsmasq FALTA
+PKG iperf3 FALTA
+PKG tcpdump FALTA
+PKG python3-numpy ok
+SUDO_PIDE_PASS
+-rw-r--r-- 1 root root    1723 Jul 10 21:44 brcmfmac43455-sdio.acepc-t8.txt
+-rw-r--r-- 1 root root    1475 Jul 10 21:44 brcmfmac43455-sdio.AW-CM256SM.txt
+lrwxrwxrwx 1 root root      33 Jul 10 21:44 brcmfmac43455-sdio.beagle,am5729-beagleboneai.txt -> brcmfmac43455-sdio.AW-CM256SM.txt
+lrwxrwxrwx 1 root root      31 Jul 10 21:44 brcmfmac43455-sdio.bin -> ../cypress/cyfmac43455-sdio.bin
+lrwxrwxrwx 1 root root      36 Jul 10 21:44 brcmfmac43455-sdio.clm_blob -> ../cypress/cyfmac43455-sdio.clm_blob
+lrwxrwxrwx 1 root root      33 Jul 10 21:44 brcmfmac43455-sdio.khadas,vim.txt -> brcmfmac43455-sdio.AW-CM256SM.txt
+-rw-r--r-- 1 root root    2510 Jul 10 21:44 brcmfmac43455-sdio.MINIX-NEO Z83-4.txt
+lrwxrwxrwx 1 root root      33 Jul 10 21:44 brcmfmac43455-sdio.pine64,pinebook-pro.txt -> brcmfmac43455-sdio.AW-CM256SM.txt
+lrwxrwxrwx 1 root root      33 Jul 10 21:44 brcmfmac43455-sdio.pine64,pinenote-v1.1.txt -> brcmfmac43455-sdio.AW-CM256SM.txt
+lrwxrwxrwx 1 root root      33 Jul 10 21:44 brcmfmac43455-sdio.pine64,pinenote-v1.2.txt -> brcmfmac43455-sdio.AW-CM256SM.txt
+lrwxrwxrwx 1 root root      33 Jul 10 21:44 brcmfmac43455-sdio.pine64,pinephone-pro.txt -> brcmfmac43455-sdio.AW-CM256SM.txt
+lrwxrwxrwx 1 root root      33 Jul 10 21:44 brcmfmac43455-sdio.pine64,quartz64-a.txt -> brcmfmac43455-sdio.AW-CM256SM.txt
+lrwxrwxrwx 1 root root      33 Jul 10 21:44 brcmfmac43455-sdio.pine64,quartz64-b.txt -> brcmfmac43455-sdio.AW-CM256SM.txt
+lrwxrwxrwx 1 root root      33 Jul 10 21:44 brcmfmac43455-sdio.pine64,rockpro64-v2.0.txt -> brcmfmac43455-sdio.AW-CM256SM.txt
+lrwxrwxrwx 1 root root      33 Jul 10 21:44 brcmfmac43455-sdio.pine64,rockpro64-v2.1.txt -> brcmfmac43455-sdio.AW-CM256SM.txt
+lrwxrwxrwx 1 root root      33 Jul 10 21:44 brcmfmac43455-sdio.pine64,soquartz-blade.txt -> brcmfmac43455-sdio.AW-CM256SM.txt
+lrwxrwxrwx 1 root root      33 Jul 10 21:44 brcmfmac43455-sdio.pine64,soquartz-cm4io.txt -> brcmfmac43455-sdio.AW-CM256SM.txt
+lrwxrwxrwx 1 root root      33 Jul 10 21:44 brcmfmac43455-sdio.pine64,soquartz-model-a.txt -> brcmfmac43455-sdio.AW-CM256SM.txt
+-rw-r--r-- 1 root root    1911 Jul 10 21:44 brcmfmac43455-sdio.Radxa-ROCK Pi X.txt
+lrwxrwxrwx 1 root root      31 Jul 10 21:44 brcmfmac43455-sdio.raspberrypi,3-model-a-plus.bin -> ../cypress/cyfmac43455-sdio.bin
+lrwxrwxrwx 1 root root      36 Jul 10 21:44 brcmfmac43455-sdio.raspberrypi,3-model-a-plus.clm_blob -> ../cypress/cyfmac43455-sdio.clm_blob
+lrwxrwxrwx 1 root root      22 Jul 10 21:44 brcmfmac43455-sdio.raspberrypi,3-model-a-plus.txt -> brcmfmac43455-sdio.txt
+lrwxrwxrwx 1 root root      31 Jul 10 21:44 brcmfmac43455-sdio.raspberrypi,3-model-b-plus.bin -> ../cypress/cyfmac43455-sdio.bin
+lrwxrwxrwx 1 root root      36 Jul 10 21:44 brcmfmac43455-sdio.raspberrypi,3-model-b-plus.clm_blob -> ../cypress/cyfmac43455-sdio.clm_blob
+lrwxrwxrwx 1 root root      22 Jul 10 21:44 brcmfmac43455-sdio.raspberrypi,3-model-b-plus.txt -> brcmfmac43455-sdio.txt
+lrwxrwxrwx 1 root root      31 Jul 10 21:44 brcmfmac43455-sdio.raspberrypi,4-compute-module.bin -> ../cypress/cyfmac43455-sdio.bin
+lrwxrwxrwx 1 root root      36 Jul 10 21:44 brcmfmac43455-sdio.raspberrypi,4-compute-module.clm_blob -> ../cypress/cyfmac43455-sdio.clm_blob
+lrwxrwxrwx 1 root root      22 Jul 10 21:44 brcmfmac43455-sdio.raspberrypi,4-compute-module.txt -> brcmfmac43455-sdio.txt
+lrwxrwxrwx 1 root root      31 Jul 10 21:44 brcmfmac43455-sdio.raspberrypi,4-model-b.bin -> ../cypress/cyfmac43455-sdio.bin
+lrwxrwxrwx 1 root root      36 Jul 10 21:44 brcmfmac43455-sdio.raspberrypi,4-model-b.clm_blob -> ../cypress/cyfmac43455-sdio.clm_blob
+lrwxrwxrwx 1 root root      22 Jul 10 21:44 brcmfmac43455-sdio.raspberrypi,4-model-b.txt -> brcmfmac43455-sdio.txt
+lrwxrwxrwx 1 root root      31 Jul 10 21:44 brcmfmac43455-sdio.raspberrypi,500.bin -> ../cypress/cyfmac43455-sdio.bin
+lrwxrwxrwx 1 root root      36 Jul 10 21:44 brcmfmac43455-sdio.raspberrypi,500.clm_blob -> ../cypress/cyfmac43455-sdio.clm_blob
+lrwxrwxrwx 1 root root      22 Jul 10 21:44 brcmfmac43455-sdio.raspberrypi,500.txt -> brcmfmac43455-sdio.txt
+lrwxrwxrwx 1 root root      31 Jul 10 21:44 brcmfmac43455-sdio.raspberrypi,5-compute-module.bin -> ../cypress/cyfmac43455-sdio.bin
+lrwxrwxrwx 1 root root      36 Jul 10 21:44 brcmfmac43455-sdio.raspberrypi,5-compute-module.clm_blob -> ../cypress/cyfmac43455-sdio.clm_blob
+lrwxrwxrwx 1 root root      22 Jul 10 21:44 brcmfmac43455-sdio.raspberrypi,5-compute-module.txt -> brcmfmac43455-sdio.txt
+lrwxrwxrwx 1 root root      31 Jul 10 21:44 brcmfmac43455-sdio.raspberrypi,5-model-b.bin -> ../cypress/cyfmac43455-sdio.bin
+lrwxrwxrwx 1 root root      36 Jul 10 21:44 brcmfmac43455-sdio.raspberrypi,5-model-b.clm_blob -> ../cypress/cyfmac43455-sdio.clm_blob
+lrwxrwxrwx 1 root root      22 Jul 10 21:44 brcmfmac43455-sdio.raspberrypi,5-model-b.txt -> brcmfmac43455-sdio.txt
+lrwxrwxrwx 1 root root      44 Jul 10 21:44 brcmfmac43455-sdio.Raspberry Pi Foundation-Raspberry Pi 4 Model B.txt -> brcmfmac43455-sdio.raspberrypi,4-model-b.txt
+lrwxrwxrwx 1 root root      44 Jul 10 21:44 brcmfmac43455-sdio.Raspberry Pi Foundation-Raspberry Pi Compute Module 4.txt -> brcmfmac43455-sdio.raspberrypi,4-model-b.txt
+-rw-r--r-- 1 root root    2074 Jul 10 21:44 brcmfmac43455-sdio.txt
+/usr/lib/firmware/cypress/cyfmac43455-sdio-standard.bin
+/usr/lib/firmware/cypress/cyfmac43455-sdio-standard.bin
+cyfmac43455-sdio.bin - auto mode
+  link best version is /usr/lib/firmware/cypress/cyfmac43455-sdio-standard.bin
+  link currently points to /usr/lib/firmware/cypress/cyfmac43455-sdio-standard.bin
+Nov 09 14:01:51 SEC1 kernel: brcmfmac: brcmf_c_preinit_dcmds: Firmware: BCM4345/6 wl0: Aug 29 2023 01:47:08 version 7.45.265 (28bca26 CY) FWID 01-b677b91b
+1723 /usr/sbin/wpa_supplicant -u -s -O DIR=/run/wpa_supplicant GROUP=netdev
+/etc/NetworkManager/conf.d/:
+
+/etc/systemd/network/:
+73-usb-net-by-mac.link
+99-default.link

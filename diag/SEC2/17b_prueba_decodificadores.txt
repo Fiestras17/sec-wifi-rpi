@@ -1,0 +1,55 @@
+propio ((4293, 64), 0.17531728744506836)
+nexcsi ((4293, 64), 0.0644533634185791, True, False)
+CSIKit ((4291, 64), 5.206963062286377, 'rssi=-47', 'n/a')
+RSSI propio med -52
+== nexmon_csi oficial: utilidades
+1232edf Wed Sep 30 16:27:58 2026 +0200
+utils/matlab/unpack_float.c
+utils/matlab/readpcap.m
+utils/matlab/csireader.m
+utils/matlab/example.pcap
+utils/matlab/plotcsi.m
+utils/makecsiparams/types.h
+utils/makecsiparams/bcmdefs.h
+utils/makecsiparams/makecsiparams.c
+utils/makecsiparams/Makefile
+utils/makecsiparams/README.md
+== WirelessEye CSIServer_ng
+398b092 Sun Feb 11 15:09:45 2024 +0100
+COPYING
+CSIServer_ng
+doc
+LICENSE
+README.md
+README.pdf
+studio
+dir=./CSIServer_ng
+CSIServer_ng.c
+Makefile
+README.txt
+gcc CSIServer_ng.c -lpthread -o CSIServer
+./studio/src/CSIData.h
+./studio/src/mainwindow.h
+./studio/src/displayWidget.cpp
+./studio/src/displayWidget.h
+./studio/src/networkThread.cpp
+./studio/src/filters/carrierNulling.c
+./studio/src/filters/addRSSI.c
+./studio/src/filters/RSSISmoothing.c
+./studio/src/filters/AGCCompensation.c
+./studio/src/filters/sample_filter.c
+== csi_collector
+3ad674f Sat Jan 14 16:16:31 2023 +0900
+Client.py
+Collector.py
+Constant.py
+Filewriter.py
+main.py
+matlab
+measured_data
+README.md
+Server.py
+Collector.py:32:            os.system('nexutil -Iwlan0 -s500 -b -l34 -v%s' % csi_param)
+Filewriter.py:41:            t1 = struct.unpack('f', pkt[0:4])[0]
+Filewriter.py:42:            t2 = struct.unpack('f', pkt[4:8])[0]
+Filewriter.py:43:            n = struct.unpack('I', pkt[8:12])[0]

@@ -1,0 +1,56 @@
+Thu 19 Nov 13:14:56 CET 2026
+Bus 001 Device 006: ID 2604:001f Tenda AIC 8800D80
+lo               UNKNOWN        00:00:00:00:00:00 <LOOPBACK,UP,LOWER_UP> 
+eth0             UP             dc:a6:32:50:2f:da <BROADCAST,MULTICAST,UP,LOWER_UP> 
+wlan0            DORMANT        dc:a6:32:50:2f:db <NO-CARRIER,BROADCAST,MULTICAST,UP,LOWER_UP> 
+bat0             UNKNOWN        66:f3:88:65:17:26 <BROADCAST,MULTICAST,UP,LOWER_UP> 
+wtenda           DOWN           02:00:00:00:00:01 <BROADCAST,MULTICAST> 
+phy#1
+	Interface wtenda
+		ifindex 5
+		wdev 0x100000001
+		addr 02:00:00:00:00:01
+		type managed
+		txpower 18.00 dBm
+phy#0
+	Unnamed/non-netdev interface
+		wdev 0x2
+		addr de:a6:32:50:2f:db
+		type P2P-device
+		txpower 31.00 dBm
+	Interface wlan0
+		ifindex 3
+		wdev 0x1
+		addr dc:a6:32:50:2f:db
+		type managed
+		channel 1 (2412 MHz), width: 20 MHz, center1: 2412 MHz
+		txpower 31.00 dBm
+masked
+disabled
+inactive
+inactive
+aic8800_fdrv          626688  0
+aic_load_fw            86016  1 aic8800_fdrv
+cfg80211             1085440  4 brcmfmac_cyw,batman_adv,brcmfmac,aic8800_fdrv
+rfkill                 32768  6 bluetooth,cfg80211
+Nov 19 13:14:10 SEC1 kernel: AICWFDBG(LOGINFO)        HT supp 1, VHT supp 1, HE supp 1
+Nov 19 13:14:10 SEC1 kernel: AICWFDBG(LOGINFO)        rwnx_reg_notifier
+Nov 19 13:14:10 SEC1 kernel: AICWFDBG(LOGINFO)        rwnx_radar_set_domain 
+Nov 19 13:14:10 SEC1 kernel: AICWFDBG(LOGINFO)        set_region 2 
+Nov 19 13:14:10 SEC1 kernel: AICWFDBG(LOGINFO)        set_region 2 
+Nov 19 13:14:10 SEC1 kernel: AICWFDBG(LOGINFO)        getRegdomainFromRwnxDB set ccode:00 
+Nov 19 13:14:10 SEC1 kernel: AICWFDBG(LOGINFO)        rwnx_get_countrycode_channels support channel:1 2 3 4 5 6 7 8 9 10 11 12 13 14 36 40 44 48 52 56 60 64 100 104 108 112 116 120 124 128 132 136 140 144 149 153 157 161 165 
+Nov 19 13:14:10 SEC1 kernel: AICWFDBG(LOGINFO)        rwnx_interface_add: wlan%d, 2, 10
+Nov 19 13:14:10 SEC1 kernel: AICWFDBG(LOGINFO)        interface add:e8 65 d4 d6 4 18
+Nov 19 13:14:10 SEC1 kernel: AICWFDBG(LOGINFO)        get_txpwr_max:txpwr_max:18 
+Nov 19 13:14:10 SEC1 kernel: AICWFDBG(LOGINFO)        New interface create wlan1
+Nov 19 13:14:10 SEC1 kernel: AICWFDBG(LOGINFO)        rwnx_platform_init rwnx_cfg80211_init exit 
+Nov 19 13:14:10 SEC1 kernel: AICWFDBG(LOGINFO)        get_txpwr_max:txpwr_max:18 
+Nov 19 13:14:10 SEC1 kernel: usb 1-1.2 wtenda: renamed from wlan1
+Nov 19 13:14:56 SEC1 kernel: AICWFDBG(LOGINFO)        get_txpwr_max:txpwr_max:18 
+eth0:ethernet:connected:netplan-eth0
+lo:loopback:connected (externally):lo
+wlan0:wifi:disconnected:
+p2p-dev-wlan0:wifi-p2p:disconnected:
+bat0:batadv:unmanaged:
+wtenda:wifi:unmanaged:

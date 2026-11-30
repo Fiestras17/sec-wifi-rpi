@@ -1,0 +1,12 @@
+inicio Thu 19 Nov 13:17:17 CET 2026
+== escaneo desde wlan0
+SSID              BSSID              CHAN  SIGNAL  SECURITY    
+tfg-star          02:00:00:00:00:01  36    100     WPA2        
+-- t=30s throttled=0x0 hostapd=1 iface=UP usb=1
+-- t=60s throttled=0x0 hostapd=1 iface=UP usb=1
+-- t=90s throttled=0x0 hostapd=1 iface=UP usb=1
+-- t=120s throttled=0x0 hostapd=1 iface=UP usb=1
+-- t=150s throttled=0x0 hostapd=1 iface=UP usb=1
+-- t=180s throttled=0x0 hostapd=1 iface=UP usb=1
+-- t=210s throttled=0x0 hostapd=1 iface=UP usb=1
+-- t=240s throttled=0x0 hostapd=1 iface=UP usb=1

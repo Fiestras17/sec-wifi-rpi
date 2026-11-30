@@ -1,0 +1,8 @@
+Connected to 02:00:00:00:00:01 (on wtenda)
+	SSID: tfg-star
+	freq: 5180.0
+	RX: 88969571 bytes (61079 packets)
+	TX: 62653802 bytes (44841 packets)
+	signal: -39 dBm
+	rx bitrate: 78.0 MBit/s VHT-MCS 8 VHT-NSS 1
+	tx bitrate: 78.0 MBit/s VHT-MCS 8 VHT-NSS 1

@@ -1,0 +1,35 @@
+Thu 19 Nov 13:13:03 CET 2026
+Bus 001 Device 003: ID a69c:5723 aicsemi Aic MSC
+lo               UNKNOWN        00:00:00:00:00:00 <LOOPBACK,UP,LOWER_UP> 
+eth0             UP             dc:a6:32:50:2f:da <BROADCAST,MULTICAST,UP,LOWER_UP> 
+wlan0            DORMANT        dc:a6:32:50:2f:db <NO-CARRIER,BROADCAST,MULTICAST,UP,LOWER_UP> 
+bat0             UNKNOWN        66:f3:88:65:17:26 <BROADCAST,MULTICAST,UP,LOWER_UP> 
+diag/st2.sh: line 6: iw: command not found
+masked
+disabled
+inactive
+inactive
+aic8800_fdrv          626688  0
+aic_load_fw            86016  1 aic8800_fdrv
+cfg80211             1085440  4 brcmfmac_cyw,batman_adv,brcmfmac,aic8800_fdrv
+rfkill                 32768  6 bluetooth,cfg80211
+Nov 19 12:53:52 SEC1 kernel: usb 1-1.2: new high-speed USB device number 3 using xhci_hcd
+Nov 19 12:53:52 SEC1 kernel: usb 1-1.2: New USB device found, idVendor=a69c, idProduct=5723, bcdDevice= 2.00
+Nov 19 12:53:52 SEC1 kernel: usb 1-1.2: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Nov 19 12:53:52 SEC1 kernel: usb 1-1.2: Product: Aic MSC
+Nov 19 12:53:52 SEC1 kernel: usb 1-1.2: Manufacturer: aicsemi
+Nov 19 12:53:52 SEC1 kernel: usb 1-1.2: SerialNumber: 20200203
+Nov 19 12:53:53 SEC1 kernel: scsi 0:0:0:0: Direct-Access     AIC      flash            1.0  PQ: 0 ANSI: 4
+Nov 19 13:12:21 SEC1 kernel: aic_load_fw: loading out-of-tree module taints kernel.
+Nov 19 13:12:21 SEC1 kernel: aic_bluetooth_mod_init 
+Nov 19 13:12:21 SEC1 kernel: AICWFDBG(LOGINFO)        aicwf_prealloc_init enter
+Nov 19 13:12:21 SEC1 kernel: AICWFDBG(LOGINFO)        pre alloc rxbuff list len: 1000
+Nov 19 13:12:21 SEC1 kernel: usbcore: registered new interface driver aic_load_fw
+Nov 19 13:12:21 SEC1 kernel: AICWFDBG(LOGINFO)        rwnx v6.4.3.0 - 1a4b0054d2M (master)
+Nov 19 13:12:21 SEC1 kernel: AICWFDBG(LOGINFO)        RELEASE DATE:2026_0123_5f7be68d 
+Nov 19 13:12:21 SEC1 kernel: usbcore: registered new interface driver aic8800_fdrv
+eth0:ethernet:connected:netplan-eth0
+lo:loopback:connected (externally):lo
+wlan0:wifi:disconnected:
+p2p-dev-wlan0:wifi-p2p:disconnected:
+bat0:batadv:unmanaged:

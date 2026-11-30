@@ -1,0 +1,44 @@
++ mkdir -p /home/proyecto/backups_sec2/wtenda_20261119_154018
++ sudo cp -a /etc/systemd/network /etc/NetworkManager/conf.d /home/proyecto/backups_sec2/wtenda_20261119_154018/
++ sudo mv /etc/systemd/network/10-wmesh.link /home/proyecto/backups_sec2/wtenda_20261119_154018/10-wmesh.link.retirado
+mv: cannot stat '/etc/systemd/network/10-wmesh.link': No such file or directory
++ printf '[Match]\nDriver=usb\nType=wlan\n\n[Link]\nName=wtenda\nMACAddress=02:00:00:00:00:02\n'
++ sudo tee /etc/systemd/network/10-wtenda.link
+[Match]
+Driver=usb
+Type=wlan
+
+[Link]
+Name=wtenda
+MACAddress=02:00:00:00:00:02
++ printf '[keyfile]\nunmanaged-devices=interface-name:wlan0;interface-name:wlan1;interface-name:wmesh;interface-name:wtenda\n'
++ sudo tee /etc/NetworkManager/conf.d/99-sec2-unmanaged.conf
+[keyfile]
+unmanaged-devices=interface-name:wlan0;interface-name:wlan1;interface-name:wmesh;interface-name:wtenda
++ sudo udevadm control --reload
++ sudo nmcli general reload conf
++ sudo ip link set wmesh down
+Cannot find device "wmesh"
++ sudo udevadm trigger --action=add /sys/class/net/wmesh
+Failed to open the device '/sys/class/net/wmesh': No such device
++ sleep 3
++ echo 'iperf3 iperf3/start_daemon boolean false'
++ sudo debconf-set-selections
++ sudo DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends iperf3
+Reading package lists...
+Building dependency tree...
+Reading state information...
+iperf3 is already the newest version (3.18-2+deb13u2).
+0 upgraded, 0 newly installed, 0 to remove and 130 not upgraded.
++ set +x
+lo               UNKNOWN        00:00:00:00:00:00 <LOOPBACK,UP,LOWER_UP> 
+eth0             UP             e4:5f:01:84:46:ef <BROADCAST,MULTICAST,UP,LOWER_UP> 
+wlan0            DOWN           e4:5f:01:84:46:f0 <BROADCAST,MULTICAST> 
+wtenda           DOWN           02:00:00:00:00:02 <BROADCAST,MULTICAST> 
+eth0:ethernet:connected:netplan-eth0
+lo:loopback:connected (externally):lo
+wlan0:wifi:unmanaged:
+wtenda:wifi:unmanaged:
+6c6c9100dfbaedb547f7c611235bbd16  /boot/firmware/kernel8.img
+throttled=0x0
+FIN_T3A

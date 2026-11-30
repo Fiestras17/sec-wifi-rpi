@@ -1,0 +1,37 @@
+Thu 19 Nov 15:30:18 CET 2026
+6.18.50+rpt-rpi-v8
+throttled=0x0
+6c6c9100dfbaedb547f7c611235bbd16  /boot/firmware/kernel8.img
+Bus 001 Device 005: ID a69c:8d81 AICSemi AIC 8800D80
+lo               UNKNOWN        00:00:00:00:00:00 <LOOPBACK,UP,LOWER_UP> 
+eth0             UP             e4:5f:01:84:46:ef <BROADCAST,MULTICAST,UP,LOWER_UP> 
+wlan0            DOWN           e4:5f:01:84:46:f0 <BROADCAST,MULTICAST> 
+wmesh            DOWN           02:00:00:00:00:01 <BROADCAST,MULTICAST> 
+phy#1
+	Interface wmesh
+		addr 02:00:00:00:00:01
+		type managed
+phy#0
+	Interface wlan0
+		addr e4:5f:01:84:46:f0
+		type managed
+diag/inv2.sh: line 7: dkms: command not found
+Nov 19 15:29:25 SEC2 kernel: AICWFDBG(LOGERROR)        Read FW mem: 00120198
+Nov 19 15:29:25 SEC2 kernel: AICWFDBG(LOGERROR)        120198=183214
+Nov 19 15:29:25 SEC2 kernel: AICWFDBG(LOGERROR)        1201a0=170000
+Nov 19 15:29:26 SEC2 kernel: aic_load_fw 1-1.2:1.0: probe with driver aic_load_fw failed with error -1
+Nov 19 15:29:26 SEC2 kernel: aic_load_fw 1-1.2:1.1: probe with driver aic_load_fw failed with error -1
+Nov 19 15:29:26 SEC2 kernel: aic_load_fw 1-1.2:1.2: probe with driver aic_load_fw failed with error -1
+Nov 19 15:29:27 SEC2 kernel: AICWFDBG(LOGINFO)        chip_id=7, chip_mcu_id = 1
+Nov 19 15:29:27 SEC2 kernel: AICWFDBG(LOGINFO)        rwnx_load_firmware :firmware path = /lib/firmware/aic8800D80/aic_userconfig_8800d80.txt  
+Nov 19 15:29:27 SEC2 kernel: AICWFDBG(LOGERROR)        invalid cmd: loss_enable
+Nov 19 15:29:27 SEC2 kernel: AICWFDBG(LOGERROR)        invalid cmd: loss_value
+Nov 19 15:29:27 SEC2 kernel: AICWFDBG(LOGINFO)        Firmware Version: zh Dec 29 2023 16:46:29 - gf876b0f
+Nov 19 15:29:27 SEC2 kernel: usb 1-1.2 wmesh: renamed from wlan1
+wlan0 perm= cur=e4:5f:01:84:46:f0
+wmesh perm= cur=02:00:00:00:00:01
+SUDO_NO
+ping: SEC1.local: Name or service not known
+[keyfile]
+unmanaged-devices=interface-name:wlan0;interface-name:wlan1;interface-name:wmesh
+717 /usr/sbin/wpa_supplicant -u -s -O DIR=/run/wpa_supplicant GROUP=netdev

@@ -1,0 +1,55 @@
+inicio Thu 19 Nov 15:42:12 CET 2026
+Connected to 02:00:00:00:00:01 (on wtenda)
+	SSID: tfg-star
+	freq: 5180.0
+	RX: 0 bytes (0 packets)
+	TX: 296 bytes (3 packets)
+	signal: -47 dBm
+	rx bitrate: 6.0 MBit/s
+	tx bitrate: 78.0 MBit/s VHT-MCS 8 VHT-NSS 1
+dhcpcd-10.1.0 starting
+DUID 00:01:00:01:32:86:02:c9:e4:5f:01:84:46:ef
+wtenda: connected to Access Point: tfg-star
+wtenda: IAID 00:00:00:02
+wtenda: soliciting a DHCP lease
+wtenda: offered 10.20.0.20 from 10.20.0.1
+wtenda: probing address 10.20.0.20/24
+wtenda: leased 10.20.0.20 for 43200 seconds
+wtenda: adding route to 10.20.0.0/24
+wtenda           UP             10.20.0.20/24 fe80::ff:fe00:2/64 
+== link
+Connected to 02:00:00:00:00:01 (on wtenda)
+	SSID: tfg-star
+	freq: 5180.0
+	RX: 0 bytes (0 packets)
+	TX: 3852 bytes (27 packets)
+	signal: -50 dBm
+	rx bitrate: 6.0 MBit/s
+	tx bitrate: 78.0 MBit/s VHT-MCS 8 VHT-NSS 1
+== station
+== ping 100
+--- 10.20.0.1 ping statistics ---
+100 packets transmitted, 100 received, 0% packet loss, time 50660ms
+rtt min/avg/max/mdev = 0.608/2.653/55.985/9.619 ms
+== iperf3 SEC2->SEC1 (TCP 10s)
+[  5]   0.00-10.00  sec  59.1 MBytes  49.6 Mbits/sec    1            sender
+[  5]   0.00-10.04  sec  57.2 MBytes  47.8 Mbits/sec                  receiver
+
+iperf Done.
+== iperf3 SEC1->SEC2 (TCP 10s, -R)
+[  5]   0.00-10.02  sec  83.2 MBytes  69.7 Mbits/sec    0            sender
+[  5]   0.00-10.00  sec  79.9 MBytes  67.0 Mbits/sec                  receiver
+
+iperf Done.
+== station tras pruebas
+== dmesg
+[  863.480217] AICWFDBG(LOGINFO)	rwnx_rx_sm_connect_ind ind->status_code:0 
+[  863.480233] AICWFDBG(LOGINFO)	rwnx_rx_sm_connect_ind ind->roamed:0 ind->status_code:0 rwnx_vif->drv_conn_state:2
+[  863.480243] AICWFDBG(LOGINFO)	rwnx_rx_sm_connect_ind cfg80211_connect_result pass, rwnx_vif->drv_conn_state:3
+[  863.483092] AICWFDBG(LOGINFO)	need cfm ethertype:    8e88,user_idx=1, skb=00000000fa70a6c4 sta_idx:0
+[  863.483527] AICWFDBG(LOGINFO)	usb_host_tx_cfm_handler:used_idx=0, hostid=00000000fa70a6c4, 0x000000007830a810, status=9
+[  863.486623] AICWFDBG(LOGINFO)	need cfm ethertype:    8e88,user_idx=2, skb=00000000d51e696d sta_idx:0
+[  863.486994] AICWFDBG(LOGINFO)	usb_host_tx_cfm_handler:used_idx=1, hostid=00000000d51e696d, 0x000000007830a810, status=9
+[  872.833756] AICWFDBG(LOGINFO)	reord_init_sta:02:00:00:00:00:02
+throttled=0x0
+fin Thu 19 Nov 15:43:35 CET 2026

@@ -1,0 +1,26 @@
+Thu 19 Nov 16:09:49 CET 2026
+Python 3.13.5
+numpy sistema 2.2.4
+  WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)'))': /simple/nexcsi/nexcsi-0.5.2-py3-none-any.whl.metadata
+-- /tmp/meta/CSIKit-2.5-py3-none-any.whl
+Version: 2.5
+Requires-Python: >=3.8
+Requires-Dist: matplotlib
+Requires-Dist: scikit-learn
+Requires-Dist: pandas
+Requires-Dist: PyWavelets
+Requires-Dist: numpy
+-- /tmp/meta/nexcsi-0.5.2-py3-none-any.whl
+Version: 0.5.2
+Requires-Python: >=3.8,<4.0
+Requires-Dist: numpy (>=1.23.3,<2.0.0)
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+types-seaborn 0.13.2 requires pandas-stubs, which is not installed.
+WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)'))': /simple/csikit/
+  WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)'))': /simple/nexcsi/nexcsi-0.5.2-py3-none-any.whl.metadata
+CSIKit                       2.5
+matplotlib                   3.11.2
+nexcsi                       0.5.2
+numpy                        2.2.4
+scipy                        1.18.1
+IMPORT_OK

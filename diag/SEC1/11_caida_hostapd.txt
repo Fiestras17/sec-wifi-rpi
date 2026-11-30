@@ -1,0 +1,11 @@
+Thu 19 Nov 15:13:32 CET 2026
+    PID     ELAPSED CMD
+wtenda           DOWN           02:00:00:00:00:01 <BROADCAST,MULTICAST> 
+Bus 001 Device 005: ID 2604:001f Tenda AIC 8800D80
+throttled=0x0
+== hostapd log
+sudo: a password is required
+== dmesg
+sudo: a password is required
+== journal hostapd/kill
+sudo: a password is required

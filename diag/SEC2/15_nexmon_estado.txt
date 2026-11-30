@@ -1,0 +1,20 @@
+Thu 19 Nov 15:48:31 CET 2026
+SEC2
+/usr/lib/firmware/nexmon/brcmfmac43455-sdio.bin
+cyfmac43455-sdio.bin - manual mode
+  link best version is /usr/lib/firmware/cypress/cyfmac43455-sdio-standard.bin
+  link currently points to /usr/lib/firmware/nexmon/brcmfmac43455-sdio.bin
+4130bcf195461f84abdf221711af6d51  /usr/lib/firmware/nexmon/brcmfmac43455-sdio.bin
+Nov 19 12:55:37 SEC2 kernel: brcmfmac: brcmf_c_preinit_dcmds: Firmware: BCM4345/6 wl0: Nov 10 2026 17:57:16 version 7.45.189 (nexmon.org/csi: -3)
+-rwxr-xr-x 1 root root   72552 Nov 10 17:59 /usr/local/bin/makecsiparams
+-rwxr-xr-x 1 root root 1252392 Nov 10 17:59 /usr/local/bin/nexutil
+wlan0:wifi:unmanaged:
+717 /usr/sbin/wpa_supplicant -u -s -O DIR=/run/wpa_supplicant GROUP=netdev
+2679 wpa_supplicant -B -D nl80211 -i wtenda -c /run/tfg-star-wpa.conf -P /run/tfg-star-wpa.pid -f /var/log/tfg-star-wpa.log
+/usr/bin/tcpdump
+/usr/bin/python3
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import numpy, scipy, matplotlib; print('np', numpy.__version__)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'scipy'

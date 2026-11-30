@@ -1,0 +1,13 @@
+[Unit]
+Description=SEC2 mesh: wlan1 IBSS + batman-adv (bat0)
+After=network-pre.target NetworkManager.service sys-subsystem-net-devices-wlan1.device
+Wants=sys-subsystem-net-devices-wlan1.device
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/local/sbin/sec2-mesh-up
+ExecStop=/usr/local/sbin/sec2-mesh-down
+
+[Install]
+WantedBy=multi-user.target

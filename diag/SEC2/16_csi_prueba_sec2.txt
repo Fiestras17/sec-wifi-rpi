@@ -1,0 +1,20 @@
+Thu 19 Nov 15:49:45 CET 2026
+CSI: wlan0 canal 36/20, emisor 02:00:00:00:00:01, params JNABEQAAAQACAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAA==
+chanspec: 0xd024, 36
+== estado wlan0/wtenda
+		type P2P-device
+	Interface wtenda
+		type managed
+		channel 36 (5180 MHz), width: 20 MHz, center1: 5180 MHz
+	Interface wlan0
+		type managed
+		channel 36 (5180 MHz), width: 20 MHz, center1: 5180 MHz
+279 packets received by filter
+0 packets dropped by kernel
+200 packets transmitted, 200 received, 0% packet loss, time 11147ms
+rtt min/avg/max/mdev = 0.553/0.630/1.007/0.054 ms
+tramas CSI 251 (25.1/s)
+MACs {'02:00:00:00:00:01': 251}
+FC {'0x88': 160, '0x80': 87, '0x50': 4}
+nsub {64: 251}
+RSSI min/med/max -61 -48 -39

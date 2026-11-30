@@ -1,0 +1,17 @@
+# Secretos
+**/psk.txt
+*.key
+id_ed25519*
+
+# Entornos y wheels
+.venv/
+**/venv/
+**/wheelhouse/
+__pycache__/
+*.pyc
+
+# Material original del traspaso (ya extraído en el repo)
+_original/
+
+# Claude Code local
+.claude/settings.local.json

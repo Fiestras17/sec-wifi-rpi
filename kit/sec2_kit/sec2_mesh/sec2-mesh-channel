@@ -1,0 +1,14 @@
+#!/bin/bash
+# Cambia el canal del mesh IBSS sin tocar bat0. Uso: sec2-mesh-channel <canal>
+# (en IBSS 'iw dev wlan1 set channel' falla con la red unida; hay que hacer leave + join)
+set -e
+. /etc/sec2-mesh/mesh.conf
+CH=${1:?uso: sec2-mesh-channel <canal>}
+if [ "$CH" -le 14 ]; then
+  [ "$CH" -eq 14 ] && F=2484 || F=$((2407 + 5 * CH))
+else
+  F=$((5000 + 5 * CH))
+fi
+/usr/sbin/iw dev "$MESH_IF" ibss leave || true
+/usr/sbin/iw dev "$MESH_IF" ibss join "$MESH_SSID" "$F" HT20 fixed-freq "$MESH_BSSID"
+echo "canal $CH (${F} MHz)"

@@ -1,0 +1,19 @@
+#!/bin/bash
+# Levanta wlan1 en IBSS + batman-adv (bat0). Instalar en /usr/local/sbin/sec2-mesh-up
+set -u
+. /etc/sec2-mesh/mesh.conf
+IW=/usr/sbin/iw
+
+modprobe batman-adv
+
+ip link set "$MESH_IF" down
+$IW dev "$MESH_IF" set type ibss
+ip link set "$MESH_IF" mtu "$MESH_MTU" 2>/dev/null || echo "aviso: MTU $MESH_MTU no admitida en $MESH_IF, se queda en 1500"
+ip link set "$MESH_IF" up
+$IW dev "$MESH_IF" ibss join "$MESH_SSID" "$MESH_FREQ" HT20 fixed-freq "$MESH_BSSID"
+
+batctl meshif "$BAT_IF" interface add "$MESH_IF" 2>/dev/null || batctl if add "$MESH_IF"
+ip link set "$BAT_IF" up
+ip addr replace "$BAT_IP" dev "$BAT_IF"
+
+echo "mesh up: $MESH_IF ibss '$MESH_SSID' @ ${MESH_FREQ}MHz -> $BAT_IF $BAT_IP"

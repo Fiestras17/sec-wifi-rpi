@@ -1,0 +1,6 @@
+inicio 1795100155.049757686 SEC1 -> /home/proyecto/sensado/csi/../capturas/prueba60_SEC1.pcap
+fin 1795100215.083398483
+tramas CSI 3698 en 60.0 s (61.6/s)
+  02:00:00:00:00:02: 3698 (61.6/s) RSSI min/med/max -42/-37/-32
+FC {'0x88': 3698}  nsub {64: 3698}
+  02:00:00:00:00:02 por segundo: min 0 / media 61.6 / max 64; huecos >100 ms: 0 (max 20 ms)

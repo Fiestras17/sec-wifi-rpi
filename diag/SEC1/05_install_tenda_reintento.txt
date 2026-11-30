@@ -1,0 +1,146 @@
+== proceso con el lock
+    PID     ELAPSED CMD
+== esperando lock (max 10 min)
++ echo 'iperf3 iperf3/start_daemon boolean false'
++ sudo -n debconf-set-selections
++ sudo -n DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends dkms mokutil hostapd dnsmasq iperf3 tcpdump
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  libefivar1t64 libiperf0 libsctp1
+Suggested packages:
+  menu resolvconf lksctp-tools
+The following NEW packages will be installed:
+  dkms dnsmasq hostapd iperf3 libefivar1t64 libiperf0 libsctp1 mokutil tcpdump
+Preconfiguring packages ...
+0 upgraded, 9 newly installed, 0 to remove and 142 not upgraded.
+Need to get 0 B/1,847 kB of archives.
+After this operation, 5,133 kB of additional disk space will be used.
+Selecting previously unselected package dnsmasq.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 121283 files and directories currently installed.)
+Preparing to unpack .../0-dnsmasq_2.91-1+deb13u2_all.deb ...
+Unpacking dnsmasq (2.91-1+deb13u2) ...
+Selecting previously unselected package hostapd.
+Preparing to unpack .../1-hostapd_2%3a2.10-24+rpt3_arm64.deb ...
+Unpacking hostapd (2:2.10-24+rpt3) ...
+Selecting previously unselected package libsctp1:arm64.
+Preparing to unpack .../2-libsctp1_1.0.21+dfsg-1_arm64.deb ...
+Unpacking libsctp1:arm64 (1.0.21+dfsg-1) ...
+Selecting previously unselected package libiperf0:arm64.
+Preparing to unpack .../3-libiperf0_3.18-2+deb13u2_arm64.deb ...
+Unpacking libiperf0:arm64 (3.18-2+deb13u2) ...
+Selecting previously unselected package iperf3.
+Preparing to unpack .../4-iperf3_3.18-2+deb13u2_arm64.deb ...
+Unpacking iperf3 (3.18-2+deb13u2) ...
+Selecting previously unselected package dkms.
+Preparing to unpack .../5-dkms_3.2.2-1~deb13u1_all.deb ...
+Unpacking dkms (3.2.2-1~deb13u1) ...
+Selecting previously unselected package libefivar1t64:arm64.
+Preparing to unpack .../6-libefivar1t64_38-3.1+b1_arm64.deb ...
+Unpacking libefivar1t64:arm64 (38-3.1+b1) ...
+Selecting previously unselected package mokutil.
+Preparing to unpack .../7-mokutil_0.7.2-1_arm64.deb ...
+Unpacking mokutil (0.7.2-1) ...
+Selecting previously unselected package tcpdump.
+Preparing to unpack .../8-tcpdump_4.99.5-2_arm64.deb ...
+Unpacking tcpdump (4.99.5-2) ...
+Setting up tcpdump (4.99.5-2) ...
+Setting up libefivar1t64:arm64 (38-3.1+b1) ...
+Setting up dkms (3.2.2-1~deb13u1) ...
+Setting up dnsmasq (2.91-1+deb13u2) ...
+Created symlink '/etc/systemd/system/multi-user.target.wants/dnsmasq.service' → '/usr/lib/systemd/system/dnsmasq.service'.
+Setting up hostapd (2:2.10-24+rpt3) ...
+Created symlink '/etc/systemd/system/multi-user.target.wants/hostapd.service' → '/usr/lib/systemd/system/hostapd.service'.
+Created symlink '/etc/systemd/system/hostapd.service' → '/dev/null'.
+Setting up libsctp1:arm64 (1.0.21+dfsg-1) ...
+Setting up mokutil (0.7.2-1) ...
+Setting up libiperf0:arm64 (3.18-2+deb13u2) ...
+Setting up iperf3 (3.18-2+deb13u2) ...
+Processing triggers for man-db (2.13.1-1) ...
+Processing triggers for libc-bin (2.41-12+rpt1+deb13u4) ...
++ sudo -n systemctl disable --now hostapd dnsmasq
+Synchronizing state of hostapd.service with SysV service script with /usr/lib/systemd/systemd-sysv-install.
+Executing: /usr/lib/systemd/systemd-sysv-install disable hostapd
+Synchronizing state of dnsmasq.service with SysV service script with /usr/lib/systemd/systemd-sysv-install.
+Executing: /usr/lib/systemd/systemd-sysv-install disable dnsmasq
+Unit /etc/systemd/system/hostapd.service is masked, ignoring.
+Removed '/etc/systemd/system/multi-user.target.wants/dnsmasq.service'.
++ cd /home/proyecto/src/aic8800d80-linux-driver
++ sed 's/udevadm trigger >>/udevadm trigger --subsystem-match=block --action=add >>/' install.sh
++ sudo -n bash ./install_sec1.sh --yes
+AIC8800D80 Wi-Fi 6 Driver — DKMS Installer
+
+==> Checking repository layout...
+[ OK ] Repository layout looks good.
+
+==> Checking Secure Boot status...
+[ OK ] Secure Boot is disabled or not present.
+
+==> Removing conflicting previous installs...
+[ OK ] Conflict cleanup complete.
+
+==> Installing build dependencies...
+[INFO] Detected apt (Debian/Ubuntu).
+[ OK ] Dependencies installed.
+
+==> Installing firmware...
+[INFO] Installing matched firmware for all chip variants...
+[INFO] Installing udev rules -> /usr/lib/udev/rules.d/aic.rules
+[INFO] Installing usb_modeswitch config -> /etc/usb_modeswitch.d/1111:1111
+[ OK ] Firmware and rules installed.
+
+==> Building and installing the driver via DKMS...
+[INFO] Registering with DKMS...
+[INFO] Compiling (this can take a couple of minutes)...
+[INFO] Installing the built module...
+[ OK ] Driver installed via DKMS (auto-rebuilds on kernel updates).
+
+==> Loading the kernel module...
+[ OK ] Module loaded.
+
+==> Verifying installation...
+[ OK ] DKMS: aic8800/1.0.0, 6.18.50+rpt-rpi-v8, aarch64: installed
+[ OK ] Kernel module is loaded.
+[ OK ] Firmware installed for 6 chip variant(s).
+[ OK ] Wireless interface detected: wlan0
+[INFO] Visible networks right now: 18
+
+============================================================
+  Installation complete.
+============================================================
+
+Next steps:
+  1. Plug in the adapter (or reboot if it was already in).
+  2. List networks:    nmcli device wifi list
+  3. Connect:          nmcli device wifi connect "SSID" password "PASS"
+
+Set your Wi-Fi country for full channel/regulatory support, e.g.:
+  sudo iw reg set SA   (and persist via /etc/modprobe.d/cfg80211.conf)
+
+Full log: /tmp/aic8800d80_install.log
+Uninstall: sudo ./uninstall.sh
+
++ set +x
+== comprobaciones
+/boot/firmware/kernel8.img: OK
+/boot/firmware/initramfs8: OK
+linux-image-6.18.50+rpt-rpi-2712 1:6.18.50-1+rpt1
+linux-image-6.18.50+rpt-rpi-v8 1:6.18.50-1+rpt1
+linux-image-rpi-2712 1:6.18.50-1+rpt1
+linux-image-rpi-v8 1:6.18.50-1+rpt1
+diag/run_t1b.sh: line 18: dkms: command not found
+/lib/firmware/aic8800
+/lib/firmware/aic8800D80
+/lib/firmware/aic8800D80N
+/lib/firmware/aic8800D80X2
+/lib/firmware/aic8800DC
+/lib/firmware/aic8800DLN
+6.18.50+rpt-rpi-v8
+throttled=0x0
+Bus 001 Device 003: ID a69c:5723 aicsemi Aic MSC
+lo               UNKNOWN        00:00:00:00:00:00 <LOOPBACK,UP,LOWER_UP> 
+eth0             UP             dc:a6:32:50:2f:da <BROADCAST,MULTICAST,UP,LOWER_UP> 
+wlan0            DORMANT        dc:a6:32:50:2f:db <NO-CARRIER,BROADCAST,MULTICAST,UP,LOWER_UP> 
+bat0             UNKNOWN        66:f3:88:65:17:26 <BROADCAST,MULTICAST,UP,LOWER_UP> 
+FIN_T1B

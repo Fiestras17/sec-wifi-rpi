@@ -1,0 +1,32 @@
+Thu 19 Nov 13:16:55 CET 2026
+throttled=0x0
+AP arriba en canal 36 (a)
+Interface wtenda
+	ifindex 5
+	wdev 0x100000001
+	addr 02:00:00:00:00:01
+	ssid tfg-star
+	type AP
+	wiphy 1
+	channel 36 (5180 MHz), width: 20 MHz, center1: 5180 MHz
+	txpower 18.00 dBm
+== hostapd log
+wtenda: interface state UNINITIALIZED->ENABLED
+wtenda: AP-ENABLED 
+== procesos
+7022 hostapd -B -P /run/tfg-star-hostapd.pid -f /var/log/tfg-star-hostapd.log /run/tfg-star-hostapd.conf
+7026 dnsmasq --conf-file=/dev/null --pid-file=/run/tfg-star-dnsmasq.pid --interface=wtenda --bind-interfaces --except-interface=lo --port=0 --no-resolv --dhcp-range=10.20.0.10,10.20.0.50,255.255.255.0,12h --dhcp-leasefile=/run/tfg-star-dnsmasq.leases --log-dhcp --log-facility=/var/log/tfg-star-dnsmasq.log --dhcp-option=3 --dhcp-option=6
+wtenda           UP             10.20.0.1/24 fe80::ff:fe00:1/64 
+== dmesg
+[ 3581.009779] Bluetooth: MGMT ver 1.23
+[ 3626.819561] AICWFDBG(LOGINFO)	get_txpwr_max:txpwr_max:18 
+[ 3746.532714] AICWFDBG(LOGINFO)	change_if: 2 to 3, 8, 2
+[ 3746.532738] AICWFDBG(LOGINFO)	get_txpwr_max:txpwr_max:18 
+[ 3746.550081] AICWFDBG(LOGINFO)	get_txpwr_max:txpwr_max:18 
+[ 3746.550129] AICWFDBG(LOGINFO)	get_txpwr_max:txpwr_max:18 
+[ 3746.550397] AICWFDBG(LOGINFO)	get_txpwr_max:txpwr_max:18 
+[ 3746.551228] AICWFDBG(LOGINFO)	get_txpwr_max:txpwr_max:18 
+[ 3746.603069] AICWFDBG(LOGINFO)	get_txpwr_max:txpwr_max:18 
+[ 3746.603476] chan.flags 0 
+[ 3746.834717] usb 1-1.2 wtenda: AP started: ch=0, bcmc_idx=32 channel=5180 bw=1
+[ 3749.854753] AICWFDBG(LOGINFO)	get_txpwr_max:txpwr_max:18 

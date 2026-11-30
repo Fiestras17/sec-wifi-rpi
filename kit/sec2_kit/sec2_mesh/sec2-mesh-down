@@ -1,0 +1,8 @@
+#!/bin/bash
+# Deshace sec2-mesh-up. Instalar en /usr/local/sbin/sec2-mesh-down
+. /etc/sec2-mesh/mesh.conf
+batctl meshif "$BAT_IF" interface del "$MESH_IF" 2>/dev/null || batctl if del "$MESH_IF" 2>/dev/null
+/usr/sbin/iw dev "$MESH_IF" ibss leave 2>/dev/null
+ip link set "$MESH_IF" down
+/usr/sbin/iw dev "$MESH_IF" set type managed
+exit 0

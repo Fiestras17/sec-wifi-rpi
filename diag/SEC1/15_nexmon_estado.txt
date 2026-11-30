@@ -1,0 +1,22 @@
+Thu 19 Nov 15:35:41 CET 2026
+SEC1
+/usr/lib/firmware/cypress/cyfmac43455-sdio-standard.bin
+cyfmac43455-sdio.bin - auto mode
+  link best version is /usr/lib/firmware/cypress/cyfmac43455-sdio-standard.bin
+  link currently points to /usr/lib/firmware/cypress/cyfmac43455-sdio-standard.bin
+md5sum: /usr/lib/firmware/nexmon/brcmfmac43455-sdio.bin: No such file or directory
+Nov 19 15:24:27 SEC1 kernel: brcmfmac: brcmf_c_preinit_dcmds: Firmware: BCM4345/6 wl0: Aug 29 2023 01:47:08 version 7.45.265 (28bca26 CY) FWID 01-b677b91b
+ls: cannot access '/usr/local/bin/nexutil': No such file or directory
+ls: cannot access '/usr/local/bin/makecsiparams': No such file or directory
+wlan0:wifi:disconnected:
+p2p-dev-wlan0:wifi-p2p:disconnected:
+1749 /usr/sbin/wpa_supplicant -u -s -O DIR=/run/wpa_supplicant GROUP=netdev
+p2p-dev-wlan0
+wlan0
+/usr/bin/tcpdump
+/usr/bin/python3
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import numpy, scipy, matplotlib; print('np', numpy.__version__)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'scipy'

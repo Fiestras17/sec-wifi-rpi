@@ -1,0 +1,35 @@
++ cd /home/proyecto/sec2_kit
++ sha256sum -c SHA256SUMS
+brcmfmac43455-sdio.bin: OK
+nexutil: OK
+makecsiparams: OK
++ mkdir -p /home/proyecto/backups_sec1/firmware_20261119_154016
++ sudo cp -a /usr/lib/firmware/cypress/cyfmac43455-sdio.bin /usr/lib/firmware/cypress/cyfmac43455-sdio-minimal.bin /usr/lib/firmware/cypress/cyfmac43455-sdio-standard.bin /usr/lib/firmware/cypress/cyfmac43455-sdio.clm_blob /home/proyecto/backups_sec1/firmware_20261119_154016/
++ update-alternatives --display cyfmac43455-sdio.bin
++ sudo cp -a /etc/NetworkManager/conf.d /home/proyecto/backups_sec1/firmware_20261119_154016/
++ sudo install -D -m 644 /home/proyecto/sec2_kit/brcmfmac43455-sdio.bin /usr/lib/firmware/nexmon/brcmfmac43455-sdio.bin
++ sudo update-alternatives --install /usr/lib/firmware/cypress/cyfmac43455-sdio.bin cyfmac43455-sdio.bin /usr/lib/firmware/nexmon/brcmfmac43455-sdio.bin 30
++ sudo update-alternatives --set cyfmac43455-sdio.bin /usr/lib/firmware/nexmon/brcmfmac43455-sdio.bin
+update-alternatives: using /usr/lib/firmware/nexmon/brcmfmac43455-sdio.bin to provide /usr/lib/firmware/cypress/cyfmac43455-sdio.bin (cyfmac43455-sdio.bin) in manual mode
++ sudo install -m 755 /home/proyecto/sec2_kit/nexutil /home/proyecto/sec2_kit/makecsiparams /usr/local/bin/
++ printf '[keyfile]\nunmanaged-devices=interface-name:wtenda;interface-name:wlan0\n'
++ sudo tee /etc/NetworkManager/conf.d/99-sec-unmanaged.conf
+[keyfile]
+unmanaged-devices=interface-name:wtenda;interface-name:wlan0
++ sudo nmcli general reload conf
++ sleep 2
++ sudo modprobe -r brcmfmac_cyw brcmfmac
++ sleep 1
++ sudo modprobe brcmfmac
++ sleep 5
++ set +x
+Nov 19 15:40:20 SEC1 kernel: brcmfmac: brcmf_c_preinit_dcmds: Firmware: BCM4345/6 wl0: Nov 10 2026 17:57:16 version 7.45.189 (nexmon.org/csi: -3)
+wlan0:wifi:unmanaged:
+wtenda:wifi:unmanaged:
+1
+lo               UNKNOWN        00:00:00:00:00:00 <LOOPBACK,UP,LOWER_UP> 
+eth0             UP             dc:a6:32:50:2f:da <BROADCAST,MULTICAST,UP,LOWER_UP> 
+wtenda           UP             02:00:00:00:00:01 <BROADCAST,MULTICAST,UP,LOWER_UP> 
+bat0             UNKNOWN        a6:85:8d:b9:55:d0 <BROADCAST,MULTICAST,UP,LOWER_UP> 
+wlan0            DOWN           dc:a6:32:50:2f:db <BROADCAST,MULTICAST> 
+FIN_T4
