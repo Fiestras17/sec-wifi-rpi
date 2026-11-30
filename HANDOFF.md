@@ -160,21 +160,26 @@ En las placas, además: `~/sensado/venv`, `~/sensado/wheelhouse` (wheels para in
 | SEC2 todavía tiene instalados los paquetes del kernel 6.18.60 (con hold) | Decidir si se desinstalan (requiere confirmación) |
 | La numeración de `diag_SEC1` repite el 15 (`15_nexmon_estado.txt` y `15_evaluacion_librerias.md`) | Cosmético; el siguiente libre en SEC1 es el 16 y en SEC2 el 18 |
 
-## 8. Próximos pasos (por prioridad)
-1. **Tarea 7: `csi_matrix.py`** (se puede desarrollar en el PC con `sensado/capturas/*.pcap`):
-   - decodificar 64/128/256 subportadoras;
-   - etiquetar datos, pilotos (±7, ±21), DC (0) y guardas, y **comprobar empíricamente** si el BCM43455c0 da valores válidos en pilotos y nulas (con gráfica);
-   - matriz P[k,t] en dB con rejilla de 10 ms y compensación del AGC por RSSI;
-   - guardar `.npy` + JSON (nodo, MAC, canal, ancho, marcas de tiempo) + mapa de calor PNG;
-   - métricas por ventana de 1 s: potencia media, subportadoras con caída > 10 dB respecto a la mediana, varianza por subportadora;
-   - después, el modo en tiempo real desde el UDP 5500;
-   - una matriz por MAC, para que sirva también con capturas sin filtro.
-2. **Tarea 8:** 120 s con los nodos quietos y 120 s con una persona moviéndose, en los dos sentidos del enlace. Sincronizar los relojes antes.
-3. Generar `~/diag/INFORME_ESTRELLA_CSI.md` en cada nodo y actualizar `SEC2_documentacion.md`.
-4. Ampliar `csi_setup.sh` para aceptar una lista de MAC o `todos`, y probar la captura sin filtro (comprobar con `makecsiparams -h` cuántas MAC admite `-m` **[POR CONFIRMAR]**).
-5. NTP para SEC1 (chrony en SEC2) y servicios systemd opcionales para AP, cliente y CSI.
-6. Lógica de cambio de canal adaptativo a partir de las métricas (objetivo del proyecto), y réplica en las Pi 3 y 4.
-7. Poner la carpeta bajo git: no hay control de versiones y git no está instalado en el PC original.
+## 8. Próximos pasos: hoja de ruta (acordada el 30/11/2026)
+Cada tarea es una issue con la etiqueta `hoja-de-ruta`; el responsable va en la etiqueta `resp:equipo` (lo hacen las personas), `resp:agentes` (lo hacen los agentes de Claude Code) o `resp:mixto`.
+
+| # | Tarea | Issue | Responsable | Depende de |
+| --- | --- | --- | --- | --- |
+| R1 | Capturas variando canal, ancho de banda, duración y filtro (MAC concreta, varias o todo el canal) | #10 | equipo | #4 |
+| R2 | Una placa + interferencia de tono continuo; ver su efecto en el espectrograma | #11 | equipo | — |
+| R3 | Configurar SEC3 y SEC4 como clientes del AP, igual que SEC2 | #12 | agentes | dongles **[POR CONFIRMAR]**, #5 |
+| R4 | Todas las placas en el AP y espectrograma del tráfico en tiempo real | #13 | mixto | #4, #12, #14 |
+| R5 | Salto de canal dinámico con una placa según el RSSI, con ruido de banda ancha del ADALM-Pluto | #6 | equipo (agentes: consulta) | — |
+| R6 | Dataset de espectrogramas en 3 clases: sin interferencia, chirp y banda ancha | #15 | equipo | #14, #1 |
+| R7 | Entrenar la CNN y desplegarla en las placas (detección + salto de canal) | #16 | equipo | #6, #15, #14 |
+
+Tareas de apoyo de los agentes: #4 (`csi_setup.sh` con varias MAC o todo el canal), #14 (espectrograma en tiempo real), #1 (`csi_matrix.py`: rejilla temporal fija y métricas por ventana), #5 (sincronización de hora, PR #9) y #3 (documentación). La #2 (experimento con los nodos quietos y con movimiento) queda fuera de la hoja de ruta, pendiente de decidir.
+
+Avisos que se repiten en varias tareas:
+- **Hardware de R3:** solo hay 2 Tenda U11 (los usan SEC1 y SEC2). SEC3 y SEC4 necesitan un dongle cada una, porque `wlan0` está reservado a nexmon.
+- **ADALM-Pluto (R2, R5, R6):** de fábrica cubre 325 MHz–3,8 GHz y no llega a 5 GHz. Para el canal 36 hace falta la configuración ampliada (70 MHz–6 GHz) **[POR CONFIRMAR]**; si no, se trabaja en 2,4 GHz.
+- **Normativa:** las interferencias se generan con montaje conducido (cable + atenuadores) o en jaula, con potencia mínima y sin afectar a redes ajenas.
+- **Máscara de subportadoras:** comprobada solo a 20 MHz (`csi_espectrograma.py`); a 40/80 MHz hay que revisarla en R1.
 
 ## 9. Convenciones
 - **Control de versiones:** ninguno hasta ahora (no hay git, ramas ni commits). Si se crea un repositorio, añadir a `.gitignore` como mínimo `**/psk.txt`, `.venv/`, `**/venv/`, `**/wheelhouse/` y, por tamaño, `*.pcap` **[convención propuesta, no acordada]**.

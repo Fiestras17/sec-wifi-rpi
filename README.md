@@ -36,10 +36,7 @@ Cada nodo extrae la CSI del otro. La mesh (802.11s/IBSS) se descartó porque el 
 
 ## Próximos pasos
 
-La lista priorizada está en `HANDOFF.md` §8 y en las *issues* del repo. Las dos primeras son:
-
-- **Tarea 7:** `csi_matrix.py`, con la matriz de potencia P[k,t] = 20·log10|H_k(t)|. Se puede desarrollar en el PC con los pcaps de `sensado/capturas/`.
-- **Tarea 8:** experimento con los nodos quietos y con movimiento.
+La hoja de ruta (R1–R7) está en `HANDOFF.md` §8 y en las *issues* con la etiqueta `hoja-de-ruta`. La etiqueta `resp:*` indica quién hace cada tarea: el equipo, los agentes o ambos.
 
 ## Entorno en el PC (análisis de pcaps sin las placas)
 
