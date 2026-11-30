@@ -26,7 +26,7 @@ Cada nodo extrae la CSI del otro. La mesh (802.11s/IBSS) se descartó porque el 
 
 | Ruta | Contenido |
 | --- | --- |
-| `sensado/red/` | `ap_up.sh`, `ap_down.sh`, `sta_up.sh`, `sta_down.sh` (espejo de `~/sensado/red/` en las placas) |
+| `sensado/red/` | `ap_up.sh`, `ap_down.sh`, `sta_up.sh`, `sta_down.sh`, `mesh_off.sh` (desactiva la mesh antigua de `wlan0`, #19) (espejo de `~/sensado/red/` en las placas) |
 | `sensado/csi/` | `csi_setup.sh`, `captura.sh`, `pcap_resumen.py` (espejo de `~/sensado/csi/`) y `csi_espectrograma.py` (mapa de calor subportadora × tiempo de un pcap: modos `db`, `norm` y `agc` en dBm por subportadora; ver su cabecera) |
 | `sensado/capturas/` | Capturas CSI de prueba de 60 s (19/11) y sus logs |
 | `sensado/evaluacion_librerias.md` | Comparativa de CSIKit, nexcsi, WiFiEye y csi_collector |

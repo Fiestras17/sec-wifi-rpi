@@ -223,7 +223,7 @@ ssh -t proyecto@SEC2.local sudo poweroff
 | --- | --- |
 | No aparece `wtenda`; `lsusb` muestra `Aic MSC` | El Tenda no ha cambiado a modo WiFi: reenchufarlo |
 | `sta_up.sh` no conecta | El AP de SEC1 no está levantado, o los `psk.txt` no coinciden. Ver `sudo tail /var/log/tfg-star-wpa.log` |
-| `tcpdump` no ve tramas en el puerto 5500 | Falta `csi_setup.sh` tras el arranque, el canal no es el del AP, la MAC es incorrecta o no hay tráfico (lanzar ping) |
+| `tcpdump` no ve tramas en el puerto 5500 | `wlan0` sigue en la mesh antigua (`iw dev wlan0 info` → `type IBSS`, canal 1): `sudo bash ~/sensado/red/mesh_off.sh` (#19). Si no, falta `csi_setup.sh` tras el arranque, el canal no es el del AP, la MAC es incorrecta o no hay tráfico (lanzar ping) |
 | La captura empieza a destiempo | Relojes desincronizados: paso 0.4 |
 | Pérdidas o caídas del Tenda | `vcgencmd get_throttled` (alimentación), `vcgencmd measure_temp` (temperatura) y `sudo dmesg \| tail` |
 | No se puede entrar en SEC1 desde el PC de SEC2 | Usar `ssh sec1w` (solo en el PC configurado; requiere AP y cliente activos) |
