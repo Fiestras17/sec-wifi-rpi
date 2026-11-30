@@ -2,6 +2,20 @@
 
 > **Nota de reorganización (30/11/2026, repo git):** las rutas de este documento son las de la carpeta original. Ahora `INFORME_estrella_CSI.md` y `SEC2_documentacion.md` están en `docs/`; el PDF, en `docs/obsoleto/`; `diag_SEC1/` y `diag_SEC2/`, en `diag/SEC1/` y `diag/SEC2/`; `sec2_kit.tar.gz` está extraído en `kit/sec2_kit/`; y `csi_reader.py` está en `kit/sec2_kit/csi_reader.py`. Las rutas `~/...` se refieren a las placas y no cambian.
 
+## Coordinación entre agentes (repo compartido)
+
+Este repositorio (`Fiestras17/sec-wifi-rpi`) lo usan dos personas, cada una con su propio Claude Code. Para no pisarse:
+
+- **Antes de empezar:** `git pull` en `main` y revisar las issues abiertas y los PR pendientes.
+- **Reservar el trabajo:** quien empiece una issue se la asigna (`gh issue edit <n> --add-assignee @me`) o deja un comentario. No trabajar en una issue asignada a la otra persona.
+- **Una rama por issue**, nombrada `<n>-descripcion-corta` (p. ej. `1-csi-matrix`), y **PR hacia `main`** que cite la issue (`Closes #1`). **Nunca hacer push directo a `main`.** Fusiona el PR la otra persona, o la misma con el visto bueno de la otra.
+- **Commits** en español, en imperativo y citando la issue: `Añade decodificador de csi_matrix.py (#1)`. Hacer commit y push solo con el visto bueno de la persona a la que asiste el agente.
+- **Placas:** solo una persona y su agente trabajan en cada placa a la vez. Avisar en la issue antes de tocar SEC1 o SEC2 (reinicios, firmware, AP o cliente). Los resultados van a `diag/SECx/` con la numeración de las placas (el siguiente libre: 16 en SEC1 y 18 en SEC2).
+- **Código de las placas:** la fuente es `sensado/` en el repo. Al cambiar un script, copiarlo a `~/sensado/` de la placa (y viceversa si se edita allí) en el mismo PR.
+- **Finales de línea:** `.gitattributes` fuerza LF en `.sh` y `.py`; en Windows no hace falta `sed -i 's/\r$//'` con los ficheros del repo.
+- **Secretos:** nunca en el repo (ver `.gitignore`). `psk.txt`, contraseñas y claves SSH se quedan en las placas o en cada PC.
+- **Documentación:** al cerrar una tarea, actualizar `HANDOFF.md` §5 y §8 (estado y próximos pasos) y, si cambia el estado de las placas, este fichero.
+
 ## Objetivo
 
 Red WiFi de **4 Raspberry Pi 4B**. Cada nodo mide el canal con **CSI** (nexmon_csi en el chip interno BCM43455c0, `wlan0`) para **cambiar de canal de forma adaptativa** la red entre nodos, que va por un dongle USB con batman-adv encima (idea inicial: 802.11s en 5 GHz).
