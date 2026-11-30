@@ -112,6 +112,22 @@ Observaciones:
 
 Todo lo necesario ya está instalado en las dos placas. Tras **cada arranque** hay que levantar a mano el AP, el cliente y el filtro de CSI: nada de eso es persistente. Solo se conservan las reglas de nombre y MAC de `wtenda` y la configuración de NetworkManager.
 
+## Direcciones MAC de los equipos
+
+| Nodo | Interfaz | MAC | Para qué |
+| --- | --- | --- | --- |
+| SEC1 | `wtenda` (Tenda U11, AP) | **02:00:00:00:00:01** | BSSID de `tfg-star`. Es la MAC emisora de todo lo que manda el AP (balizas, respuestas, datos): **la que se filtra en SEC2** |
+| SEC2 | `wtenda` (Tenda U11, cliente) | **02:00:00:00:00:02** | Emisora de lo que manda SEC2: **la que se filtra en SEC1** |
+| SEC1 | `wlan0` (BCM43455, nexmon) | dc:a6:32:50:2f:db | Solo recibe (extrae la CSI); no aparece como emisora |
+| SEC2 | `wlan0` (BCM43455, nexmon) | e4:5f:01:84:46:f0 | Ídem |
+| SEC1 | `eth0` | dc:a6:32:50:2f:da | Cable al PC (SSH) |
+| SEC2 | `eth0` | e4:5f:01:84:46:ef | Cable al PC (SSH) |
+
+- Las MAC de `wtenda` las fija la regla `/etc/systemd/network/10-wtenda.link` (02:00:00:00:00:0X, con X el número del nodo; SEC3 y SEC4 tendrán `:03` y `:04`). La MAC «de fábrica» que informa el driver del Tenda no sirve para identificarlo: los dos Tenda han llegado a mostrar la misma (`e8:65:d4:d6:04:18`).
+- Hay **dos filtros distintos**:
+  1. **nexmon** (`csi_setup.sh <MAC|todos>`): decide de qué emisores extrae CSI el chip. Con `todos` no filtra y entra todo el canal, incluidas las redes vecinas.
+  2. **El script de análisis** (`csi_espectrograma.py --mac`): de lo capturado, elige qué emisor dibujar. Si no se le pasa `--mac`, coge **el más frecuente**, porque mezclar emisores en un espectrograma no tiene sentido (cada uno es un canal distinto). Las MAC presentes se ven en la línea `MAC: {...}` de su salida.
+
 ## Paso 0. Encender y comprobar (los dos)
 1. Conectar cada placa a su PC por Ethernet, con la conexión compartida (ICS) de Windows activa (script de `SEC2_documentacion.md`, «Replicar…», paso 1). Encender **primero SEC1** (es el AP) y luego SEC2.
 2. Entrar por SSH:
@@ -124,10 +140,7 @@ Todo lo necesario ya está instalado en las dos placas. Tras **cada arranque** h
    timedatectl | grep -E "Local time|synchronized"
    ```
    Si no aparece `wtenda` y `lsusb` muestra `Aic MSC`, reenchufar el Tenda.
-4. **Hora:** las dos placas deben tener la misma hora para que las capturas coincidan. Si SEC1 tiene internet por la conexión compartida del PC del compañero, `synchronized: yes` basta. Si no, se ajusta a mano con la hora de SEC2. En SEC2, `date +%s` da la hora actual; en SEC1:
-   ```bash
-   sudo date -s @<numero_que_dio_SEC2>
-   ```
+4. **Hora:** las dos placas deben tener la misma hora para que las capturas coincidan. Desde el 30/11 lo hace **chrony** (#5): SEC1 sirve su reloj en 10.20.0.1 y SEC2 lo sigue; `sta_up.sh` fuerza la sincronización al conectarse. Comprobar en SEC2 con `chronyc tracking` (`Reference ID … 10.20.0.1`).
 
 ## Paso 1. SEC1: levantar el punto de acceso
 ```bash
@@ -152,6 +165,12 @@ sudo bash ~/sensado/csi/csi_setup.sh 02:00:00:00:00:02 36/20
 # en SEC2
 sudo bash ~/sensado/csi/csi_setup.sh 02:00:00:00:00:01 36/20
 ```
+Sin filtro de MAC (todo el canal, también redes vecinas; requiere el `csi_setup.sh` del PR #18):
+```bash
+sudo bash ~/sensado/csi/csi_setup.sh todos 36/20
+```
+Sin tráfico propio (sin ping), SEC2 sigue recibiendo las **balizas** del AP (unas 10 por segundo). SEC1, en cambio, necesita que SEC2 transmita algo (p. ej. `ping -i 0.2 10.20.0.1` en SEC2).
+
 Para comprobar que llegan tramas (Ctrl+C para salir):
 ```bash
 sudo tcpdump -i wlan0 -nn dst port 5500 -c 20
