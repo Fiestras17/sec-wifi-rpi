@@ -16,3 +16,4 @@ kit/sec2_kit/makecsiparams binary
 
 # Diagnósticos: salida en bruto de las placas (algunos llevan \r de progreso); se guardan tal cual
 diag/** -text
+*.deb binary
