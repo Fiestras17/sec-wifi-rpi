@@ -35,3 +35,9 @@ dnsmasq --conf-file=/dev/null --pid-file=/run/tfg-star-dnsmasq.pid --interface=$
   --dhcp-leasefile=/run/tfg-star-dnsmasq.leases --log-dhcp --log-facility=/var/log/tfg-star-dnsmasq.log \
   --dhcp-option=3 --dhcp-option=6
 echo "AP arriba en canal $CH ($MODE)"; iw dev $IF info
+# Hora: el AP es la referencia de la red (#5; ver chrony_ap.conf)
+if systemctl is-active -q chrony; then
+    echo "NTP: chrony sirve la hora del AP en 10.20.0.1 ($(date '+%F %T'))"
+else
+    echo "Aviso: chrony no activo; los nodos no podran sincronizar la hora (sudo bash ntp_instalar.sh ap)"
+fi
