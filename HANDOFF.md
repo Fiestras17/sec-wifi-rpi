@@ -157,6 +157,7 @@ En las placas, además: `~/sensado/venv`, `~/sensado/wheelhouse` (wheels para in
 | Las placas se calientan | Disipador o ventilador **[POR CONFIRMAR]**; vigilar `vcgencmd measure_temp` |
 | RSSI asimétrico (~15 dB más en SEC1) | Sin explicar (¿antena o potencia de cada Tenda?) **[POR CONFIRMAR]** |
 | El filtro de CSI, el AP y el cliente se pierden al reiniciar | Relanzar `ap_up.sh`, `sta_up.sh` y `csi_setup.sh` |
+| `batman.service` (mesh antigua) mete `wlan0` en la IBSS `mesh-net` del canal 1 al arrancar: la CSI sale con 0 tramas, y además hace `killall wpa_supplicant` | `sudo bash ~/sensado/red/mesh_off.sh` una vez por placa; `csi_setup.sh` saca `wlan0` de la mesh si sigue ahí (#19) |
 | SEC2 todavía tiene instalados los paquetes del kernel 6.18.60 (con hold) | Decidir si se desinstalan (requiere confirmación) |
 | La numeración de `diag_SEC1` repite el 15 (`15_nexmon_estado.txt` y `15_evaluacion_librerias.md`) | Cosmético; el siguiente libre en SEC1 es el 16 y en SEC2 el 18 |
 

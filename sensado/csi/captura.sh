@@ -18,6 +18,10 @@ esac
 [ "$T0" -ne 0 ] && [ "$T0" -lt "$(date +%s)" ] && { echo "La hora de inicio ($INI) ya ha pasado"; exit 1; }
 ip link show wlan0 2>/dev/null | grep -q "state UP\|,UP" || {
   echo "wlan0 no esta activa: ejecuta antes sudo bash $(dirname "$(readlink -f "$0")")/csi_setup.sh <MAC|todos> <canal>/20"; exit 1; }
+IW=$(command -v iw || echo /usr/sbin/iw)
+$IW dev wlan0 info 2>/dev/null | grep -q "type IBSS" && {
+  echo "wlan0 esta en la mesh antigua (IBSS, canal 1) y no veria el canal de la red (#19)."
+  echo "Ejecuta antes csi_setup.sh (la saca) y, una vez por placa, sudo bash $(dirname "$(readlink -f "$0")")/../red/mesh_off.sh"; exit 1; }
 D=$(readlink -f "$(dirname "$(readlink -f "$0")")/../capturas"); mkdir -p "$D"
 F="$D/${NOMBRE}_$(hostname).pcap"
 [ "$T0" -ne 0 ] && echo "esperando hasta $(date -d "@$T0" +%T) ..."
@@ -29,5 +33,9 @@ wait
 chown "${SUDO_USER:-proyecto}": "$D"/${NOMBRE}_* 2>/dev/null
 echo "fin $(date +%s.%N)"; [ -n "$DST" ] && tail -n 2 "${F%.pcap}_ping.txt"
 if [ ! -s "$F" ]; then echo "ERROR: no se ha creado la captura. tcpdump dice:"; cat "${F%.pcap}_tcpdump.txt"; exit 1; fi
+# Un pcap sin tramas ocupa 24 bytes (solo la cabecera): no basta con -s
+if grep -q "^0 packets captured" "${F%.pcap}_tcpdump.txt"; then
+  echo "ERROR: 0 tramas CSI en $F. Revisa: csi_setup.sh tras el arranque, canal igual al del AP"
+  echo "       (iw dev wtenda info), MAC del emisor correcta y que haya trafico (ping_destino)."; exit 1; fi
 PY=python3; [ -x "$D/../venv/bin/python" ] && PY="$D/../venv/bin/python"
 $PY "$(dirname "$(readlink -f "$0")")/pcap_resumen.py" "$F" $DUR
