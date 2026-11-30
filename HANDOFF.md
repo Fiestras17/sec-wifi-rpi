@@ -6,7 +6,7 @@ Fecha del traspaso: 30/11/2026 · Último trabajo en las placas: 19/11/2026 (des
 Documentos que hay que leer después de este: `CLAUDE.md`, `INFORME_estrella_CSI.md` (resultados + guía de despliegue manual) y `SEC2_documentacion.md` (nexmon, batman e historial hasta el 18/11).
 
 ## 1. Resumen del proyecto
-Red WiFi de Raspberry Pi 4B (objetivo final: 4 nodos). Cada nodo mide el canal con **CSI** usando **nexmon_csi** en el chip WiFi interno (BCM43455c0, `wlan0`), con la idea de **cambiar de canal de forma adaptativa** la red entre nodos, que va por un dongle USB (Tenda U11). La mesh 802.11s/IBSS se abandonó porque el Tenda no la soporta. Ahora hay una **red en estrella** de 2 nodos: **SEC1 = punto de acceso** (`tfg-star`) y **SEC2 = cliente**, y cada uno extrae la CSI del otro. Falta construir la matriz de potencia P[k,t] = 20·log10|H_k(t)| (tarea 7) y el experimento de validación con los nodos quietos y con movimiento (tarea 8).
+Red WiFi de Raspberry Pi 4B (objetivo final: 4 nodos). Cada nodo mide el canal con **CSI** usando **nexmon_csi** en el chip WiFi interno (BCM43455c0, `wlan0`), con la idea de **cambiar de canal de forma adaptativa** la red entre nodos, que va por un dongle USB (Tenda U11). La mesh 802.11s/IBSS se abandonó porque el Tenda no la soporta. Ahora hay una **red en estrella** de 2 nodos: **SEC1 = punto de acceso** (`tfg-star`) y **SEC2 = cliente**, y cada uno extrae la CSI del otro. Lo que falta está en la hoja de ruta R1–R7 (§8 y las issues con la etiqueta `hoja-de-ruta`).
 
 ## 2. Stack técnico
 
@@ -21,12 +21,12 @@ Red WiFi de Raspberry Pi 4B (objetivo final: 4 nodos). Cada nodo mide el canal c
 | Red | hostapd 2:2.10-24+rpt3, dnsmasq 2.91, wpa_supplicant (del sistema), dhcpcd 10.1.0, iperf3 3.18, tcpdump 4.99.5 | paquetes apt |
 | Python (Pi) | Python 3.13.5; numpy 2.2.4 (sistema); en el venv `~/sensado/venv`: scipy 1.18.1, matplotlib 3.11.2, CSIKit 2.5, nexcsi 0.5.2 (`--no-deps`) | las dos Pi |
 | Python (PC) | **[POR CONFIRMAR]** No hay venv en el PC del proyecto; versión de Python en Windows sin comprobar | — |
-| PC de control | Windows 11, PowerShell 5.1, OpenSSH; **sin git** | — |
+| PC de control | Windows 11, PowerShell 5.1, OpenSSH, git (repo `Fiestras17/sec-wifi-rpi`) | — |
 
 ## 3. Montar el entorno
 
 ### 3.1 Entorno virtual en el PC (analizar pcaps sin las placas)
-Las tareas 7 y 8 pueden desarrollarse en el PC con los pcaps de `sensado/capturas/`. No existe `requirements.txt`; estos son los paquetes que funcionaron en la Pi:
+El análisis (#1 `csi_matrix.py`, #14 espectrograma) puede desarrollarse en el PC con los pcaps de `sensado/capturas/`. No existe `requirements.txt`; estos son los paquetes que funcionaron en la Pi:
 ```powershell
 cd "<carpeta del proyecto>"
 py -3 -m venv .venv
@@ -123,8 +123,9 @@ En las placas, además: `~/sensado/venv`, `~/sensado/wheelhouse` (wheels para in
 - Nada a medias. La última conversación (25/11) trató sobre capturar todo el canal sin `-m` (ver §6); no se llegó a implementar.
 
 **Pendiente**
-- Tarea 7: `~/sensado/csi_matrix.py`.
-- Tarea 8: experimento con los nodos quietos y con movimiento.
+- Hoja de ruta R1–R7: ver §8.
+- #1: `csi_matrix.py` (tarea de apoyo).
+- #2: experimento con los nodos quietos y con movimiento (fuera de la hoja de ruta, pendiente de decidir).
 - `~/diag/INFORME_ESTRELLA_CSI.md` en cada nodo; actualizar `SEC2_documentacion.md` con la red en estrella.
 - Configurar las Pi 3 y 4.
 
@@ -167,7 +168,7 @@ Cada tarea es una issue con la etiqueta `hoja-de-ruta`; el responsable va en la 
 | --- | --- | --- | --- | --- |
 | R1 | Capturas variando canal, ancho de banda, duración y filtro (MAC concreta, varias o todo el canal) | #10 | equipo | #4 |
 | R2 | Una placa + interferencia de tono continuo; ver su efecto en el espectrograma | #11 | equipo | — |
-| R3 | Configurar SEC3 y SEC4 como clientes del AP, igual que SEC2 | #12 | agentes | dongles **[POR CONFIRMAR]**, #5 |
+| R3 | Configurar SEC3 y SEC4 como clientes del AP, igual que SEC2 | #12 | agentes | #5; dongle de SEC4 sin evaluar |
 | R4 | Todas las placas en el AP y espectrograma del tráfico en tiempo real | #13 | mixto | #4, #12, #14 |
 | R5 | Salto de canal dinámico con una placa según el RSSI, con ruido de banda ancha del ADALM-Pluto | #6 | equipo (agentes: consulta) | — |
 | R6 | Dataset de espectrogramas en 3 clases: sin interferencia, chirp y banda ancha | #15 | equipo | #14, #1 |
@@ -176,13 +177,13 @@ Cada tarea es una issue con la etiqueta `hoja-de-ruta`; el responsable va en la 
 Tareas de apoyo de los agentes: #4 (`csi_setup.sh` con varias MAC o todo el canal), #14 (espectrograma en tiempo real), #1 (`csi_matrix.py`: rejilla temporal fija y métricas por ventana), #5 (sincronización de hora, PR #9) y #3 (documentación). La #2 (experimento con los nodos quietos y con movimiento) queda fuera de la hoja de ruta, pendiente de decidir.
 
 Avisos que se repiten en varias tareas:
-- **Hardware de R3:** solo hay 2 Tenda U11 (los usan SEC1 y SEC2). SEC3 y SEC4 necesitan un dongle cada una, porque `wlan0` está reservado a nexmon.
-- **ADALM-Pluto (R2, R5, R6):** de fábrica cubre 325 MHz–3,8 GHz y no llega a 5 GHz. Para el canal 36 hace falta la configuración ampliada (70 MHz–6 GHz) **[POR CONFIRMAR]**; si no, se trabaja en 2,4 GHz.
+- **Hardware de R3 (decidido en #12):** los 2 Tenda U11 están en SEC1 y SEC2 y no se compran más. SEC3 lleva el TP-Link (`rtw88_8822bu`, driver en el kernel; modelo **[POR CONFIRMAR]**) y SEC4 el dongle de un compañero (sin evaluar: inventario con `lsusb` e `iw phy` antes de nada). La interfaz se sigue llamando `wtenda` (MAC `…:03` y `…:04`) para no tocar los scripts. `wlan0` sigue reservado a nexmon.
+- **ADALM-Pluto (R2, R5, R6):** de fábrica cubre 325 MHz–3,8 GHz y no llega a 5 GHz. Para el canal 36 se configura como AD9364 por software (`fw_setenv attr_val ad9364`, 70 MHz–6 GHz; procedimiento en #6). Fuera de especificación: menos potencia y posibles espurias. Falta comprobarlo con nuestra versión de firmware **[POR CONFIRMAR]**; si falla, se trabaja en 2,4 GHz.
 - **Normativa:** las interferencias se generan con montaje conducido (cable + atenuadores) o en jaula, con potencia mínima y sin afectar a redes ajenas.
 - **Máscara de subportadoras:** comprobada solo a 20 MHz (`csi_espectrograma.py`); a 40/80 MHz hay que revisarla en R1.
 
 ## 9. Convenciones
-- **Control de versiones:** ninguno hasta ahora (no hay git, ramas ni commits). Si se crea un repositorio, añadir a `.gitignore` como mínimo `**/psk.txt`, `.venv/`, `**/venv/`, `**/wheelhouse/` y, por tamaño, `*.pcap` **[convención propuesta, no acordada]**.
+- **Control de versiones:** repositorio git `Fiestras17/sec-wifi-rpi` (desde el 30/11/2026), con una rama y un PR por issue; normas en `CLAUDE.md` («Coordinación entre agentes»). Los secretos y entornos quedan fuera por `.gitignore`.
 - **Código:** bash para la configuración del sistema (`set -e`, uso indicado en la cabecera, comentarios en español) y Python 3 con NumPy para el procesado. Sin linters ni tests.
 - **Ubicaciones:** código en `~/sensado/{red,csi}` de cada placa, espejo en `sensado/` del PC (copia manual con `scp`); capturas en `~/sensado/capturas/<nombre>_<HOST>.pcap`.
 - **Diagnósticos:** `~/diag/NN_descripcion.txt`, numerados y nunca sobrescritos; informes en `.md`.
