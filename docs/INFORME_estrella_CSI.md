@@ -3,6 +3,8 @@
 **Fecha:** 19/11/2026 · **Nodos:** SEC1 (punto de acceso) y SEC2 (cliente), Raspberry Pi 4B, Debian 13, kernel 6.18.50+rpt-rpi-v8
 **Estado:** tareas 1 a 6 terminadas; quedan la 7 (matriz de canal) y la 8 (experimento). Las placas se apagaron el 19/11 por la tarde por temperatura.
 
+> **Actualizado el 30/11/2026** (repo `sec-wifi-rpi`): los resultados de §1–§4 son los del 19/11. Desde entonces hay cambios: hora sincronizada con chrony desde el AP (#5, PR #9); `captura.sh` acepta `ya` o `HH:MM:SS` y comprueba `wlan0`; `csi_setup.sh` acepta `todos` (#18); nuevo `csi_espectrograma.py` (#8); MAC de los equipos y filtros (más abajo). La hoja de ruta actual (R1–R7) está en `HANDOFF.md` §8 y en las issues.
+
 ## 1. Resumen
 
 | Elemento | Estado |
@@ -35,9 +37,11 @@ Los scripts del proyecto están en `~/sensado/` de cada nodo y se copian en `sen
 | `red/ap_up.sh [canal]` · `red/ap_down.sh` | Arrancar o parar el punto de acceso y su DHCP (SEC1) |
 | `red/sta_up.sh` · `red/sta_down.sh` | Conectar o desconectar el cliente: `wpa_supplicant` solo en `wtenda` + `dhcpcd` (SEC2) |
 | `red/psk.txt` | Contraseña WPA2 (permisos 600; está solo en las placas) |
-| `csi/csi_setup.sh <MAC> [canal/ancho]` | Configurar nexmon en `wlan0` filtrando por un emisor |
-| `csi/captura.sh <nombre> <s> [epoch] [ping_dst]` | Captura de CSI (tcpdump en el UDP 5500), sincronizada y con tráfico opcional |
+| `csi/csi_setup.sh <MAC[,MAC]\|todos> [canal/ancho]` | Configurar nexmon en `wlan0`: filtrar por uno o varios emisores, o `todos` (todo el canal) |
+| `csi/captura.sh <nombre> <s> [ya\|HH:MM:SS\|epoch] [ping_dst]` | Captura de CSI (tcpdump en el UDP 5500), a una hora común en todos los nodos y con tráfico opcional |
 | `csi/pcap_resumen.py <pcap> [s]` | Tramas por MAC, tasa por segundo, RSSI y huecos |
+| `csi/csi_espectrograma.py <pcap> [--mac] [--fc 0x88] [--modo db\|norm\|agc]` | Espectrograma subportadora × tiempo (PNG + `.npz`). Se ejecuta con `~/sensado/venv/bin/python` |
+| `red/ntp_instalar.sh ap\|nodo` | chrony: el AP es la referencia de hora (PR #9; ya instalado en SEC1 y SEC2) |
 
 ## 3. Resultados de las pruebas (datos reales)
 
@@ -165,7 +169,7 @@ sudo bash ~/sensado/csi/csi_setup.sh 02:00:00:00:00:02 36/20
 # en SEC2
 sudo bash ~/sensado/csi/csi_setup.sh 02:00:00:00:00:01 36/20
 ```
-Sin filtro de MAC (todo el canal, también redes vecinas; requiere el `csi_setup.sh` del PR #18):
+Sin filtro de MAC (todo el canal, también redes vecinas):
 ```bash
 sudo bash ~/sensado/csi/csi_setup.sh todos 36/20
 ```
@@ -193,14 +197,19 @@ iw dev wtenda link
 2. Lanzar en los dos nodos, antes de esa hora. Cada nodo espera solo hasta la hora acordada:
    ```bash
    # SEC1 (solo captura)
-   sudo bash ~/sensado/csi/captura.sh quieto 120 $(date -d "17:05:00" +%s)
+   sudo bash ~/sensado/csi/captura.sh quieto 120 17:05:00
    # SEC2 (captura y genera el tráfico con ping cada 10 ms hacia SEC1)
-   sudo bash ~/sensado/csi/captura.sh quieto 120 $(date -d "17:05:00" +%s) 10.20.0.1
+   sudo bash ~/sensado/csi/captura.sh quieto 120 17:05:00 10.20.0.1
    ```
 3. Al acabar, cada nodo imprime el resumen: tramas por segundo, RSSI y huecos. Los ficheros quedan en `~/sensado/capturas/<nombre>_<SEC1|SEC2>.pcap`. Para volver a ver el resumen:
    ```bash
    ~/sensado/venv/bin/python ~/sensado/csi/pcap_resumen.py ~/sensado/capturas/quieto_SEC2.pcap
    ```
+   Espectrograma (con el Python del venv, no con `python3` del sistema, que no tiene matplotlib):
+   ```bash
+   ~/sensado/venv/bin/python ~/sensado/csi/csi_espectrograma.py ~/sensado/capturas/quieto_SEC2.pcap --fc 0x88 --modo agc
+   ```
+   Para capturar al momento: `captura.sh <nombre> 60 ya [10.20.0.1]`. Sin el último argumento no hay ping: SEC2 solo recibe las balizas del AP (unas 10/s).
 4. Experimento previsto (tarea 8): `quieto` 120 s con nadie cerca y `movimiento` 120 s con una persona caminando entre las placas. Anotad la hora y lo que pasa.
 5. Pasar los pcaps al PC: `scp proyecto@SEC1.local:sensado/capturas/*.pcap .` (lo mismo con SEC2).
 
