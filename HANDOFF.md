@@ -175,7 +175,7 @@ Cada tarea es una issue con la etiqueta `hoja-de-ruta`; el responsable va en la 
 | R6 | Dataset de espectrogramas en 3 clases: sin interferencia, chirp y banda ancha | #15 | equipo | #14, #1 |
 | R7 | Entrenar la CNN y desplegarla en las placas (detección + salto de canal) | #16 | equipo | #6, #15, #14 |
 
-Tareas de apoyo de los agentes: #4 (`csi_setup.sh` con varias MAC o todo el canal), #14 (espectrograma en tiempo real), #1 (`csi_matrix.py`: rejilla temporal fija y métricas por ventana), #5 (sincronización de hora, PR #9) y #3 (documentación). La #2 (experimento con los nodos quietos y con movimiento) queda fuera de la hoja de ruta, pendiente de decidir.
+Tareas de apoyo de los agentes: #4 (`csi_setup.sh` con varias MAC o todo el canal), #14 (espectrograma en tiempo real), #1 (`csi_matrix.py`: rejilla temporal fija y métricas por ventana), #5 (sincronización de hora, PR #9) y #3 (documentación). La #2 (experimento con los nodos quietos y con movimiento) queda **aplazada** (decisión del 30/11): se evaluará al terminar R1–R7.
 
 Avisos que se repiten en varias tareas:
 - **Hardware de R3 (decidido en #12):** los 2 Tenda U11 están en SEC1 y SEC2 y no se compran más. SEC3 lleva el TP-Link (`rtw88_8822bu`, driver en el kernel; modelo **[POR CONFIRMAR]**) y SEC4 el dongle de un compañero (sin evaluar: inventario con `lsusb` e `iw phy` antes de nada). La interfaz se sigue llamando `wtenda` (MAC `…:03` y `…:04`) para no tocar los scripts. `wlan0` sigue reservado a nexmon.
