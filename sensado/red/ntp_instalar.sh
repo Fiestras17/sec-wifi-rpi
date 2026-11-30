@@ -14,7 +14,10 @@ case "$ROL" in ap|nodo) ;; *) echo "Uso: sudo bash $0 ap|nodo [carpeta_con_debs]
 if ! command -v chronyd >/dev/null; then
     [ -f "$DEBS/SHA256SUMS" ] || { echo "Falta $DEBS/SHA256SUMS (copiar kit/debs del repo)"; exit 1; }
     (cd "$DEBS" && sha256sum -c SHA256SUMS)
-    dpkg -i "$DEBS"/chrony_*_arm64.deb
+    # apt (no dpkg -i) para que retire systemd-timesyncd; el usuario _apt no lee /home: copiar a un temporal
+    T=$(mktemp -d); cp "$DEBS"/chrony_*_arm64.deb "$T"/; chmod 755 "$T"; chmod 644 "$T"/*.deb
+    DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends "$T"/chrony_*_arm64.deb
+    rm -rf "$T"
 fi
 
 [ -f /etc/chrony/chrony.conf.orig ] || cp /etc/chrony/chrony.conf /etc/chrony/chrony.conf.orig
