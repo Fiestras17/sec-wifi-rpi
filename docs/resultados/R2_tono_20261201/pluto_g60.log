@@ -1,0 +1,6 @@
+Canal 3: centro 2422.0000 MHz | tono en k=10 -> 2425.1250 MHz (+3.1250 MHz) | ganancia -60 dB
+1796085234.597 01:33:54.596  esperando hasta 01:35:00
+1796085300.008 01:35:00.007  inicio, 20 s sin tono
+1796085320.026 01:35:20.026  TONO ENCENDIDO
+1796085340.035 01:35:40.034  tono apagado (DDS desactivado, ganancia -89 dB)
+

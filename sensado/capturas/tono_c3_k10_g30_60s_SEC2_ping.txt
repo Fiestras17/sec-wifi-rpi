@@ -1,0 +1,5 @@
+PING 1.1.1.1 (1.1.1.1) 56(84) bytes of data.
+
+--- 1.1.1.1 ping statistics ---
+5643 packets transmitted, 5642 received, 0.0177211% packet loss, time 60991ms
+rtt min/avg/max/mdev = 8.007/10.987/95.860/4.764 ms, pipe 7
