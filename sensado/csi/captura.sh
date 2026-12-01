@@ -23,6 +23,7 @@ $IW dev wlan0 info 2>/dev/null | grep -q "type IBSS" && {
   echo "wlan0 esta en la mesh antigua (IBSS, canal 1) y no veria el canal de la red (#19)."
   echo "Ejecuta antes csi_setup.sh (la saca) y, una vez por placa, sudo bash $(dirname "$(readlink -f "$0")")/../red/mesh_off.sh"; exit 1; }
 D=$(readlink -f "$(dirname "$(readlink -f "$0")")/../capturas"); mkdir -p "$D"
+chown "${SUDO_USER:-proyecto}": "$D" 2>/dev/null   # con sudo, la carpeta no debe quedar de root
 F="$D/${NOMBRE}_$(hostname).pcap"
 [ "$T0" -ne 0 ] && echo "esperando hasta $(date -d "@$T0" +%T) ..."
 while [ "$(date +%s)" -lt "$T0" ]; do sleep 0.05; done
