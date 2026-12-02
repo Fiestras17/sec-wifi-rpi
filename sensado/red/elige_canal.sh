@@ -7,9 +7,13 @@
 #             los datos del ultimo escaneo (sirve sin sudo, para pruebas)
 #   canales:  candidatos, p. ej. 1-13 (por defecto), 1-11 o 1,6,11
 # Salida: el canal elegido por stdout (solo el numero); la tabla de medidas por stderr.
-# Puntuacion de cada candidato c: suma de la ocupacion de los canales c-4..c+4, pesada por cuanto se
-# solapan con c: peso = (22 - 5*|d|)/22 (1; 0,77; 0,55; 0,32; 0,09). Gana la puntuacion mas baja;
-# a igualdad, la menor ocupacion propia.
+# Puntuacion de cada candidato c: media ponderada de la ocupacion de los canales c-4..c+4 que existen (1-13):
+#   peso del propio canal = PESO_PROPIO (2 por defecto: es el tiempo de aire que el AP compartiria)
+#   peso de un vecino a distancia d = (22 - 5*|d|)/22 (0,77; 0,55; 0,32; 0,09), segun cuanto se solapan.
+# Se divide por la suma de pesos de los vecinos que existen; asi los extremos (1 y 13) no salen
+# favorecidos por tener menos vecinos (diag 22: con la suma sin normalizar eligio el 1 con un 33 %
+# frente al 2 con un 7 %). Gana la puntuacion mas baja; a igualdad, la menor ocupacion propia.
+# Variable de entorno opcional: PESO_PROPIO=1 para pesar igual el propio canal y un solape total.
 IF=${1:-wtenda}; N=${2:-3}; LISTA=${3:-1-13}
 IW=$(command -v iw || echo /usr/sbin/iw)
 [ -e /sys/class/net/$IF ] || { echo "No existe la interfaz $IF" >&2; exit 1; }
@@ -31,19 +35,23 @@ else
   leer
 fi
 [ -s $T ] || { echo "Sin datos de 'iw survey dump' en $IF: el driver no da tiempo ocupado" >&2; exit 1; }
-awk -v cand="$CAND" '
+awk -v cand="$CAND" -v w0="${PESO_PROPIO:-2}" '
   { c = ($1 - 2407) / 5; B[c] += $2; A[c] += $3 }
   END {
     for (c = 1; c <= 13; c++) P[c] = (A[c] > 0) ? 100 * B[c] / A[c] : 0
     n = split(cand, L, " "); mejor = ""
     for (i = 1; i <= n; i++) {
       c = L[i] + 0; if (c < 1 || c > 13 || A[c] == 0) continue
-      s = 0
-      for (d = -4; d <= 4; d++) { v = c + d; if (v >= 1 && v <= 13) s += P[v] * (22 - 5 * (d < 0 ? -d : d)) / 22 }
-      S[c] = s; ok[c] = 1
-      if (mejor == "" || s < S[mejor] || (s == S[mejor] && P[c] < P[mejor])) mejor = c
+      s = 0; ws = 0
+      for (d = -4; d <= 4; d++) {
+        v = c + d; if (v < 1 || v > 13) continue
+        w = (d == 0) ? w0 : (22 - 5 * (d < 0 ? -d : d)) / 22
+        s += P[v] * w; ws += w
+      }
+      S[c] = s / ws; ok[c] = 1
+      if (mejor == "" || S[c] < S[mejor] || (S[c] == S[mejor] && P[c] < P[mejor])) mejor = c
     }
-    printf "canal  ocupado  puntuacion (vecinos pesados por solape)\n" > "/dev/stderr"
+    printf "canal  ocupado  puntuacion (media ponderada: propio x%s, vecinos por solape)\n", w0 > "/dev/stderr"
     for (c = 1; c <= 13; c++)
       printf "%5d  %6.0f %%  %s%s\n", c, P[c], (ok[c] ? sprintf("%8.1f", S[c]) : "       -"), (c == mejor ? "   <- elegido" : "") > "/dev/stderr"
     if (mejor == "") { print "Ningun canal candidato con datos" > "/dev/stderr"; exit 1 }

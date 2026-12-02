@@ -85,8 +85,22 @@ Opcional para el caso no total: CSA si se detecta la degradación antes de perde
 
 ## 4d. Resultado del diag 22: salto con `ap_up.sh acs` (02/12, 17:14)
 - ✅ El salto funciona de principio a fin: AP en el canal 13 → `ap_down.sh` → 3 barridos → `elige_canal.sh` → AP en el canal 1 → `csi_setup.sh … auto` deja nexmon en `1/20`. **Tiempo de salto en el AP: 6,8 s** (parar, medir y levantar; sin contar la reasociación de los clientes).
-- ⚠️ **Sesgo de los extremos:** eligió el canal **1 (33 % ocupado)** antes que el 2 (7 %) o el 13 (8 %). Puntuaciones: 1 → 44,8; 2 → 49,3; 13 → 49,4. El 1 y el 13 suman menos vecinos, así que salen favorecidos aunque su ocupación propia sea mucho mayor. **Hay que corregir la puntuación**: normalizar por la suma de pesos presentes y/o dar más peso a la ocupación propia, que es el tiempo de aire que se comparte de verdad. Pendiente de decidir.
+- ⚠️ **Sesgo de los extremos:** eligió el canal **1 (33 % ocupado)** antes que el 2 (7 %) o el 13 (8 %). Puntuaciones: 1 → 44,8; 2 → 49,3; 13 → 49,4. El 1 y el 13 suman menos vecinos, así que salen favorecidos aunque su ocupación propia sea mucho mayor. **Corregido** (ver 4e).
 - Pendiente: medir con un cliente conectado cuánto tarda en reasociarse solo.
+
+## 4e. Corrección de `elige_canal.sh`: media ponderada
+La puntuación pasa a ser una **media ponderada** de la ocupación de c−4…c+4, contando solo los canales que existen (1–13):
+- **Peso del propio canal = 2** (`PESO_PROPIO`), porque es el tiempo de aire que el AP compartiría.
+- **Peso de los vecinos = `(22−5·|d|)/22`**, según cuánto se solapan.
+
+Al dividir por la suma de pesos, los extremos ya no salen favorecidos. Pruebas con datos simulados:
+
+| Caso | Antes (suma) | Ahora (media ponderada) |
+| --- | --- | --- |
+| Ocupación del diag 22 | Canal 1 (33 %) ❌ | **Canal 2 (7 %)**; luego el 3 (5 %) y el 13 (8 %) |
+| Ídem con `PESO_PROPIO=1` | – | Canal 2 |
+| Canales 2 y 7 al 100 %, resto al 5 % | – | **Canal 12** (empata con el 13: ninguno se solapa con el 7) |
+| Candidatos `1,6,11` con los datos del diag 22 | – | Canal 1 (es el menos malo de los tres) |
 
 ## 5. Ficheros
 - `diag/SEC1/19_ruido_canales.txt`: barrido de canales 1–13 con ruido (ioctl 135) = 0.
