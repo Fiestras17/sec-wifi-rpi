@@ -3,7 +3,7 @@
 **Fecha:** 19/11/2026 · **Nodos:** SEC1 (punto de acceso) y SEC2 (cliente), Raspberry Pi 4B, Debian 13, kernel 6.18.50+rpt-rpi-v8
 **Estado:** tareas 1 a 6 terminadas; quedan la 7 (matriz de canal) y la 8 (experimento). Las placas se apagaron el 19/11 por la tarde por temperatura.
 
-> **Actualizado el 30/11/2026** (repo `sec-wifi-rpi`): los resultados de §1–§4 son los del 19/11. Desde entonces hay cambios: hora sincronizada con chrony desde el AP (#5, PR #9); `captura.sh` acepta `ya` o `HH:MM:SS` y comprueba `wlan0`; `csi_setup.sh` acepta `todos` (#18); nuevo `csi_espectrograma.py` (#8); MAC de los equipos y filtros (más abajo). La hoja de ruta actual (R1–R7) está en `HANDOFF.md` §8 y en las issues.
+> **Actualizado el 30/11/2026** (repo `sec-wifi-rpi`): los resultados de §1–§4 son los del 19/11. Desde entonces hay cambios: hora sincronizada con chrony desde el AP (#5, PR #9); `captura.sh` acepta `ya` o `HH:MM:SS` y comprueba `wlan0`; `csi_setup.sh` acepta `todos` (#18); nuevo `csi_espectrograma.py` (#8); MAC de los equipos y filtros (más abajo). **01/12:** flujo de trabajo de captura con todos los parámetros, 40/80 MHz comprobados, máscara de 80 MHz y `csi_espectrograma.py` con varios pcap. La hoja de ruta actual (R1–R7) está en `HANDOFF.md` §8 y en las issues.
 
 ## 1. Resumen
 
@@ -40,7 +40,7 @@ Los scripts del proyecto están en `~/sensado/` de cada nodo y se copian en `sen
 | `csi/csi_setup.sh <MAC[,MAC]\|todos> [canal/ancho]` | Configurar nexmon en `wlan0`: filtrar por uno o varios emisores, o `todos` (todo el canal) |
 | `csi/captura.sh <nombre> <s> [ya\|HH:MM:SS\|epoch] [ping_dst]` | Captura de CSI (tcpdump en el UDP 5500), a una hora común en todos los nodos y con tráfico opcional |
 | `csi/pcap_resumen.py <pcap> [s]` | Tramas por MAC, tasa por segundo, RSSI y huecos |
-| `csi/csi_espectrograma.py <pcap> [--mac] [--fc 0x88] [--modo db\|norm\|agc]` | Espectrograma subportadora × tiempo (PNG + `.npz`). Se ejecuta con `~/sensado/venv/bin/python` |
+| `csi/csi_espectrograma.py <pcap> [<pcap>…] [--mac] [--fc 0x88] [--modo db\|norm\|agc] [--crudo]` | Espectrograma subportadora × tiempo (PNG + `.npz`) de uno o varios pcap. Se ejecuta con `~/sensado/venv/bin/python`. Ver «Flujo de trabajo de captura» |
 | `red/ntp_instalar.sh ap\|nodo` | chrony: el AP es la referencia de hora (PR #9; ya instalado en SEC1 y SEC2) |
 
 ## 3. Resultados de las pruebas (datos reales)
@@ -212,6 +212,64 @@ iw dev wtenda link
    Para capturar al momento: `captura.sh <nombre> 60 ya [10.20.0.1]`. Sin el último argumento no hay ping: SEC2 solo recibe las balizas del AP (unas 10/s).
 4. Experimento previsto (tarea 8): `quieto` 120 s con nadie cerca y `movimiento` 120 s con una persona caminando entre las placas. Anotad la hora y lo que pasa.
 5. Pasar los pcaps al PC: `scp proyecto@SEC1.local:sensado/capturas/*.pcap .` (lo mismo con SEC2).
+
+## Flujo de trabajo de captura (R1): configurar → capturar → espectrograma → PC
+
+Resumen en 4 órdenes (SEC2 escuchando al AP de SEC1 en el canal 36 a 20 MHz):
+```bash
+sudo bash ~/sensado/csi/csi_setup.sh 02:00:00:00:00:01 36/20                 # 1. configurar CSI (MAC, canal, BW)
+sudo bash ~/sensado/csi/captura.sh c36_bw20_60s 60 ya 10.20.0.1               # 2. capturar (título, duración, inicio, IP del ping)
+~/sensado/venv/bin/python ~/sensado/csi/csi_espectrograma.py ~/sensado/capturas/*.pcap --fc 0x88 --modo agc   # 3. espectrogramas
+```
+```powershell
+scp "proyecto@SEC2.local:sensado/capturas/*_espectrograma.png" .              # 4. en el PC (PowerShell): traer los PNG
+```
+
+### 1. Configurar la CSI: `csi_setup.sh <MAC|MAC,MAC|todos> [canal/ancho]` (sudo)
+| Parámetro | Valores | Notas |
+| --- | --- | --- |
+| MAC | MAC del emisor (2.ª dirección 802.11), varias separadas por comas, o `todos` | En la red: AP = `02:00:00:00:00:01`, SEC2 = `:02` (ver «Direcciones MAC»). Con `todos` entra todo el canal, incluidas redes vecinas |
+| canal/ancho | `<canal primario>/20`, `/40` u `/80` (por defecto `36/20`) | El canal es el **primario** del emisor; `makecsiparams` calcula el centro. Comprobado: `60/20` → `chanspec 0xd03c` (64 subportadoras), `60/40` → `0xd83e` (128), `60/80` → `0xe23a` (256) |
+
+Hay que lanzarlo **tras cada arranque** (el filtro se pierde) y cada vez que cambie el canal o el ancho.
+
+### 2. Capturar: `captura.sh <título> <duración_s> [inicio] [IP_ping]` (sudo)
+| Parámetro | Valores | Notas |
+| --- | --- | --- |
+| título | texto sin espacios | Nombre del pcap: `~/sensado/capturas/<título>_<SEC1\|SEC2>.pcap`. Recomendado: `<lugar>_c<canal>_bw<ancho>_<duración>[_<filtro>]` |
+| duración_s | segundos | Por defecto 60 |
+| inicio | `ya` (por defecto), `HH:MM[:SS]` o epoch | Con la misma hora en dos nodos capturan a la vez (hora sincronizada con chrony, #5). Si la hora ya pasó, avisa y no captura |
+| IP_ping | IP de destino (opcional) | Ping cada 10 ms durante la captura. **Sin tráfico no hay CSI**: sin ping, SEC2 solo recibe las balizas del AP (~10/s) y SEC1 casi nada |
+
+Comprueba antes que `wlan0` está arriba y fuera de la mesh antigua; al final imprime el resumen (tramas/s por MAC, RSSI, huecos) y da error si hay 0 tramas.
+
+### 3. Espectrograma: `csi_espectrograma.py <pcap> [<pcap> ...] [opciones]`
+Con el Python del venv (`~/sensado/venv/bin/python …` o `source ~/sensado/venv/bin/activate` y `python3 …`; el `python3` del sistema no tiene matplotlib). Acepta **varios pcap o comodines** (`~/sensado/capturas/c60_*.pcap`) con las mismas opciones; si uno falla, sigue con los demás.
+
+| Opción | Por defecto | Para qué |
+| --- | --- | --- |
+| `--mac AA:BB:…` | emisor más frecuente | Qué emisor dibujar (las MAC presentes salen en la línea `MAC: {...}`) |
+| `--fc 0x88` | todos | Tipo de trama: `0x88` datos QoS (recomendado), `0x80` balizas, `0x50` respuestas de sondeo |
+| `--modo db\|norm\|agc` | `db` | `db`: escala del chip (cambia con el AGC); `norm`: amplitud/máximo por trama; `agc`: **dBm por subportadora** compensando con el RSSI (el más útil para comparar) |
+| `--crudo` | no | Todas las subportadoras, sin máscara (para revisar guardas/DC a 40 MHz) |
+| `--out carpeta` | junto al pcap | Carpeta de salida |
+| `--puerto` | 5500 | Puerto UDP de nexmon |
+
+Salidas: `<pcap>_<mac>[_fcXX][_modo][_crudo]_espectrograma.png` y `.npz` (`P[t,k]`, `t`, `t0`, `k`, `rssi`, `fc`, `seq`, `mac`, `nsub`, `chanspec`). Resumen rápido sin gráfica: `python3 ~/sensado/csi/pcap_resumen.py <pcap> [duración]`.
+
+### 4. Traer resultados al PC (PowerShell, desde la carpeta de destino)
+```powershell
+scp "proyecto@SEC2.local:sensado/capturas/*_espectrograma.png" .
+scp "proyecto@SEC2.local:sensado/capturas/<título>_SEC2.pcap" .      # el pcap, para regenerar en el PC
+```
+(Para SEC1, `proyecto@SEC1.local:` o `sec1w:`.) En el PC el script funciona igual con un venv (`numpy` y `matplotlib`).
+
+### Lo aprendido en R1 (01/12, SEC2 contra el router de casa)
+- **Una sola placa contra un router**: no hace falta SEC1. MAC = BSSID del router en esa banda y canal = su primario; se averiguan escaneando con el Tenda (`sudo ip link set wtenda up; sudo iw dev wtenda scan | grep -E "^BSS|SSID:|freq:|primary channel"`) o en Windows con `netsh wlan show interfaces`. Tráfico: si el PC comparte su WiFi con la placa por cable, `IP_ping = 1.1.1.1` hace que el router transmita al PC; **solo sirve si el PC está en la misma banda** que se captura.
+- **40/80 MHz funcionan** (128/256 subportadoras), pero **las balizas solo ocupan su subcanal de 20 MHz** dentro de la rejilla ancha (p. ej. primario 60 en un 80 MHz 52–64: k = 4…60); para ver todo el ancho hacen falta **tramas de datos** (`--fc 0x88`) de un dispositivo conectado en esa banda.
+- Máscara: 20 MHz k = −28…27 sin 0; 80 MHz k = −122…−2 y 3…122 (k = +2 fijo); 40 MHz sin comprobar (`--crudo`).
+- Las «tramas sin CSI» por número de secuencia no son pérdidas cuando el emisor es un router con varios clientes (lleva un contador por destino).
+- Si un script da `Permission denied` al llamarlo sin intérprete: `chmod +x ~/sensado/csi/* ~/sensado/red/*.sh`, o llamarlo con `bash …`/`python3 …`.
 
 ## Paso 6. Apagar las placas y cerrar SSH
 Orden: **primero SEC1 y después SEC2**. Si solo hay un cable (en SEC2), a SEC1 se llega a través de SEC2 por la WiFi, y ese camino desaparece al apagar SEC2.

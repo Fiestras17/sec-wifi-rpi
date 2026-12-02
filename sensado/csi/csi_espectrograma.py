@@ -7,6 +7,7 @@ Uso:
   python csi_espectrograma.py captura.pcap --mac 02:00:00:00:00:01 --fc 0x88
   python csi_espectrograma.py captura.pcap --modo norm      # normalizado por paquete (como el README)
   python csi_espectrograma.py captura.pcap --modo agc       # compensado con el RSSI (dBm por subportadora)
+  python csi_espectrograma.py capturas/prueba_*.pcap --fc 0x88 --modo agc   # varios pcap, mismas opciones
 
 Modos de amplitud:
   db    20*log10|H_k| en la escala interna del chip (cambia con el AGC de cada trama)
@@ -19,7 +20,7 @@ Subportadoras validas a 20 MHz (comprobado el 30/11/2026 con prueba60_SEC1/SEC2,
   Pilotos (+-7, +-21): mismo nivel y variabilidad que los datos, se consideran validos.
   Tramas legadas 802.11a (balizas 0x80, respuestas de sondeo 0x50): k=+-1 sale ~5 dB por debajo y los
   bordes +-27/+-28 no los transmite el emisor; para medir el canal conviene filtrar --fc 0x88 (datos QoS).
-  A 40/80 MHz la mascara es una extrapolacion SIN comprobar.
+  A 80 MHz (01/12, datos VHT80): k = -122..-2 y 3..122. A 40 MHz la mascara sigue SIN comprobar.
 
 Salidas (junto al pcap, o en --out):
   <nombre>_<mac>[_fcXX][_modo]_espectrograma.png   mapa de calor subportadora x tiempo + perfil medio
@@ -92,11 +93,18 @@ def decodificar(tramas):
 
 
 def mascara_validas(nsub):
-    """Subportadoras con CSI fiable. A 20 MHz (comprobado): k = -28..27 sin DC.
-    A 40/80 MHz: misma regla extrapolada (-lim..lim-1 sin |k|<=1), SIN comprobar."""
+    """Subportadoras con CSI fiable (tramas de datos; las balizas solo ocupan su subcanal de 20 MHz).
+    20 MHz (comprobado, 7991 tramas): k = -28..-1 y 1..27.
+    80 MHz (comprobado con datos VHT80 del router de casa, 01/12, ~2000 tramas): k = -122..-2 y 3..122
+           (k = +2 queda fijo/oscuro, como el +28 a 20 MHz).
+    40 MHz: regla extrapolada -58..-2 y 2..57, SIN comprobar (pocas tramas de datos)."""
     k = np.arange(-nsub // 2, nsub // 2)
-    lim = {64: 28, 128: 58, 256: 122}.get(nsub, nsub // 2 - 4)
-    return k, (k >= -lim) & (k < lim) & (np.abs(k) > (0 if nsub == 64 else 1))
+    if nsub == 64:
+        return k, (k >= -28) & (k <= 27) & (k != 0)
+    if nsub == 256:
+        return k, ((k >= -122) & (k <= -2)) | ((k >= 3) & (k <= 122))
+    lim = {128: 58}.get(nsub, nsub // 2 - 4)
+    return k, (k >= -lim) & (k < lim) & (np.abs(k) > 1)
 
 
 def amplitud(csi, rssi, modo):
@@ -138,7 +146,7 @@ def saltos_secuencia(seq, fc, ventana=512):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("pcap")
+    ap.add_argument("pcap", nargs="+", help="uno o varios pcap (admite comodines: capturas/*.pcap)")
     ap.add_argument("--mac", help="MAC emisora (por defecto, la mas frecuente)")
     ap.add_argument("--fc", help="tipo de trama, p.ej. 0x88 (datos QoS) o 0x80 (balizas)")
     ap.add_argument("--modo", choices=["db", "norm", "agc"], default="db",
@@ -148,8 +156,22 @@ def main():
     ap.add_argument("--puerto", type=int, default=5500, help="puerto UDP de nexmon (por defecto 5500)")
     ap.add_argument("--out", help="carpeta de salida")
     a = ap.parse_args()
+    errores = 0
+    for pcap in a.pcap:
+        if len(a.pcap) > 1:
+            print(f"\n===== {pcap}")
+        try:
+            procesar(pcap, a)
+        except (SystemExit, OSError) as e:   # un pcap vacio, inexistente o sin el emisor no detiene los demas
+            print(f"Error en {pcap}: {e}", file=sys.stderr); errores += 1
+    if errores:
+        sys.exit(f"{errores} de {len(a.pcap)} pcap con error")
 
-    d = decodificar(leer_pcap(a.pcap, a.puerto))
+
+def procesar(pcap, a):
+    """Genera el espectrograma (PNG) y la matriz (.npz) de un pcap con las opciones de la linea de comandos."""
+
+    d = decodificar(leer_pcap(pcap, a.puerto))
     nsub = d["csi"].shape[1]
     print(f"{len(d['t'])} tramas CSI, {nsub} subportadoras, chanspec {sorted({hex(c) for c in d['chanspec']})}")
     print("MAC:", {str(m): n for m, n in collections.Counter(d["mac"]).most_common()})
@@ -185,7 +207,7 @@ def main():
     im = ax1.pcolormesh(t, kv, P.T, shading="nearest", cmap="jet", vmin=vmin, vmax=vmax)
     ax1.set_xlabel("tiempo (s)"); ax1.set_ylabel("subportadora k")
     filtro = f", fc={a.fc}" if a.fc else ""
-    ax1.set_title(f"{os.path.basename(a.pcap)} | emisor {mac}{filtro} | modo {a.modo}")
+    ax1.set_title(f"{os.path.basename(pcap)} | emisor {mac}{filtro} | modo {a.modo}")
     fig.colorbar(im, ax=ax2, label=etiqueta)
     ax2.plot(P.mean(axis=0), kv, "k"); ax2.fill_betweenx(kv, P.mean(0) - P.std(0), P.mean(0) + P.std(0), alpha=.3)
     for kp in PILOTOS.get(nsub, ()):
@@ -193,8 +215,8 @@ def main():
     ax2.set_xlabel("media ± desv."); ax2.set_title("perfil (pilotos en rojo)")
     fig.tight_layout()
 
-    base = os.path.join(a.out or os.path.dirname(os.path.abspath(a.pcap)),
-                        os.path.splitext(os.path.basename(a.pcap))[0] + "_" + mac.replace(":", "")
+    base = os.path.join(a.out or os.path.dirname(os.path.abspath(pcap)),
+                        os.path.splitext(os.path.basename(pcap))[0] + "_" + mac.replace(":", "")
                         + (f"_fc{int(a.fc, 16):02x}" if a.fc else "")
                         + ("" if a.modo == "db" else "_" + a.modo) + ("_crudo" if a.crudo else ""))
     os.makedirs(os.path.dirname(base), exist_ok=True)
@@ -202,6 +224,7 @@ def main():
     np.savez(base + ".npz", P=P, t=t, t0=t0, k=kv, rssi=d["rssi"][sel], fc=d["fc"][sel], seq=d["seq"][sel],
              mac=mac, modo=a.modo, nsub=nsub, chanspec=d["chanspec"][sel])
     print("Guardado:", base + "_espectrograma.png", "y", base + ".npz")
+    plt.close(fig)
 
 
 if __name__ == "__main__":
