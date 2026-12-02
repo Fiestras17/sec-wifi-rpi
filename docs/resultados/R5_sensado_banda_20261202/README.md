@@ -112,6 +112,21 @@ Con el Pluto emitiendo ruido de banda ancha a 0 dB en el canal del AP, la ocupac
 
 Así, el canal donde estaba el AP arrastra todo su historial, y una interferencia recién empezada apenas mueve su media. El driver (mt76) pone a cero los demás canales cada vez que el barrido entra en ellos. Solo acumula el canal `[in use]`. **Corrección:** se lee el survey antes y después de cada barrido. Del canal en uso se toma la diferencia entre las dos lecturas, y del resto, el valor nuevo. Ahora cada canal refleja solo lo ocurrido durante el barrido. `escaneos = 0` sigue leyendo los contadores tal cual (solo para pruebas).
 
+## 4g. El Pluto no sube la ocupación: la baja (diag 22c)
+**Pruebas con la versión corregida (§4f):**
+- **Barrido de `elige_canal.sh` a las 18:33**, con un chirp del Pluto a 0 dB (−9…+9 MHz, canal 1): el canal 1 sale con un 13 % con el Pluto lejos y con un 11 % con el Pluto cerca. El AP vuelve a elegir el canal 1.
+- **Medida segundo a segundo del canal del AP**, sin parar el AP (`mide_ocupacion.sh`), con ruido de 18 MHz a 0 dB pegado a la antena (`pluto_interferencia.py --tipo ruido --canal 1 --ancho 18 --ganancia 0 --off 20 --on 20`):
+
+| Tramo (hora de SEC1) | Pluto | Ocupación |
+| --- | --- | --- |
+| 18:39:42 – 18:40:17 | apagado | 9–32 %, variable |
+| **18:40:18 – 18:40:37** | **ruido 18 MHz, 0 dB** | **7–8 %, casi plano** |
+| 18:40:38 – 18:41:09 | apagado | 9–27 %, variable |
+
+**Interpretación:** el *busy time* del `mt76x0u` solo cuenta las tramas WiFi detectadas (preámbulo); no cuenta la energía de una señal que no es WiFi. El ruido tapa las tramas de las redes vecinas y la ocupación baja. Lo que queda (7–8 %) es, probablemente, el tráfico propio del AP. **Con este adaptador, el barrido sirve para evitar redes WiFi vecinas, no para evitar al Pluto.**
+
+**Siguiente paso (pendiente):** diag 23, misma prueba de encender y apagar el Pluto leyendo el contador de falsas detecciones (*false CCA*) y lo que exponga el debugfs de mt76 (requiere sudo), y `iw station dump` (reintentos y fallos) si hay cliente. Si responde: `vigila_canal.sh` detecta la interferencia, `ap_up.sh` excluye el canal afectado (`elige_canal.sh` ya acepta la lista de candidatos) y el barrido elige entre el resto.
+
 ## 5. Ficheros
 - `diag/SEC1/19_ruido_canales.txt`: barrido de canales 1–13 con ruido (ioctl 135) = 0.
 - `diag/SEC1/20_ruido_canales2.txt`: monitor/promisc, `chanim_stats` y contadores `-w`, que fallan.
@@ -119,6 +134,8 @@ Así, el canal donde estaba el AP arrastra todo su historial, y una interferenci
 - `diag/SEC1/21_mt7610u_ap.txt`: regla `.link`, ACS (falla) y AP en el canal 1 con el MT7610U.
 - `diag/SEC1/22_salto_acs.txt`: salto completo con `ap_up.sh acs` (6,8 s) y sesgo de los extremos.
 - `diag/SEC1/22b_salto_acs_corregido.txt`: el mismo salto con `elige_canal.sh` corregido.
+- `diag/SEC1/22c_pluto_ocupacion.txt`: ocupación del canal 1 segundo a segundo con el Pluto encendido y apagado (§4g).
+- `docs/resultados/R5_sensado_banda_20261202/mide_ocupacion.sh`: el script de esa medida.
 - `docs/resultados/R5_sensado_banda_20261202/run_19_ruido.sh`, `run_20_ruido2.sh` y `run_21_mt7610u_ap.sh`: los scripts lanzados en `~/diag/` de SEC1. 
 - `sensado/red/ap_up.sh`, `sensado/red/wtenda_link.sh`, `sensado/csi/csi_setup.sh` y `sensado/red/sta_up.sh` (§4b).
 
