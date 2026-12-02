@@ -56,22 +56,34 @@ Opcional para el caso no total: CSA si se detecta la degradación antes de perde
 - **SEC1 lleva ahora el Archer T2U (MT7610U) de SEC4** como adaptador del AP. El Tenda U11 queda fuera.
 - El TP-Link `2357:0138` de SEC3 se probó en SEC1 y se descartó (sin survey ni CSA).
 - **SEC3 y SEC4 tienen que recuperar o recibir adaptador** antes de seguir con R3 (#12). Hay que acordar el reparto, por ejemplo el Tenda para SEC4. Al cambiar el adaptador hay que revisar la regla `.link` de cada placa.
-- La regla `.link` de SEC1 (`Driver=usb`) no reconoce el `mt76x0u`: sale como `wlan1` con la MAC de fábrica. **`run_21_mt7610u_ap.sh` (incluido aquí, aún sin ejecutar en el momento de este PR)**:
-  - pone la regla genérica de SEC3/SEC4 (`Type=wlan` + `Property=ID_BUS=usb`) → `wtenda`, `02:00:00:00:00:01`, con backup de la anterior;
-  - para el `hostapd` que quedó colgado del Tenda;
-  - mide la ocupación por canal;
-  - levanta el AP en el canal 1.
+- La regla `.link` de SEC1 (`Driver=usb`) no reconoce el `mt76x0u`: sale como `wlan1` con la MAC de fábrica. Se arregla con `red/wtenda_link.sh 01` (ver §4b).
 - Hasta que se ejecute el diag 21, **SEC1 no tiene AP**.
+
+## 4b. Scripts actualizados para el adaptador nuevo (desplegados en SEC1 el 02/12, backup en `~/backups_sec1/scripts_20261202_164546`)
+| Script | Cambio |
+| --- | --- |
+| `red/wtenda_link.sh <NN>` (**nuevo**) | Regla `.link` genérica para cualquier WiFi USB (`Type=wlan` + `Property=ID_BUS=usb`) → `wtenda`, `02:00:00:00:00:<NN>`. Hace backup, avisa si NetworkManager no tiene `wtenda` como no gestionada y la aplica en caliente (`udevadm trigger` filtrado a esa interfaz) o pide reenchufar. Sirve también para SEC3/SEC4 al repartir adaptadores |
+| `red/ap_up.sh` | **`ap_up.sh acs`**: 2,4 GHz con `channel=acs_survey` y `chanlist=1-13`, así que hostapd mide la banda y elige el canal. Añade `country_code=ES` + `ieee80211d=1` (canales 12 y 13), comprueba que existe `wtenda`, **espera a que hostapd esté `ENABLED`** (antes era un `sleep 3` fijo, corto para el ACS) y si falla muestra el log. Indica el canal real |
+| `csi/csi_setup.sh` | **`csi_setup.sh <MAC> auto`**: lee el canal actual de `wtenda` (del AP en SEC1, del AP asociado en los clientes) y configura nexmon a 20 MHz. Es el paso 6 del flujo. Además, **error si se pasan más de 4 MAC** (límite de `makecsiparams -m`, comprobado, #4) |
+| `red/sta_up.sh` | Solo el comentario (ya no dice «Tenda») |
+
+`run_21_mt7610u_ap.sh` usa estos scripts:
+1. `ap_down.sh`
+2. `wtenda_link.sh 01`
+3. survey
+4. `ap_up.sh acs`, con el canal 1 como alternativa
+5. `csi_setup.sh 02:00:00:00:00:02 auto`
 
 ## 5. Ficheros
 - `diag/SEC1/19_ruido_canales.txt`: barrido de canales 1–13 con ruido (ioctl 135) = 0.
 - `diag/SEC1/20_ruido_canales2.txt`: monitor/promisc, `chanim_stats` y contadores `-w`, que fallan.
 - `diag/SEC1/20b_survey_mt7610u.txt`: `iw survey dump` del MT7610U.
 - `docs/resultados/R5_sensado_banda_20261202/run_19_ruido.sh`, `run_20_ruido2.sh` y `run_21_mt7610u_ap.sh`: los scripts lanzados en `~/diag/` de SEC1. El 21 está pendiente.
+- `sensado/red/ap_up.sh`, `sensado/red/wtenda_link.sh`, `sensado/csi/csi_setup.sh` y `sensado/red/sta_up.sh` (§4b).
 
 ## 6. Siguientes pasos
 1. Ejecutar el diag 21 en SEC1 y comprobar que el AP funciona en 2,4 GHz con el MT7610U y que SEC2 se conecta.
-2. Probar el ACS de `hostapd` con el MT7610U (`ap_up.sh` con opción `acs`).
+2. Comprobar el ACS de `hostapd` con el MT7610U (`ap_up.sh acs`, lo prueba el diag 21).
 3. Prueba de salto con el Pluto: AP en el canal X, ruido de banda ancha encima → detectar → ACS → comprobar que los clientes se reasocian solos y medir el tiempo de corte.
-4. Script en los clientes para reconfigurar nexmon tras el salto (punto 6 del flujo).
+4. Reconfigurar nexmon tras el salto: ya existe `csi_setup.sh <MAC> auto`; falta lanzarlo solo cuando el cliente se reasocie.
 5. Repartir adaptadores para SEC3 y SEC4 (#12) y actualizar `CLAUDE.md` (tabla de hardware) cuando se fusione el #25.
