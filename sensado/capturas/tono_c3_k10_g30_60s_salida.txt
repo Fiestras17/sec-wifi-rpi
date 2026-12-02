@@ -1,0 +1,9 @@
+esperando hasta 01:42:30 ...
+inicio 1796085750.018870787 SEC2 -> /home/proyecto/sensado/capturas/tono_c3_k10_g30_60s_SEC2.pcap
+fin 1796085811.030936958
+5643 packets transmitted, 5642 received, 0.0177211% packet loss, time 60991ms
+rtt min/avg/max/mdev = 8.007/10.987/95.860/4.764 ms, pipe 7
+tramas CSI 6062 en 60.0 s (101.0/s)
+  6c:4f:89:67:91:71: 6062 (101.0/s) RSSI min/med/max -62/-54/0
+FC {'0x88': 6062}  nsub {64: 6056, 65: 6}
+  6c:4f:89:67:91:71 por segundo: min 0 / media 101.0 / max 141; huecos >100 ms: 0 (max 69 ms)
