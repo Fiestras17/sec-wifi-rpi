@@ -102,12 +102,15 @@ Al dividir por la suma de pesos, los extremos ya no salen favorecidos. Pruebas c
 | Canales 2 y 7 al 100 %, resto al 5 % | – | **Canal 12** (empata con el 13: ninguno se solapa con el 7) |
 | Candidatos `1,6,11` con los datos del diag 22 | – | Canal 1 (es el menos malo de los tres) |
 
+**Salto real con la versión corregida (diag 22b, 17:21):** AP en el canal 1 → `ap_up.sh acs` → **canal 1** otra vez, ahora por méritos propios. Medido con el AP parado, el 1 tiene un 9 % y sus vecinos 2–4 entre el 9 % y el 11 %: puntuación 10,1. Le siguen el 2 (12,4), el 3 (15,3) y el 13 (15,5, penalizado por el 11 al 40 %). El peor es el 6 (65 %; 37,6). nexmon en `1/20` con `auto`. **Tiempo de salto: 6,8 s.** Después, a las 17:22, el usuario puso el AP en el canal 13 a mano (`ap_up.sh 13`).
+
 ## 5. Ficheros
 - `diag/SEC1/19_ruido_canales.txt`: barrido de canales 1–13 con ruido (ioctl 135) = 0.
 - `diag/SEC1/20_ruido_canales2.txt`: monitor/promisc, `chanim_stats` y contadores `-w`, que fallan.
 - `diag/SEC1/20b_survey_mt7610u.txt`: `iw survey dump` del MT7610U.
 - `diag/SEC1/21_mt7610u_ap.txt`: regla `.link`, ACS (falla) y AP en el canal 1 con el MT7610U.
 - `diag/SEC1/22_salto_acs.txt`: salto completo con `ap_up.sh acs` (6,8 s) y sesgo de los extremos.
+- `diag/SEC1/22b_salto_acs_corregido.txt`: el mismo salto con `elige_canal.sh` corregido.
 - `docs/resultados/R5_sensado_banda_20261202/run_19_ruido.sh`, `run_20_ruido2.sh` y `run_21_mt7610u_ap.sh`: los scripts lanzados en `~/diag/` de SEC1. 
 - `sensado/red/ap_up.sh`, `sensado/red/wtenda_link.sh`, `sensado/csi/csi_setup.sh` y `sensado/red/sta_up.sh` (§4b).
 

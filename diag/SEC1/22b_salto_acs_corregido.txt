@@ -1,0 +1,38 @@
+=== Diag 22 2026-12-02 17:21:12 SEC1
+--- antes: canal 1
+AP parado
+Midiendo la banda de 2,4 GHz en wtenda...
+canal  ocupado  puntuacion (media ponderada: propio x2, vecinos por solape)
+    1       9 %      10.1   <- elegido
+    2      11 %      12.4
+    3       9 %      15.3
+    4       9 %      19.1
+    5      26 %      26.7
+    6      65 %      37.6
+    7      34 %      31.6
+    8      24 %      28.1
+    9      14 %      23.8
+   10      18 %      22.1
+   11      40 %      25.3
+   12      14 %      18.2
+   13       9 %      15.5
+AP arriba en canal 1 (g), elegido por elige_canal.sh
+Interface wtenda
+	ifindex 6
+	wdev 0x400000001
+	addr 02:00:00:00:00:01
+	ssid tfg-star
+	type AP
+	wiphy 4
+	channel 1 (2412 MHz), width: 20 MHz, center1: 2412 MHz
+	txpower 17.00 dBm
+	multicast TXQ:
+		qsz-byt	qsz-pkt	flows	drops	marks	overlmt	hashcol	tx-bytes	tx-packets
+		0	0	48	0	0	0	0	8155		48
+CSI en este canal: sudo bash /home/proyecto/sensado/red/../csi/csi_setup.sh <MAC|todos> auto
+NTP: chrony sirve la hora del AP en 10.20.0.1 (2026-12-02 17:21:19)
+auto: wtenda esta en el canal 1 -> 1/20
+CSI: wlan0 canal 1/20, emisor(es) 02:00:00:00:00:02, params ARABEQAAAQACAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAA==
+chanspec: 0x1001, 1
+--- tiempo de salto (ap_down + medida + ap_up): 6.760055829 s
+=== fin 17:21:19
