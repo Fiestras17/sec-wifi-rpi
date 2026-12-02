@@ -1,0 +1,77 @@
+# R5 (#6): sensado de la banda de 2,4 GHz en el AP para el salto de canal (02/12/2026)
+
+Sesión de Fiestras17 con su agente en SEC1. **Es un estudio previo para R5 (#6), no cierra la issue.** Recoge las decisiones de diseño y qué radio puede medir la ocupación de cada canal.
+
+## 1. Premisas decididas
+1. **Quien decide el salto es el AP (SEC1).** Elige el canal en 2,4 GHz.
+2. **Interferencia TOTAL:** en el canal afectado no se puede transmitir ni recibir nada. Por tanto **el CSA (`hostapd_cli chan_switch`) no sirve como mecanismo principal**: el aviso no llegaría a los clientes. Sí sirve si se salta *antes* de perder el enlace (p. ej. con −20 dB en R2 la CSI ya se degrada y el enlace sigue vivo; con −10 dB se cae).
+3. **Los clientes buscan solos el canal nuevo.** Esto ya funciona sin cambios: `sta_up.sh` lanza `wpa_supplicant` **sin `freq_list` ni `scan_freq`**. Al perder las balizas del AP, recorre todos los canales, encuentra `tfg-star` en el canal nuevo y se reasocia (más DHCP). Hay un corte de varios segundos.
+4. **No vale una rotación fija 1 → 6 → 11.** Supone que la interferencia cae justo en uno de esos canales. Ejemplo: si hay emisiones en los canales 2 y 7, el 1 y el 6 quedan inservibles, el 11 roza el borde del 7 y **el 13 está limpio, pero la rotación nunca lo prueba**. Hay que **medir los 13 canales** y elegir la ventana de 20 MHz más limpia. La rotación fija solo sirve para probar el mecanismo de salto.
+
+Datos de referencia:
+- En España (región `ES`, `DFS-ETSI`) se pueden usar los canales **1–13**; el 14 no.
+- Los canales están separados 5 MHz y cada uno ocupa unos 20 MHz. Un canal se solapa con ±4 canales.
+
+## 2. ¿Qué radio puede medir la ocupación por canal?
+Hace falta que el driver dé `iw survey dump` con tiempo ocupado (CCA) y/o ruido. Con eso, `hostapd` puede usar su **ACS** (`channel=acs_survey`), que mide la banda y elige el canal solo.
+
+| Radio | Chip / driver | `iw survey dump` | CSA (`channel_switch`) | Diagnóstico |
+| --- | --- | --- | --- | --- |
+| `wlan0` (placa, nexmon) | Broadcom BCM43455c0, `brcmfmac` + nexmon_csi 7.45.189 | ❌ nada | – | diag 19, 20 |
+| Tenda U11 (AP hasta hoy) | AIC 8800D80, driver DKMS `aic8800` | ⚠️ lista los canales **sin datos** | ✅ | (comprobado en vivo) |
+| TP-Link `2357:0138` (de SEC3) | Realtek, `rtw88_8822bu` | ❌ nada | ❌ | (comprobado en vivo) |
+| **Archer T2U (de SEC4)** | **MediaTek MT7610U, `mt76x0u`** | ✅ **tiempo activo/ocupado por canal**, 2,4 y 5 GHz | ✅ | **diag 20b** |
+
+### wlan0 con nexmon: ninguna forma de medir (diag 19 y 20)
+- `nexutil -k<canal>/20` **sí cambia de canal** del 1 al 13 (el chanspec se confirma).
+- Ruido de fondo (`WLC_GET_PHY_NOISE`, ioctl 135): **siempre 0**, en modo normal, monitor y promiscuo. Lo más probable es que el firmware solo lo mida asociado a una red.
+- `chanim_stats` (ioctl 262) y los contadores `nexutil -w` **se cuelgan**: sin respuesta y cortados por `timeout 5`. Los ficheros de contadores quedan vacíos.
+- `nexutil` sin `sudo` se cuelga indefinidamente: usar siempre `sudo timeout …`.
+- La CSI tampoco sirve para explorar otros canales: solo hay CSI si llegan tramas WiFi. Un canal vacío y uno bloqueado por interferencia no-WiFi se ven igual (0 tramas).
+
+### MT7610U: sí mide (diag 20b)
+Captura de SEC1 a las 16:40, todavía como `wlan1`, con datos del último escaneo de NetworkManager (unos 65 ms por canal):
+
+| Canal | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Ocupado | 5 % | 8 % | 3 % | 6 % | 31 % | **54 %** | 41 % | 8 % | 5 % | 11 % | 17 % | 22 % | 15 % |
+
+Un escaneo anterior, a las 16:37, dio 77 % en el canal 6 y 3 % en el 3 y el 13. En el laboratorio hay una red ajena fuerte en torno al canal 6.
+
+- No da `noise` en dBm, solo **tiempo activo/ocupado**. Es lo que usa el ACS de `hostapd`.
+- El tiempo ocupado (CCA) cuenta cualquier energía, también la no-WiFi del Pluto. Pero la energía no-WiFi solo cuenta por encima de su umbral (CCA-ED, unos −62 dBm a 20 MHz). Con una interferencia total se supera de sobra. Una interferencia débil no-WiFi puede no verse.
+- Pendiente de comprobar: que el ACS de `hostapd` 2.10 funcione con este driver. Probar `channel=acs_survey`, `chanlist=1-13` y quizá `acs_num_scans`.
+
+## 3. Flujo propuesto para R5
+1. **Detectar** que el canal ha muerto: CSI y tramas de los clientes a 0 y/o ocupación del canal actual cerca del 100 %.
+2. **Medir la banda** con el MT7610U: `iw scan` y `survey dump`, o directamente el ACS.
+3. **Elegir** el canal: menor ocupación, teniendo en cuenta los solapes (un canal ve ±4 vecinos). El ACS ya los tiene en cuenta en 2,4 GHz.
+4. **Volver a levantar el AP** en ese canal: `ap_down.sh` + `ap_up.sh <canal>`, o `ap_up.sh` con ACS. Sin CSA, por la premisa 2.
+5. **Los clientes se reasocian solos** (premisa 3).
+6. **Cada nodo reconfigura nexmon:** lee su canal nuevo con `iw dev wtenda info` y relanza `csi_setup.sh <MAC> <canal>/20`. Sin esto, `wlan0` sigue en el canal viejo y no llega CSI.
+
+Opcional para el caso no total: CSA si se detecta la degradación antes de perder el enlace, o un canal de reserva repartido de antemano mientras hay enlace.
+
+## 4. ⚠️ Cambio de hardware (02/12)
+- **SEC1 lleva ahora el Archer T2U (MT7610U) de SEC4** como adaptador del AP. El Tenda U11 queda fuera.
+- El TP-Link `2357:0138` de SEC3 se probó en SEC1 y se descartó (sin survey ni CSA).
+- **SEC3 y SEC4 tienen que recuperar o recibir adaptador** antes de seguir con R3 (#12). Hay que acordar el reparto, por ejemplo el Tenda para SEC4. Al cambiar el adaptador hay que revisar la regla `.link` de cada placa.
+- La regla `.link` de SEC1 (`Driver=usb`) no reconoce el `mt76x0u`: sale como `wlan1` con la MAC de fábrica. **`run_21_mt7610u_ap.sh` (incluido aquí, aún sin ejecutar en el momento de este PR)**:
+  - pone la regla genérica de SEC3/SEC4 (`Type=wlan` + `Property=ID_BUS=usb`) → `wtenda`, `02:00:00:00:00:01`, con backup de la anterior;
+  - para el `hostapd` que quedó colgado del Tenda;
+  - mide la ocupación por canal;
+  - levanta el AP en el canal 1.
+- Hasta que se ejecute el diag 21, **SEC1 no tiene AP**.
+
+## 5. Ficheros
+- `diag/SEC1/19_ruido_canales.txt`: barrido de canales 1–13 con ruido (ioctl 135) = 0.
+- `diag/SEC1/20_ruido_canales2.txt`: monitor/promisc, `chanim_stats` y contadores `-w`, que fallan.
+- `diag/SEC1/20b_survey_mt7610u.txt`: `iw survey dump` del MT7610U.
+- `docs/resultados/R5_sensado_banda_20261202/run_19_ruido.sh`, `run_20_ruido2.sh` y `run_21_mt7610u_ap.sh`: los scripts lanzados en `~/diag/` de SEC1. El 21 está pendiente.
+
+## 6. Siguientes pasos
+1. Ejecutar el diag 21 en SEC1 y comprobar que el AP funciona en 2,4 GHz con el MT7610U y que SEC2 se conecta.
+2. Probar el ACS de `hostapd` con el MT7610U (`ap_up.sh` con opción `acs`).
+3. Prueba de salto con el Pluto: AP en el canal X, ruido de banda ancha encima → detectar → ACS → comprobar que los clientes se reasocian solos y medir el tiempo de corte.
+4. Script en los clientes para reconfigurar nexmon tras el salto (punto 6 del flujo).
+5. Repartir adaptadores para SEC3 y SEC4 (#12) y actualizar `CLAUDE.md` (tabla de hardware) cuando se fusione el #25.
