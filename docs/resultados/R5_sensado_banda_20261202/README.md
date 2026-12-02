@@ -82,13 +82,18 @@ Opcional para el caso no total: CSA si se detecta la degradación antes de perde
 - ✅ `csi_setup.sh 02:00:00:00:00:02 auto` → nexmon en `1/20` (chanspec `0x1001`).
 - Ocupación medida antes de levantar el AP: canales 2–4 y 12–13 entre el 7 % y el 10 %; 5–6 entre el 41 % y el 50 %.
 - Pendiente: que SEC2 (o SEC3/SEC4) se conecte al AP nuevo en el canal 1.
-- Siguiente: diag 22 (`run_22_salto_acs.sh`), salto con `ap_down.sh` + `ap_up.sh acs` + `csi_setup.sh … auto` y tiempo del salto.
+
+## 4d. Resultado del diag 22: salto con `ap_up.sh acs` (02/12, 17:14)
+- ✅ El salto funciona de principio a fin: AP en el canal 13 → `ap_down.sh` → 3 barridos → `elige_canal.sh` → AP en el canal 1 → `csi_setup.sh … auto` deja nexmon en `1/20`. **Tiempo de salto en el AP: 6,8 s** (parar, medir y levantar; sin contar la reasociación de los clientes).
+- ⚠️ **Sesgo de los extremos:** eligió el canal **1 (33 % ocupado)** antes que el 2 (7 %) o el 13 (8 %). Puntuaciones: 1 → 44,8; 2 → 49,3; 13 → 49,4. El 1 y el 13 suman menos vecinos, así que salen favorecidos aunque su ocupación propia sea mucho mayor. **Hay que corregir la puntuación**: normalizar por la suma de pesos presentes y/o dar más peso a la ocupación propia, que es el tiempo de aire que se comparte de verdad. Pendiente de decidir.
+- Pendiente: medir con un cliente conectado cuánto tarda en reasociarse solo.
 
 ## 5. Ficheros
 - `diag/SEC1/19_ruido_canales.txt`: barrido de canales 1–13 con ruido (ioctl 135) = 0.
 - `diag/SEC1/20_ruido_canales2.txt`: monitor/promisc, `chanim_stats` y contadores `-w`, que fallan.
 - `diag/SEC1/20b_survey_mt7610u.txt`: `iw survey dump` del MT7610U.
 - `diag/SEC1/21_mt7610u_ap.txt`: regla `.link`, ACS (falla) y AP en el canal 1 con el MT7610U.
+- `diag/SEC1/22_salto_acs.txt`: salto completo con `ap_up.sh acs` (6,8 s) y sesgo de los extremos.
 - `docs/resultados/R5_sensado_banda_20261202/run_19_ruido.sh`, `run_20_ruido2.sh` y `run_21_mt7610u_ap.sh`: los scripts lanzados en `~/diag/` de SEC1. 
 - `sensado/red/ap_up.sh`, `sensado/red/wtenda_link.sh`, `sensado/csi/csi_setup.sh` y `sensado/red/sta_up.sh` (§4b).
 
