@@ -3,17 +3,23 @@
 # Desde el 02/12 el adaptador de SEC1 es el Archer T2U (MT7610U, mt76x0u); antes, el Tenda U11 (#6).
 # Uso: sudo bash ap_up.sh [canal|acs]
 #   canal: 36 por defecto; 1..13 => 2,4 GHz
-#   acs:   2,4 GHz, hostapd mide la ocupacion de los canales 1-13 (iw survey) y elige el mas libre.
-#          Requiere un driver con survey (el mt76x0u lo tiene; el Tenda no). Tarda unos segundos.
+#   acs:   2,4 GHz, elige_canal.sh barre los canales 1-13 (iw scan + iw survey: tiempo ocupado) y elige el
+#          mas libre teniendo en cuenta los solapes. Requiere un driver con survey (el mt76x0u lo tiene; el
+#          Tenda no). Tarda unos 3-5 s. (El ACS de hostapd no sirve con el mt76x0u: pide ruido de fondo, diag 21.)
+#          Para un salto de canal: sudo bash ap_down.sh && sudo bash ap_up.sh acs
 set -e
 IF=wtenda; CH=${1:-36}; D=$(dirname "$(readlink -f "$0")")
 [ -f "$D/psk.txt" ] || { echo "Falta $D/psk.txt (contrasena WPA2)"; exit 1; }
 [ -e /sys/class/net/$IF ] || { echo "No existe la interfaz $IF. Comprueba que el adaptador USB esta conectado y la regla"
   echo "/etc/systemd/network/10-wtenda.link (sudo bash $D/wtenda_link.sh 01); 'ip -br link' muestra el nombre actual."; exit 1; }
-if [ "$CH" = acs ]; then MODE=g; CANAL="channel=acs_survey
-chanlist=1-13"
-elif [ "$CH" -le 14 ]; then MODE=g; CANAL="channel=$CH"
-else MODE=a; CANAL="channel=$CH"; fi
+ACS=""
+if [ "$CH" = acs ]; then
+  ACS=1; pkill -f "hostapd.*tfg-star" || true; pkill -f "dnsmasq.*tfg-star" || true; sleep 1
+  ip link set $IF down; iw dev $IF set type managed 2>/dev/null || true; ip link set $IF up
+  echo "Midiendo la banda de 2,4 GHz en $IF..."
+  CH=$(bash "$D/elige_canal.sh" $IF) || { echo "ERROR: elige_canal.sh no ha podido elegir canal"; exit 1; }
+fi
+if [ "$CH" -le 14 ]; then MODE=g; else MODE=a; fi
 CONF=/run/tfg-star-hostapd.conf
 cat > $CONF <<EOF
 interface=$IF
@@ -22,7 +28,7 @@ ssid=tfg-star
 country_code=ES
 ieee80211d=1
 hw_mode=$MODE
-$CANAL
+channel=$CH
 ieee80211n=1
 wmm_enabled=1
 auth_algs=1
@@ -40,7 +46,7 @@ pkill -f "hostapd.*tfg-star" || true; pkill -f "dnsmasq.*tfg-star" || true; slee
 ip link set $IF down; iw dev $IF set type __ap 2>/dev/null || true
 ip addr flush dev $IF; ip addr add 10.20.0.1/24 dev $IF
 hostapd -B -P /run/tfg-star-hostapd.pid -f /var/log/tfg-star-hostapd.log $CONF
-# Esperar a que el AP este emitiendo (con ACS, hostapd primero escanea la banda)
+# Esperar a que el AP este emitiendo
 ESTADO=""
 for i in $(seq 30); do
   ESTADO=$(hostapd_cli -p /run/hostapd -i $IF status 2>/dev/null | sed -n 's/^state=//p')
@@ -53,7 +59,7 @@ dnsmasq --conf-file=/dev/null --pid-file=/run/tfg-star-dnsmasq.pid --interface=$
   --dhcp-leasefile=/run/tfg-star-dnsmasq.leases --log-dhcp --log-facility=/var/log/tfg-star-dnsmasq.log \
   --dhcp-option=3 --dhcp-option=6
 REAL=$(iw dev $IF info | awk '/channel/{print $2; exit}')
-echo "AP arriba en canal $REAL ($MODE)$([ "$CH" = acs ] && echo ', elegido por ACS')"; iw dev $IF info
+echo "AP arriba en canal $REAL ($MODE)$([ -n "$ACS" ] && echo ', elegido por elige_canal.sh')"; iw dev $IF info
 echo "CSI en este canal: sudo bash $D/../csi/csi_setup.sh <MAC|todos> auto"
 # Hora: el AP es la referencia de la red (#5; ver chrony_ap.conf)
 if systemctl is-active -q chrony; then

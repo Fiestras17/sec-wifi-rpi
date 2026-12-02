@@ -63,7 +63,8 @@ Opcional para el caso no total: CSA si se detecta la degradación antes de perde
 | Script | Cambio |
 | --- | --- |
 | `red/wtenda_link.sh <NN>` (**nuevo**) | Regla `.link` genérica para cualquier WiFi USB (`Type=wlan` + `Property=ID_BUS=usb`) → `wtenda`, `02:00:00:00:00:<NN>`. Hace backup, avisa si NetworkManager no tiene `wtenda` como no gestionada y la aplica en caliente (`udevadm trigger` filtrado a esa interfaz) o pide reenchufar. Sirve también para SEC3/SEC4 al repartir adaptadores |
-| `red/ap_up.sh` | **`ap_up.sh acs`**: 2,4 GHz con `channel=acs_survey` y `chanlist=1-13`, así que hostapd mide la banda y elige el canal. Añade `country_code=ES` + `ieee80211d=1` (canales 12 y 13), comprueba que existe `wtenda`, **espera a que hostapd esté `ENABLED`** (antes era un `sleep 3` fijo, corto para el ACS) y si falla muestra el log. Indica el canal real |
+| `red/elige_canal.sh [if] [escaneos] [canales]` (**nuevo**, tras el diag 21) | Sustituye al ACS de hostapd. Hace 3 barridos de 1–13 (`iw scan freq …`) y suma el tiempo ocupado/activo de `iw survey dump`. Puntúa cada candidato con la ocupación de c−4…c+4 pesada por el solape, peso `(22−5·|d|)/22` (1; 0,77; 0,55; 0,32; 0,09). Gana la puntuación más baja. Devuelve el canal por stdout y la tabla por stderr. Con `escaneos=0` usa el último escaneo, sin sudo. Probado en SEC1 sin escanear: elige el 13 (10 % propio; vecinos 11–12 entre el 17 % y el 21 %). Con los datos del diag 20b elige el 1. Nota: los canales de los extremos (1, 13) tienen menos vecinos y salen favorecidos; es físicamente correcto (fuera de 1–13 no hay canales WiFi), pero conviene saberlo |
+| `red/ap_up.sh` | **`ap_up.sh acs`**: para el AP, pone `wtenda` en managed, llama a `elige_canal.sh` y levanta el AP en el canal elegido. Salto de canal: `sudo bash ap_down.sh && sudo bash ap_up.sh acs`. La primera versión usaba `channel=acs_survey` de hostapd, que falla con el mt76x0u (diag 21). Añade `country_code=ES` + `ieee80211d=1` (canales 12 y 13), comprueba que existe `wtenda`, **espera a que hostapd esté `ENABLED`** (antes era un `sleep 3` fijo, corto para el ACS) y si falla muestra el log. Indica el canal real |
 | `csi/csi_setup.sh` | **`csi_setup.sh <MAC> auto`**: lee el canal actual de `wtenda` (del AP en SEC1, del AP asociado en los clientes) y configura nexmon a 20 MHz. Es el paso 6 del flujo. Además, **error si se pasan más de 4 MAC** (límite de `makecsiparams -m`, comprobado, #4) |
 | `red/sta_up.sh` | Solo el comentario (ya no dice «Tenda») |
 
@@ -81,6 +82,7 @@ Opcional para el caso no total: CSA si se detecta la degradación antes de perde
 - ✅ `csi_setup.sh 02:00:00:00:00:02 auto` → nexmon en `1/20` (chanspec `0x1001`).
 - Ocupación medida antes de levantar el AP: canales 2–4 y 12–13 entre el 7 % y el 10 %; 5–6 entre el 41 % y el 50 %.
 - Pendiente: que SEC2 (o SEC3/SEC4) se conecte al AP nuevo en el canal 1.
+- Siguiente: diag 22 (`run_22_salto_acs.sh`), salto con `ap_down.sh` + `ap_up.sh acs` + `csi_setup.sh … auto` y tiempo del salto.
 
 ## 5. Ficheros
 - `diag/SEC1/19_ruido_canales.txt`: barrido de canales 1–13 con ruido (ioctl 135) = 0.
@@ -92,7 +94,7 @@ Opcional para el caso no total: CSA si se detecta la degradación antes de perde
 
 ## 6. Siguientes pasos
 1. Ejecutar el diag 21 en SEC1 y comprobar que el AP funciona en 2,4 GHz con el MT7610U y que SEC2 se conecta.
-2. Comprobar el ACS de `hostapd` con el MT7610U (`ap_up.sh acs`, lo prueba el diag 21).
+2. Comprobar `ap_up.sh acs` con `elige_canal.sh` (diag 22).
 3. Prueba de salto con el Pluto: AP en el canal X, ruido de banda ancha encima → detectar → ACS → comprobar que los clientes se reasocian solos y medir el tiempo de corte.
 4. Reconfigurar nexmon tras el salto: ya existe `csi_setup.sh <MAC> auto`; falta lanzarlo solo cuando el cliente se reasocie.
 5. Repartir adaptadores para SEC3 y SEC4 (#12) y actualizar `CLAUDE.md` (tabla de hardware) cuando se fusione el #25.
