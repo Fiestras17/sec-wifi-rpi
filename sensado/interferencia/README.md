@@ -5,6 +5,7 @@ Scripts que se ejecutan **en el PC** con el Pluto conectado por USB (red `192.16
 | Script | Qué hace |
 | --- | --- |
 | `pluto_tono.py` | Tono continuo (CW) en una subportadora de un canal WiFi, con horario de encendido y apagado |
+| `pluto_interferencia.py` | Tono, multitono, barrido (chirp) o ruido de banda ancha, con el mismo horario. Añadido el 02/12 tras la prueba de jamming de R5 (ver más abajo y `HANDOFF.md` §8) |
 
 ## Preparar el PC (una vez)
 1. venv con las librerías (en el clon del repo):
@@ -59,3 +60,13 @@ sudo bash ~/sensado/csi/captura.sh tono_c4_k10_g60_60s 60 18:30:00 1.1.1.1
 ~/sensado/venv/bin/python ~/sensado/csi/csi_espectrograma.py ~/sensado/capturas/tono_c4_*.pcap --mac <BSSID_router_2G4> --fc 0x88 --modo db
 ```
 Qué se espera: una franja en k ≈ +10 entre los segundos 20 y 40, **muy variable de trama a trama** (el tono se suma al preámbulo con fase distinta en cada trama); con potencia alta, el AGC baja la ganancia (en `db` cae todo el espectro) y la compensación `agc` sobrestima el nivel porque el RSSI incluye el tono; si es muy fuerte, menos tramas con CSI. Repetir variando `--ganancia` (−60, −40, −20…) y `--k`.
+
+## `pluto_interferencia.py` y el jamming de R5 (02/12)
+Probado en una red de pruebas aislada (SEC3 de AP, SEC4 de cliente), sin tocar `tfg-star`. Detalle completo en `HANDOFF.md` §8; resumen:
+
+- **Lo que decide si corta el enlace es el RSSI, no el tipo de interferencia.** Con el enlace muy fuerte (−33 dBm, equipos a 1 m) nada cortaba el ping, solo degradaba la CSI. Separando los equipos a −54 dBm, sí se cortó.
+- **A ese RSSI, lo que corta es que la energía llegue, con potencia suficiente, a una subportadora piloto (k=±7 o k=±21):** `--tipo tono --ganancia 0` sobre cualquiera de los 4 pilotos corta el enlace por completo mientras dura (probado sostenido 60 s → corte de 66,7 s). `--tipo ruido --ancho 18 --ganancia 0` (todo el canal) también, porque de paso cruza los pilotos.
+- **Lo que no corta:** ruido estrecho que no llega a ningún piloto (p. ej. `--ancho 2 --desplaz 0`), y `--tipo multitono` (la potencia se reparte entre los tonos y cada uno queda demasiado débil).
+- El corte dura lo que dura la interferencia más el tiempo de reconexión de `wpa_supplicant` (~5-7 s): no es un ciclo que se recupere solo mientras el Pluto sigue encendido.
+
+Pendiente: repetir con `tfg-star` montada (SEC1 de AP) para confirmar que corta también la red de producción.
