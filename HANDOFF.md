@@ -174,6 +174,14 @@ Cada tarea es una issue con la etiqueta `hoja-de-ruta`; el responsable va en la 
 | R3 | Configurar SEC3 y SEC4 como clientes del AP, igual que SEC2 | #12 | agentes | Preparadas el 01/12; falta la prueba con SEC1 |
 | R4 | Todas las placas en el AP y espectrograma del tráfico en tiempo real | #13 | mixto | #4, #12, #14 |
 | R5 | Salto de canal dinámico con una placa según el RSSI, con ruido de banda ancha del ADALM-Pluto | #6 | equipo (agentes: consulta) | — |
+
+**R5, estado al 02/12 (pausa hasta la semana que viene):**
+- **El jamming por energía sí corta el enlace, pero solo si el RSSI es lo bastante bajo.** Con el AP y el cliente muy cerca (RSSI ≈ −33 dBm) ninguna interferencia del Pluto cortaba el ping, solo degradaba la CSI (visto el 01–02/12). Separando los equipos a un RSSI ≈ −54 dBm, un **tono único a máxima potencia sobre una subportadora piloto** (k=±7 o k=±21) corta el enlace por completo mientras está encendido (probado sostenido 60 s → corte de 66,7 s) y lo mantiene caído mientras dure. El ruido ancho (18 MHz) también corta, porque de paso cruza los pilotos; el ruido fuera de los pilotos y repartir la potencia en varios tonos a la vez (multitono) no cortan nada. Detalle en un informe personal (no en git), disponible si hace falta.
+- **Con dos ADALM-Pluto (uno de interferencia, otro para graficar/medir el espectro), el interferente solo puede estar en una de dos posiciones**, con implicaciones distintas para la detección:
+  1. **Junto al AP:** el AP deja de poder comunicarse con cualquier equipo de la red y de coordinar el tráfico (la detección es del propio AP, y afecta a todos los clientes a la vez).
+  2. **Junto a un STA:** el AP debe detectar que ese STA en concreto se ha vuelto inalcanzable (fallo localizado a un enlace, el resto de clientes siguen bien).
+- **Decisión confirmada:** en los dos casos, **el AP es quien decide el salto de canal**; los STA, tras un tiempo sin recibir tráfico del AP, lo buscan solos (ya implementado: `sta_up.sh` sin `freq_list` fuera de 2,4 GHz + `bss_expiration_scan_count=1`).
+- **Siguiente sesión:** seguir con el código de sensado ya en SEC1 (ACS/`elige_canal.sh`, PR #26, sin fusionar); optimizar el modelo de interferencia para concentrar la energía en los pilotos en vez de repartirla; y hacer una prueba completa con la red `tfg-star` montada (SEC1 de AP, con SEC1/SEC2/SEC3/SEC4), para confirmar que corta también el enlace de producción y no solo la red de pruebas aislada de hoy.
 | R6 | Dataset de espectrogramas en 3 clases: sin interferencia, chirp y banda ancha | #15 | equipo | #14, #1 |
 | R7 | Entrenar la CNN y desplegarla en las placas (detección + salto de canal) | #16 | equipo | #6, #15, #14 |
 
