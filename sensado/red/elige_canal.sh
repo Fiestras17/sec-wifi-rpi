@@ -4,9 +4,14 @@
 # Uso: sudo bash elige_canal.sh [interfaz] [escaneos] [canales]
 #   interfaz: wtenda por defecto. Tiene que estar arriba y NO en modo AP (parar antes el AP: ap_down.sh)
 #   escaneos: barridos de la banda que se suman (3 por defecto, ~1 s cada uno). 0 = no escanear y usar
-#             los datos del ultimo escaneo (sirve sin sudo, para pruebas)
+#             los contadores tal cual (acumulados; sirve sin sudo, solo para pruebas)
 #   canales:  candidatos, p. ej. 1-13 (por defecto), 1-11 o 1,6,11
 # Salida: el canal elegido por stdout (solo el numero); la tabla de medidas por stderr.
+# Los contadores de 'iw survey dump' (active/busy time) son ACUMULADOS: el canal en el que estaba la
+# interfaz (el del AP) arrastra todo su historial (p. ej. 20 min) y una interferencia que acaba de empezar
+# apenas mueve su media. Los demas canales los pone a cero el driver (mt76) cada vez que el barrido entra
+# en ellos. Por eso se lee el survey antes y despues de cada barrido: del canal '[in use]' se usa la
+# diferencia entre las dos lecturas, y del resto el valor nuevo. Cada canal refleja solo ese barrido.
 # Puntuacion de cada candidato c: media ponderada de la ocupacion de los canales c-4..c+4 que existen (1-13):
 #   peso del propio canal = PESO_PROPIO (2 por defecto: es el tiempo de aire que el AP compartiria)
 #   peso de un vecino a distancia d = (22 - 5*|d|)/22 (0,77; 0,55; 0,32; 0,09), segun cuanto se solapan.
@@ -22,14 +27,27 @@ CAND=""; for t in ${LISTA//,/ }; do
 done
 FREQS=$(for c in $(seq 1 13); do echo -n "$((2407 + 5 * c)) "; done)
 T=$(mktemp); trap 'rm -f $T' EXIT
-leer() { $IW dev $IF survey dump 2>/dev/null | awk '/frequency/{f=$2} /active time/{a=$4} /busy time/{if (f < 2480) print f, $4, a}' >> $T; }
+# survey -> lineas "frecuencia busy active en_uso(0/1)" de 2,4 GHz (valores del driver)
+survey() { $IW dev $IF survey dump 2>/dev/null | awk '/frequency/{f=$2; u=/in use/} /active time/{a=$4}
+  /busy time/{if (f < 2480) print f, $4, a, u}'; }
+leer() { survey | awk '{print $1, $2, $3}' >> $T; }
+# delta <antes> <despues>: lo ocurrido en el barrido, por canal, anadido a $T. Canal en uso: diferencia
+# entre lecturas (si el contador no ha vuelto a empezar); resto: valor nuevo (el driver los pone a cero).
+delta() {
+  awk 'NR == FNR { b[$1] = $2; a[$1] = $3; next }
+       { db = $2; da = $3
+         if ($4 == 1 && ($1 in a) && $3 >= a[$1] && $2 >= b[$1]) { db = $2 - b[$1]; da = $3 - a[$1] }
+         if (da > 0) print $1, db, da }' "$1" "$2" >> $T
+}
 if [ "$N" -gt 0 ]; then
   $IW dev $IF info 2>/dev/null | grep -q "type AP" && { echo "$IF esta en modo AP: para antes el AP (ap_down.sh)" >&2; exit 1; }
   ip link set $IF up 2>/dev/null
+  T0=$(mktemp); T1=$(mktemp); trap 'rm -f $T $T0 $T1' EXIT
   for i in $(seq $N); do
+    survey > $T0
     $IW dev $IF scan freq $FREQS >/dev/null 2>&1 || { sleep 1; $IW dev $IF scan freq $FREQS >/dev/null 2>&1; } \
       || { echo "Fallo el escaneo $i en $IF (¿sin sudo o interfaz ocupada?)" >&2; exit 1; }
-    leer
+    survey > $T1; delta $T0 $T1
   done
 else
   leer

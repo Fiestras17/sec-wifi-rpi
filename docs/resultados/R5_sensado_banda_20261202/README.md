@@ -105,6 +105,13 @@ Al dividir por la suma de pesos, los extremos ya no salen favorecidos. Pruebas c
 
 **Salto real con la versión corregida (diag 22b, 17:21):** AP en el canal 1 → `ap_up.sh acs` → **canal 1** otra vez, ahora por méritos propios. Medido con el AP parado, el 1 tiene un 9 % y sus vecinos 2–4 entre el 9 % y el 11 %: puntuación 10,1. Le siguen el 2 (12,4), el 3 (15,3) y el 13 (15,5, penalizado por el 11 al 40 %). El peor es el 6 (65 %; 37,6). nexmon en `1/20` con `auto`. **Tiempo de salto: 6,8 s.** Después, a las 17:22, el usuario puso el AP en el canal 13 a mano (`ap_up.sh 13`).
 
+## 4f. Corrección de `elige_canal.sh`: contadores acumulados
+Con el Pluto emitiendo ruido de banda ancha a 0 dB en el canal del AP, la ocupación medida apenas cambiaba. La causa es que **`iw survey dump` da contadores acumulados**. Lectura en SEC1 a las ~18:20, con el AP en el canal 1:
+- **Canal 1:** 1 174 452 ms de tiempo activo (unos 20 min de AP) y un 10 % de media. Entre dos lecturas separadas 3 s, la ocupación era del **15,7 %**.
+- **Resto de canales:** ~64 ms cada uno, que es solo el último barrido.
+
+Así, el canal donde estaba el AP arrastra todo su historial, y una interferencia recién empezada apenas mueve su media. El driver (mt76) pone a cero los demás canales cada vez que el barrido entra en ellos. Solo acumula el canal `[in use]`. **Corrección:** se lee el survey antes y después de cada barrido. Del canal en uso se toma la diferencia entre las dos lecturas, y del resto, el valor nuevo. Ahora cada canal refleja solo lo ocurrido durante el barrido. `escaneos = 0` sigue leyendo los contadores tal cual (solo para pruebas).
+
 ## 5. Ficheros
 - `diag/SEC1/19_ruido_canales.txt`: barrido de canales 1–13 con ruido (ioctl 135) = 0.
 - `diag/SEC1/20_ruido_canales2.txt`: monitor/promisc, `chanim_stats` y contadores `-w`, que fallan.
