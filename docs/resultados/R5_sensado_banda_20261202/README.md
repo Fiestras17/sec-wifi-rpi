@@ -74,11 +74,20 @@ Opcional para el caso no total: CSA si se detecta la degradación antes de perde
 4. `ap_up.sh acs`, con el canal 1 como alternativa
 5. `csi_setup.sh 02:00:00:00:00:02 auto`
 
+## 4c. Resultado del diag 21 (02/12, 16:48)
+- ✅ Regla `.link` aplicada en caliente, sin reenchufar: el MT7610U sale como `wtenda`, `02:00:00:00:00:01`. Backup de la regla del Tenda en `~/backups_sec1/link_20261202_164758/`.
+- ❌ **El ACS de hostapd 2.10 NO funciona con el `mt76x0u`:** `ACS: Surveys have insufficient data` → `ACS: Failed to start`. El ACS de hostapd exige que el survey traiga **ruido de fondo (noise floor)** además del tiempo ocupado, y este driver solo da tiempos (ver diag 20b). Por tanto `ap_up.sh acs` no sirve con este adaptador: **hay que elegir el canal con un script propio** a partir del tiempo ocupado.
+- ✅ Alternativa: AP en el **canal 1 (2,4 GHz)**, `hostapd` `ENABLED`, dnsmasq arriba, 17 dBm.
+- ✅ `csi_setup.sh 02:00:00:00:00:02 auto` → nexmon en `1/20` (chanspec `0x1001`).
+- Ocupación medida antes de levantar el AP: canales 2–4 y 12–13 entre el 7 % y el 10 %; 5–6 entre el 41 % y el 50 %.
+- Pendiente: que SEC2 (o SEC3/SEC4) se conecte al AP nuevo en el canal 1.
+
 ## 5. Ficheros
 - `diag/SEC1/19_ruido_canales.txt`: barrido de canales 1–13 con ruido (ioctl 135) = 0.
 - `diag/SEC1/20_ruido_canales2.txt`: monitor/promisc, `chanim_stats` y contadores `-w`, que fallan.
 - `diag/SEC1/20b_survey_mt7610u.txt`: `iw survey dump` del MT7610U.
-- `docs/resultados/R5_sensado_banda_20261202/run_19_ruido.sh`, `run_20_ruido2.sh` y `run_21_mt7610u_ap.sh`: los scripts lanzados en `~/diag/` de SEC1. El 21 está pendiente.
+- `diag/SEC1/21_mt7610u_ap.txt`: regla `.link`, ACS (falla) y AP en el canal 1 con el MT7610U.
+- `docs/resultados/R5_sensado_banda_20261202/run_19_ruido.sh`, `run_20_ruido2.sh` y `run_21_mt7610u_ap.sh`: los scripts lanzados en `~/diag/` de SEC1. 
 - `sensado/red/ap_up.sh`, `sensado/red/wtenda_link.sh`, `sensado/csi/csi_setup.sh` y `sensado/red/sta_up.sh` (§4b).
 
 ## 6. Siguientes pasos
