@@ -118,9 +118,11 @@ En las placas, además: `~/sensado/venv`, `~/sensado/wheelhouse` (wheels para in
 - Captura sincronizada de 60 s: 61,6 tramas/s en SEC1 y 71,5/s en SEC2, sin huecos > 100 ms.
 - Evaluación de librerías; venv instalado en las dos Pi.
 - `INFORME_estrella_CSI.md` y `CLAUDE.md` actualizados.
+- **01/12: SEC3 y SEC4 preparadas como clientes** (R3, #12): kernel 6.18.60 retenido, nexmon en `wlan0`, `wtenda` :03 (TP-Link `rtw88_8822bu`) y :04 (Archer T2U `mt76x0u`), chrony, venv y scripts. CSI probada contra el router de casa en las dos (731 y 1351 tramas en 15 s). Acceso en paralelo por dos adaptadores USB-Ethernet: SEC3 192.168.137.3 (con internet) y SEC4 192.168.138.4 (solo SSH). Detalles en `CLAUDE.md`, «SEC3 y SEC4».
+- 01/12: R1 (40/80 MHz) y R2 (tono con el ADALM-Pluto) avanzados en los PR #23 y #24.
 
 **En curso**
-- Nada a medias. La última conversación (25/11) trató sobre capturar todo el canal sin `-m` (ver §6); no se llegó a implementar.
+- R3 (#12): falta copiar `psk.txt` a SEC3/SEC4 y probar `sta_up.sh` contra el AP de SEC1 (y la hora con chrony). SEC4 ha tenido falta de tensión (`throttled=0x50000`): cambiar su fuente.
 
 **Pendiente**
 - Hoja de ruta R1–R7: ver §8.
@@ -169,7 +171,7 @@ Cada tarea es una issue con la etiqueta `hoja-de-ruta`; el responsable va en la 
 | --- | --- | --- | --- | --- |
 | R1 | Capturas variando canal, ancho de banda, duración y filtro (MAC concreta, varias o todo el canal) | #10 | equipo | #4 |
 | R2 | Una placa + interferencia de tono continuo; ver su efecto en el espectrograma | #11 | equipo | — |
-| R3 | Configurar SEC3 y SEC4 como clientes del AP, igual que SEC2 | #12 | agentes | #5; dongle de SEC4 sin evaluar |
+| R3 | Configurar SEC3 y SEC4 como clientes del AP, igual que SEC2 | #12 | agentes | Preparadas el 01/12; falta la prueba con SEC1 |
 | R4 | Todas las placas en el AP y espectrograma del tráfico en tiempo real | #13 | mixto | #4, #12, #14 |
 | R5 | Salto de canal dinámico con una placa según el RSSI, con ruido de banda ancha del ADALM-Pluto | #6 | equipo (agentes: consulta) | — |
 | R6 | Dataset de espectrogramas en 3 clases: sin interferencia, chirp y banda ancha | #15 | equipo | #14, #1 |
@@ -178,7 +180,7 @@ Cada tarea es una issue con la etiqueta `hoja-de-ruta`; el responsable va en la 
 Tareas de apoyo de los agentes: #4 (`csi_setup.sh` con varias MAC o todo el canal), #14 (espectrograma en tiempo real), #1 (`csi_matrix.py`: rejilla temporal fija y métricas por ventana), #5 (sincronización de hora, PR #9) y #3 (documentación). La #2 (experimento con los nodos quietos y con movimiento) queda **aplazada** (decisión del 30/11): se evaluará al terminar R1–R7.
 
 Avisos que se repiten en varias tareas:
-- **Hardware de R3 (decidido en #12):** los 2 Tenda U11 están en SEC1 y SEC2 y no se compran más. SEC3 lleva el TP-Link (`rtw88_8822bu`, driver en el kernel; modelo **[POR CONFIRMAR]**) y SEC4 el dongle de un compañero (sin evaluar: inventario con `lsusb` e `iw phy` antes de nada). La interfaz se sigue llamando `wtenda` (MAC `…:03` y `…:04`) para no tocar los scripts. `wlan0` sigue reservado a nexmon.
+- **Hardware de R3 (decidido en #12):** los 2 Tenda U11 están en SEC1 y SEC2 y no se compran más. SEC3 lleva el TP-Link `2357:0138` (`rtw88_8822bu`) y SEC4 el TP-Link Archer T2U (MT7610U, `mt76x0u`), los dos con driver en el kernel. La interfaz se sigue llamando `wtenda` (MAC `…:03` y `…:04`) para no tocar los scripts. `wlan0` sigue reservado a nexmon.
 - **ADALM-Pluto (R2, R5, R6):** de fábrica cubre 325 MHz–3,8 GHz y no llega a 5 GHz. Para el canal 36 se configura como AD9364 por software (`fw_setenv attr_val ad9364`, 70 MHz–6 GHz; procedimiento en #6). Fuera de especificación: menos potencia y posibles espurias. Falta comprobarlo con nuestra versión de firmware **[POR CONFIRMAR]**; si falla, se trabaja en 2,4 GHz.
 - **Normativa:** las interferencias se generan con montaje conducido (cable + atenuadores) o en jaula, con potencia mínima y sin afectar a redes ajenas.
 - **Máscara de subportadoras:** comprobada solo a 20 MHz (`csi_espectrograma.py`); a 40/80 MHz hay que revisarla en R1.

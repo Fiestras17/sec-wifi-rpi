@@ -10,7 +10,7 @@ Este repositorio (`Fiestras17/sec-wifi-rpi`) lo usan dos personas, cada una con 
 - **Reservar el trabajo:** quien empiece una issue se la asigna (`gh issue edit <n> --add-assignee @me`) o deja un comentario. No trabajar en una issue asignada a la otra persona.
 - **Una rama por issue**, nombrada `<n>-descripcion-corta` (p. ej. `1-csi-matrix`), y **PR hacia `main`** que cite la issue (`Closes #1`). **Nunca hacer push directo a `main`.** Fusiona el PR la otra persona, o la misma con el visto bueno de la otra.
 - **Commits** en español, en imperativo y citando la issue: `Añade decodificador de csi_matrix.py (#1)`. Hacer commit y push solo con el visto bueno de la persona a la que asiste el agente.
-- **Placas:** solo una persona y su agente trabajan en cada placa a la vez. Avisar en la issue antes de tocar SEC1 o SEC2 (reinicios, firmware, AP o cliente). Los resultados van a `diag/SECx/` con la numeración de las placas (el siguiente libre: 16 en SEC1 y 18 en SEC2).
+- **Placas:** solo una persona y su agente trabajan en cada placa a la vez. Avisar en la issue antes de tocar SEC1 o SEC2 (reinicios, firmware, AP o cliente). Los resultados van a `diag/SECx/` con la numeración de las placas (el siguiente libre: 16 en SEC1, 18 en SEC2, 06 en SEC3 y 06 en SEC4).
 - **Código de las placas:** la fuente es `sensado/` en el repo. Al cambiar un script, copiarlo a `~/sensado/` de la placa (y viceversa si se edita allí) en el mismo PR.
 - **Finales de línea:** `.gitattributes` fuerza LF en `.sh` y `.py`; en Windows no hace falta `sed -i 's/\r$//'` con los ficheros del repo.
 - **Secretos:** nunca en el repo (ver `.gitignore`). `psk.txt`, contraseñas y claves SSH se quedan en las placas o en cada PC.
@@ -33,9 +33,9 @@ Nodo de referencia ya montado: **SEC2**. El resto de nodos se replican a partir 
 ## Red en estrella + CSI (desde el 19/11) — LEER PRIMERO
 
 - Estado, datos de las pruebas y guía de despliegue manual en **`INFORME_estrella_CSI.md`** (esta carpeta). Copias: código en `sensado/`, pcaps en `sensado/capturas/` y diagnósticos en `diag_SEC1/` y `diag_SEC2/`.
-- **SEC1** = punto de acceso `tfg-star` (Tenda `wtenda` 02:00:00:00:00:01, 10.20.0.1, canal 36/20, driver kilam994 MCU0). **SEC2** = cliente (`wtenda` 02:00:00:00:00:02, 10.20.0.20 por DHCP, driver legacy-mcu1). nexmon_csi en el `wlan0` de los dos.
+- **SEC1** = punto de acceso `tfg-star` (Tenda `wtenda` 02:00:00:00:00:01, 10.20.0.1, canal 36/20, driver kilam994 MCU0). **SEC2** = cliente (`wtenda` 02:00:00:00:00:02, 10.20.0.20 por DHCP, driver legacy-mcu1). nexmon_csi en el `wlan0` de los dos. **SEC3 y SEC4** (desde el 01/12) están preparadas como clientes igual que SEC2 (`wtenda` :03 y :04), pero aún sin probar contra el AP: ver «SEC3 y SEC4» más abajo.
 - Scripts en `~/sensado/{red,csi}` de cada nodo. **Nada es persistente:** tras arrancar hay que lanzar `ap_up.sh`, `sta_up.sh` y `csi_setup.sh`. Si una placa tiene la mesh antigua (`batman.service`, IBSS `mesh-net` en `wlan0`, canal 1), la CSI sale vacía: `sudo bash ~/sensado/red/mesh_off.sh` una vez por placa (#19).
-- Solo hay un cable Ethernet (en el PC del usuario). Con el cable en SEC2 se llega a SEC1 por `ssh sec1w` (ProxyJump por la WiFi; SEC1 no tiene internet por esa vía).
+- Desde el 01/12 el PC del usuario tiene **dos adaptadores USB-Ethernet**: `Ethernet` (conexión compartida de Windows, 192.168.137.1, con internet) y `Ethernet 3` (IP fija 192.168.138.1, sin internet). Windows solo comparte internet hacia un adaptador. Con SEC2 en el cable se llega a SEC1 por `ssh sec1w` (ProxyJump por la WiFi; SEC1 no tiene internet por esa vía).
 - El reloj de SEC1 se desvía sin NTP: sincronizarlo con SEC2 antes de las capturas conjuntas.
 - SEC1: `ssh proyecto@SEC1.local` (clave `id_ed25519_sec1`), copias de seguridad en `~/backups_sec1/`, siguiente diagnóstico `~/diag/16_…`.
 
@@ -78,14 +78,33 @@ Nodo de referencia ya montado: **SEC2**. El resto de nodos se replican a partir 
 
 **Alimentación:** con la fuente antigua había subtensión (16 avisos). Con la nueva, `throttled=0x0`. Revisar `vcgencmd get_throttled` si el dongle falla.
 
+## SEC3 y SEC4 (01/12/2026)
+
+Imagen nueva (Debian 13, **kernel 6.18.60**, más nuevo que el 6.18.50 de SEC1/SEC2), configuradas como SEC2 salvo la conexión a `tfg-star` (falta `psk.txt` y probar `sta_up.sh` contra SEC1). Estado en la issue #12.
+
+| | SEC3 | SEC4 |
+| --- | --- | --- |
+| Acceso | `ssh SEC3` → **192.168.137.3** (adaptador `Ethernet`, con internet) | `ssh SEC4` → **192.168.138.4** (adaptador `Ethernet 3`, sin internet). También tiene 192.168.137.4 si se conecta al adaptador `Ethernet` |
+| `eth0` | Perfil NM `eth0-sec`, IP fija, puerta de enlace 192.168.137.1 (métrica 700) | Perfil NM `eth0-sec` con las dos IP |
+| Dongle | TP-Link `2357:0138`, `rtw88_8822bu` (kernel) | TP-Link Archer T2U, MT7610U `148f:761a`, `mt76x0u` (kernel); anuncia también `mesh point` y `channel_switch` |
+| `wtenda` | MAC 02:00:00:00:00:03 | MAC 02:00:00:00:00:04 |
+| nexmon | 7.45.189 en `wlan0` (original 7.45.286 en `~/backups_sec3/firmware_*`) | Ídem (`~/backups_sec4/firmware_*`) |
+| Alimentación | `throttled=0x0` | ⚠️ **`throttled=0x50000`** (ha habido falta de tensión): cambiar la fuente |
+
+- La regla `/etc/systemd/network/10-wtenda.link` de SEC3/SEC4 es `Type=wlan` + `Property=ID_BUS=usb`, válida para cualquier WiFi USB. En SEC1/SEC2 es `Driver=usb`, que solo encaja con el Tenda (con `rtw88`/`mt76` el driver de la interfaz no es `usb`).
+- `wlan0` y `wtenda` fuera de NetworkManager (`/etc/NetworkManager/conf.d/99-sec-unmanaged.conf`). Kernel retenido con `apt-mark hold`. chrony como nodo; en casa se añadió `time.cloudflare.com` en caliente (no persiste); SEC4 sin internet no tiene fuente de hora.
+- Instalados `iperf3`, `tcpdump`, `~/sensado/venv` (scipy, matplotlib, CSIKit, nexcsi) y `~/sensado/{csi,red}` del repo (con el `captura.sh` y `csi_espectrograma.py` del #23). Sin `hostapd`/`dnsmasq` (son clientes).
+- Pruebas de CSI contra el router de casa (canal 4/20, `6c:4f:89:67:91:71`): por separado, SEC3 731 y SEC4 1351 tramas en 15 s; **simultánea** (30 s, ping solo desde SEC3), 2966 y 2924 tramas, de ellas **2878 la misma trama en las dos** (97–98 %). El reloj de SEC4 (sin fuente de hora) iba 77 ms por detrás. Ver `docs/resultados/R3_sec3_sec4_20261201/`.
+- Copias de seguridad en `~/backups_sec3/` y `~/backups_sec4/`; diagnósticos en `~/diag/` (siguiente libre: 06 en ambas).
+
 ## Hardware disponible
 
 | Equipo | Cant. | Estado |
 | --- | --- | --- |
-| Raspberry Pi 4B | 4 | SEC1 y SEC2 configuradas (estrella + CSI) |
+| Raspberry Pi 4B | 4 | SEC1 y SEC2 configuradas (estrella + CSI); SEC3 y SEC4 preparadas como clientes (01/12) |
 | Tenda U11 (AIC8800D80) | 2 | Uno en cada nodo. **Como AP (SEC1): estable** (5 min sin errores; 48–67 Mbit/s). Como cliente (managed): OK, escanea 2,4/5 GHz. **Mesh point: el firmware se cuelga** en `mesh join` con los firmwares MCU0 y MCU1, en 5 y 2,4 GHz. **Sin IBSS.** AP y monitor anunciados, **sin probar** |
-| TP-Link USB (modelo por confirmar; driver rtw88_8822bu) | 1 | IBSS funcionó con batman en SEC2; no soporta 802.11s |
-| Dongle de un compañero | 1 | Desconocido: sin evaluar |
+| TP-Link USB `2357:0138` (driver rtw88_8822bu) | 1 | En SEC3 como `wtenda`. IBSS funcionó con batman en SEC2; no soporta 802.11s |
+| TP-Link Archer T2U (MT7610U, mt76x0u) | 1 | En SEC4 como `wtenda`. Anuncia mesh point y channel_switch (sin probar) |
 
 Para 802.11s: buscar un dongle con driver mac80211 probado en mesh (por ejemplo mt7612u / mt7921au / ath9k_htc) y **probar de verdad `iw … mesh join`**: que `iw phy` anuncie `mesh point` no basta.
 
