@@ -131,7 +131,8 @@ def main():
         fig, ax = plt.subplots(figsize=(10, 6))
         im = ax.pcolormesh(tiempos, freqs_mhz, M, shading="nearest", cmap="viridis")
         ax.set_xlabel("tiempo (s)"); ax.set_ylabel("frecuencia (MHz)")
-        ax.set_title(f"Canal {a.canal} ({a.ancho/1e6:.0f} MHz), ganancia {a.ganancia:g} dB")
+        ax.set_title(f"Canal {a.canal} ({f_centro(a.canal)/1e6:.1f} MHz centro, {a.ancho/1e6:.0f} MHz de ancho), "
+                     f"ganancia {a.ganancia:g} dB")
         fig.colorbar(im, ax=ax, label="dB (relativo, no calibrado)")
         fig.tight_layout(); fig.savefig(f"{base}.png", dpi=130)
         print(f"Guardado {base}.png", file=sys.stderr)
