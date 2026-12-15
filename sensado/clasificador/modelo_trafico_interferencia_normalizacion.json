@@ -1,0 +1,9 @@
+{
+  "media": -63.34058380126953,
+  "desv": 11.98984146118164,
+  "bins_freq_destino": 128,
+  "clases": [
+    "trafico",
+    "interferencia"
+  ]
+}
