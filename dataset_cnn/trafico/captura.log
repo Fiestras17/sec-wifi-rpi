@@ -1,0 +1,550 @@
+=== 20:29:20 trafico 0001 ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.58 s  bloque 2/10  t= 0.97 s  bloque 3/10  t= 1.33 s  bloque 4/10  t= 1.72 s  bloque 5/10  t= 2.11 s  bloque 6/10  t= 2.52 s  bloque 7/10  t= 2.93 s  bloque 8/10  t= 3.33 s  bloque 9/10  t= 3.73 s  bloque 10/10  t= 4.13 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0001.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.2 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0001.png
+=== 20:29:27 trafico 0002 ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.75 s  bloque 8/10  t= 3.17 s  bloque 9/10  t= 3.56 s  bloque 10/10  t= 3.95 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0002.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0002.png
+=== 20:29:35 trafico 0003 ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.75 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0003.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0003.png
+=== 20:29:42 trafico 0004 ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.14 s  bloque 9/10  t= 3.52 s  bloque 10/10  t= 3.94 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0004.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0004.png
+=== 20:29:49 trafico 0005 ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.14 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0005.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0005.png
+=== 21:20:16 trafico 0006 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.29 s  bloque 4/10  t= 1.66 s  bloque 5/10  t= 2.04 s  bloque 6/10  t= 2.42 s  bloque 7/10  t= 2.81 s  bloque 8/10  t= 3.19 s  bloque 9/10  t= 3.57 s  bloque 10/10  t= 3.96 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0006_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0006_g40.png
+=== 21:20:23 trafico 0007 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.91 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0007_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0007_g25.png
+=== 21:20:31 trafico 0008 ganancia=10dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 10 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.52 s  bloque 10/10  t= 3.91 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0008_g10.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0008_g10.png
+=== 21:20:38 trafico 0009 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.93 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0009_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0009_g40.png
+=== 21:20:45 trafico 0010 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.78 s  bloque 8/10  t= 3.17 s  bloque 9/10  t= 3.55 s  bloque 10/10  t= 3.94 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0010_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0010_g25.png
+=== 21:25:37 trafico 0011 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.98 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.75 s  bloque 8/10  t= 3.13 s  bloque 9/10  t= 3.51 s  bloque 10/10  t= 3.89 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0011_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0011_g40.png
+=== 21:25:44 trafico 0012 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.14 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.91 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0012_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0012_g25.png
+=== 21:25:51 trafico 0013 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.60 s  bloque 5/10  t= 1.98 s  bloque 6/10  t= 2.36 s  bloque 7/10  t= 2.74 s  bloque 8/10  t= 3.12 s  bloque 9/10  t= 3.51 s  bloque 10/10  t= 3.89 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0013_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0013_g40.png
+=== 21:25:58 trafico 0014 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.14 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.95 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0014_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0014_g25.png
+=== 21:26:05 trafico 0015 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.98 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.74 s  bloque 8/10  t= 3.13 s  bloque 9/10  t= 3.51 s  bloque 10/10  t= 3.89 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0015_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0015_g40.png
+=== 21:26:12 trafico 0016 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.93 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0016_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0016_g25.png
+=== 21:26:20 trafico 0017 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.40 s  bloque 7/10  t= 2.78 s  bloque 8/10  t= 3.17 s  bloque 9/10  t= 3.55 s  bloque 10/10  t= 3.93 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0017_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0017_g40.png
+=== 21:26:27 trafico 0018 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.98 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.75 s  bloque 8/10  t= 3.13 s  bloque 9/10  t= 3.51 s  bloque 10/10  t= 3.90 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0018_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0018_g25.png
+=== 21:26:34 trafico 0019 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.75 s  bloque 8/10  t= 3.18 s  bloque 9/10  t= 3.56 s  bloque 10/10  t= 3.95 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0019_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0019_g40.png
+=== 21:26:41 trafico 0020 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.91 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0020_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0020_g25.png
+=== 21:26:48 trafico 0021 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.60 s  bloque 5/10  t= 1.97 s  bloque 6/10  t= 2.36 s  bloque 7/10  t= 2.74 s  bloque 8/10  t= 3.13 s  bloque 9/10  t= 3.50 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0021_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0021_g40.png
+=== 21:26:56 trafico 0022 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.04 s  bloque 6/10  t= 2.45 s  bloque 7/10  t= 2.82 s  bloque 8/10  t= 3.21 s  bloque 9/10  t= 3.59 s  bloque 10/10  t= 3.97 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0022_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0022_g25.png
+=== 21:27:03 trafico 0023 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.75 s  bloque 8/10  t= 3.14 s  bloque 9/10  t= 3.51 s  bloque 10/10  t= 3.90 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0023_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0023_g40.png
+=== 21:27:10 trafico 0024 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.14 s  bloque 9/10  t= 3.51 s  bloque 10/10  t= 3.91 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0024_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0024_g25.png
+=== 21:27:17 trafico 0025 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.75 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.52 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0025_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0025_g40.png
+=== 21:27:24 trafico 0026 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.23 s  bloque 4/10  t= 1.60 s  bloque 5/10  t= 1.98 s  bloque 6/10  t= 2.36 s  bloque 7/10  t= 2.74 s  bloque 8/10  t= 3.12 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.93 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0026_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0026_g25.png
+=== 21:27:32 trafico 0027 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.52 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0027_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0027_g40.png
+=== 21:27:39 trafico 0028 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.40 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.55 s  bloque 10/10  t= 3.93 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0028_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0028_g25.png
+=== 21:27:46 trafico 0029 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.93 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0029_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0029_g40.png
+=== 21:27:53 trafico 0030 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.40 s  bloque 7/10  t= 2.78 s  bloque 8/10  t= 3.17 s  bloque 9/10  t= 3.55 s  bloque 10/10  t= 3.94 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0030_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0030_g25.png
+=== 21:28:00 trafico 0031 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.79 s  bloque 8/10  t= 3.18 s  bloque 9/10  t= 3.56 s  bloque 10/10  t= 3.94 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0031_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0031_g40.png
+=== 21:28:08 trafico 0032 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.14 s  bloque 9/10  t= 3.52 s  bloque 10/10  t= 3.90 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0032_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0032_g25.png
+=== 21:28:15 trafico 0033 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.75 s  bloque 8/10  t= 3.14 s  bloque 9/10  t= 3.52 s  bloque 10/10  t= 3.90 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0033_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0033_g40.png
+=== 21:28:22 trafico 0034 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0034_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0034_g25.png
+=== 21:28:29 trafico 0035 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.98 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.74 s  bloque 8/10  t= 3.14 s  bloque 9/10  t= 3.51 s  bloque 10/10  t= 3.90 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0035_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0035_g40.png
+=== 21:28:36 trafico 0036 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0036_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0036_g25.png
+=== 21:28:43 trafico 0037 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.94 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0037_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0037_g40.png
+=== 21:28:51 trafico 0038 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0038_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0038_g25.png
+=== 21:28:58 trafico 0039 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.17 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.93 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0039_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0039_g40.png
+=== 21:29:05 trafico 0040 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0040_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0040_g25.png
+=== 21:29:12 trafico 0041 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0041_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0041_g40.png
+=== 21:29:19 trafico 0042 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0042_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0042_g25.png
+=== 21:29:27 trafico 0043 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0043_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0043_g40.png
+=== 21:29:34 trafico 0044 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.14 s  bloque 9/10  t= 3.52 s  bloque 10/10  t= 3.91 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0044_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0044_g25.png
+=== 21:29:41 trafico 0045 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.93 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0045_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0045_g40.png
+=== 21:29:48 trafico 0046 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.60 s  bloque 5/10  t= 1.98 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.75 s  bloque 8/10  t= 3.13 s  bloque 9/10  t= 3.51 s  bloque 10/10  t= 3.90 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0046_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0046_g25.png
+=== 21:29:55 trafico 0047 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0047_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0047_g40.png
+=== 21:30:03 trafico 0048 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.75 s  bloque 8/10  t= 3.13 s  bloque 9/10  t= 3.51 s  bloque 10/10  t= 3.90 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0048_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0048_g25.png
+=== 21:30:10 trafico 0049 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0049_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0049_g40.png
+=== 21:30:17 trafico 0050 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0050_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0050_g25.png
+=== 21:30:24 trafico 0051 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.02 s  bloque 6/10  t= 2.41 s  bloque 7/10  t= 2.79 s  bloque 8/10  t= 3.18 s  bloque 9/10  t= 3.56 s  bloque 10/10  t= 3.95 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0051_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0051_g40.png
+=== 21:30:31 trafico 0052 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.02 s  bloque 6/10  t= 2.41 s  bloque 7/10  t= 2.79 s  bloque 8/10  t= 3.19 s  bloque 9/10  t= 3.58 s  bloque 10/10  t= 3.98 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0052_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0052_g25.png
+=== 21:30:39 trafico 0053 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.64 s  bloque 5/10  t= 2.02 s  bloque 6/10  t= 2.41 s  bloque 7/10  t= 2.79 s  bloque 8/10  t= 3.18 s  bloque 9/10  t= 3.56 s  bloque 10/10  t= 3.95 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0053_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0053_g40.png
+=== 21:30:46 trafico 0054 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.93 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0054_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0054_g25.png
+=== 21:30:53 trafico 0055 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.91 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0055_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0055_g40.png
+=== 21:31:00 trafico 0056 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.91 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0056_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0056_g25.png
+=== 21:31:07 trafico 0057 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.93 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0057_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0057_g40.png
+=== 21:31:15 trafico 0058 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0058_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0058_g25.png
+=== 21:31:22 trafico 0059 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.93 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0059_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0059_g40.png
+=== 21:31:29 trafico 0060 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0060_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0060_g25.png
+=== 21:31:36 trafico 0061 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.92 s  bloque 3/10  t= 1.27 s  bloque 4/10  t= 1.64 s  bloque 5/10  t= 2.02 s  bloque 6/10  t= 2.41 s  bloque 7/10  t= 2.79 s  bloque 8/10  t= 3.18 s  bloque 9/10  t= 3.56 s  bloque 10/10  t= 3.95 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0061_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0061_g40.png
+=== 21:31:44 trafico 0062 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0062_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0062_g25.png
+=== 21:31:51 trafico 0063 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.91 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0063_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0063_g40.png
+=== 21:31:58 trafico 0064 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.93 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0064_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0064_g25.png
+=== 21:32:05 trafico 0065 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0065_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0065_g40.png
+=== 21:32:12 trafico 0066 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.74 s  bloque 8/10  t= 3.12 s  bloque 9/10  t= 3.50 s  bloque 10/10  t= 3.89 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0066_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0066_g25.png
+=== 21:32:20 trafico 0067 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.93 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0067_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0067_g40.png
+=== 21:32:27 trafico 0068 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.40 s  bloque 7/10  t= 2.78 s  bloque 8/10  t= 3.18 s  bloque 9/10  t= 3.56 s  bloque 10/10  t= 3.96 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0068_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0068_g25.png
+=== 21:32:34 trafico 0069 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.93 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0069_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0069_g40.png
+=== 21:32:41 trafico 0070 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.75 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0070_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0070_g25.png
+=== 21:32:48 trafico 0071 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.75 s  bloque 8/10  t= 3.14 s  bloque 9/10  t= 3.52 s  bloque 10/10  t= 3.91 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0071_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0071_g40.png
+=== 21:32:55 trafico 0072 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.60 s  bloque 5/10  t= 1.98 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.75 s  bloque 8/10  t= 3.14 s  bloque 9/10  t= 3.52 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0072_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0072_g25.png
+=== 21:33:03 trafico 0073 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.14 s  bloque 9/10  t= 3.52 s  bloque 10/10  t= 3.90 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0073_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0073_g40.png
+=== 21:33:10 trafico 0074 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.27 s  bloque 4/10  t= 1.64 s  bloque 5/10  t= 2.02 s  bloque 6/10  t= 2.41 s  bloque 7/10  t= 2.79 s  bloque 8/10  t= 3.18 s  bloque 9/10  t= 3.56 s  bloque 10/10  t= 3.97 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0074_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0074_g25.png
+=== 21:33:17 trafico 0075 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.98 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0075_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0075_g40.png
+=== 21:33:24 trafico 0076 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0076_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0076_g25.png
+=== 21:33:32 trafico 0077 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.14 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0077_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0077_g40.png
+=== 21:33:39 trafico 0078 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0078_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0078_g25.png
+=== 21:33:46 trafico 0079 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 2.02 s  bloque 6/10  t= 2.42 s  bloque 7/10  t= 2.80 s  bloque 8/10  t= 3.19 s  bloque 9/10  t= 3.57 s  bloque 10/10  t= 3.96 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0079_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0079_g40.png
+=== 21:33:53 trafico 0080 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 2.02 s  bloque 6/10  t= 2.40 s  bloque 7/10  t= 2.78 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.93 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0080_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0080_g25.png
+=== 21:34:00 trafico 0081 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.75 s  bloque 8/10  t= 3.14 s  bloque 9/10  t= 3.51 s  bloque 10/10  t= 3.90 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0081_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0081_g40.png
+=== 21:34:08 trafico 0082 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.93 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0082_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0082_g25.png
+=== 21:34:15 trafico 0083 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0083_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0083_g40.png
+=== 21:34:22 trafico 0084 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.92 s  bloque 3/10  t= 1.27 s  bloque 4/10  t= 1.64 s  bloque 5/10  t= 2.02 s  bloque 6/10  t= 2.41 s  bloque 7/10  t= 2.79 s  bloque 8/10  t= 3.17 s  bloque 9/10  t= 3.55 s  bloque 10/10  t= 3.94 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0084_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0084_g25.png
+=== 21:34:29 trafico 0085 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.51 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.52 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0085_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0085_g40.png
+=== 21:34:36 trafico 0086 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.96 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0086_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0086_g25.png
+=== 21:34:44 trafico 0087 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0087_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0087_g40.png
+=== 21:34:51 trafico 0088 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0088_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0088_g25.png
+=== 21:34:58 trafico 0089 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0089_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0089_g40.png
+=== 21:35:05 trafico 0090 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.93 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0090_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0090_g25.png
+=== 21:35:13 trafico 0091 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.40 s  bloque 7/10  t= 2.78 s  bloque 8/10  t= 3.17 s  bloque 9/10  t= 3.56 s  bloque 10/10  t= 3.94 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0091_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0091_g40.png
+=== 21:35:20 trafico 0092 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.41 s  bloque 7/10  t= 2.79 s  bloque 8/10  t= 3.20 s  bloque 9/10  t= 3.58 s  bloque 10/10  t= 3.97 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0092_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0092_g25.png
+=== 21:35:27 trafico 0093 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.64 s  bloque 5/10  t= 2.02 s  bloque 6/10  t= 2.41 s  bloque 7/10  t= 2.79 s  bloque 8/10  t= 3.18 s  bloque 9/10  t= 3.59 s  bloque 10/10  t= 4.00 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0093_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0093_g40.png
+=== 21:35:34 trafico 0094 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.78 s  bloque 8/10  t= 3.17 s  bloque 9/10  t= 3.55 s  bloque 10/10  t= 3.94 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0094_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0094_g25.png
+=== 21:35:42 trafico 0095 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.64 s  bloque 5/10  t= 2.02 s  bloque 6/10  t= 2.41 s  bloque 7/10  t= 2.79 s  bloque 8/10  t= 3.18 s  bloque 9/10  t= 3.56 s  bloque 10/10  t= 3.96 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0095_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0095_g40.png
+=== 21:35:49 trafico 0096 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0096_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0096_g25.png
+=== 21:35:56 trafico 0097 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.40 s  bloque 7/10  t= 2.78 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.93 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0097_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0097_g40.png
+=== 21:36:03 trafico 0098 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.27 s  bloque 4/10  t= 1.64 s  bloque 5/10  t= 2.02 s  bloque 6/10  t= 2.41 s  bloque 7/10  t= 2.81 s  bloque 8/10  t= 3.21 s  bloque 9/10  t= 3.59 s  bloque 10/10  t= 3.98 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0098_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0098_g25.png
+=== 21:36:11 trafico 0099 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.93 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0099_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0099_g40.png
+=== 21:36:18 trafico 0100 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.02 s  bloque 6/10  t= 2.40 s  bloque 7/10  t= 2.78 s  bloque 8/10  t= 3.18 s  bloque 9/10  t= 3.56 s  bloque 10/10  t= 3.95 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0100_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0100_g25.png
+=== 21:36:25 trafico 0101 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.98 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.75 s  bloque 8/10  t= 3.14 s  bloque 9/10  t= 3.52 s  bloque 10/10  t= 3.91 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0101_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0101_g40.png
+=== 21:36:32 trafico 0102 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.94 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0102_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0102_g25.png
+=== 21:36:40 trafico 0103 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.64 s  bloque 5/10  t= 2.02 s  bloque 6/10  t= 2.41 s  bloque 7/10  t= 2.79 s  bloque 8/10  t= 3.18 s  bloque 9/10  t= 3.57 s  bloque 10/10  t= 3.96 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0103_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0103_g40.png
+=== 21:36:47 trafico 0104 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.41 s  bloque 7/10  t= 2.79 s  bloque 8/10  t= 3.18 s  bloque 9/10  t= 3.57 s  bloque 10/10  t= 3.96 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0104_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0104_g25.png
+=== 21:36:54 trafico 0105 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.41 s  bloque 7/10  t= 2.78 s  bloque 8/10  t= 3.17 s  bloque 9/10  t= 3.55 s  bloque 10/10  t= 3.93 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0105_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0105_g40.png
+=== 21:37:01 trafico 0106 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.40 s  bloque 7/10  t= 2.78 s  bloque 8/10  t= 3.18 s  bloque 9/10  t= 3.56 s  bloque 10/10  t= 3.96 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0106_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0106_g25.png
+=== 21:37:09 trafico 0107 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.20 s  bloque 9/10  t= 3.58 s  bloque 10/10  t= 3.97 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0107_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0107_g40.png
+=== 21:37:16 trafico 0108 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.02 s  bloque 6/10  t= 2.41 s  bloque 7/10  t= 2.79 s  bloque 8/10  t= 3.18 s  bloque 9/10  t= 3.56 s  bloque 10/10  t= 3.95 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0108_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0108_g25.png
+=== 21:37:23 trafico 0109 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.93 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0109_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0109_g40.png
+=== 21:37:30 trafico 0110 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0110_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/trafico/trafico_0110_g25.png

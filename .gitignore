@@ -16,7 +16,6 @@ _original/
 # Claude Code local
 .claude/settings.local.json
 
-# Dataset de capturas (binario, se regenera con capturar_dataset.sh / capturar_validacion.sh)
-dataset_cnn/
+# Dataset de validacion (deliberadamente fuera del entrenamiento, se regenera con capturar_muestras.sh)
 dataset_val*/
 
