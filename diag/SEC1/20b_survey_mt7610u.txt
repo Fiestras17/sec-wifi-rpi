@@ -1,0 +1,206 @@
+=== Diag 20b 2026-12-02 16:40:51 SEC1: Archer T2U (MT7610U) recien conectado, aun como wlan1 (sin sudo, solo lectura)
+Bus 001 Device 007: ID 148f:761a Ralink Technology, Corp. MT7610U ("Archer T2U" 2.4G+5G WLAN Adapter
+--- driver: mt76x0u
+		 * AP
+		 * channel_switch
+--- iw dev wlan1 survey dump (datos del ultimo escaneo de NetworkManager)
+Survey data from wlan1
+	frequency:			2412 MHz
+	channel active time:		50406 ms
+	channel busy time:		2677 ms
+	channel transmit time:		0 ms
+Survey data from wlan1
+	frequency:			2417 MHz
+	channel active time:		64 ms
+	channel busy time:		5 ms
+	channel transmit time:		0 ms
+Survey data from wlan1
+	frequency:			2422 MHz
+	channel active time:		65 ms
+	channel busy time:		2 ms
+	channel transmit time:		0 ms
+Survey data from wlan1
+	frequency:			2427 MHz
+	channel active time:		65 ms
+	channel busy time:		4 ms
+	channel transmit time:		0 ms
+Survey data from wlan1
+	frequency:			2432 MHz
+	channel active time:		65 ms
+	channel busy time:		20 ms
+	channel transmit time:		0 ms
+Survey data from wlan1
+	frequency:			2437 MHz
+	channel active time:		65 ms
+	channel busy time:		35 ms
+	channel transmit time:		0 ms
+Survey data from wlan1
+	frequency:			2442 MHz
+	channel active time:		64 ms
+	channel busy time:		26 ms
+	channel transmit time:		0 ms
+Survey data from wlan1
+	frequency:			2447 MHz
+	channel active time:		65 ms
+	channel busy time:		5 ms
+	channel transmit time:		0 ms
+Survey data from wlan1
+	frequency:			2452 MHz
+	channel active time:		65 ms
+	channel busy time:		3 ms
+	channel transmit time:		0 ms
+Survey data from wlan1
+	frequency:			2457 MHz
+	channel active time:		64 ms
+	channel busy time:		7 ms
+	channel transmit time:		0 ms
+Survey data from wlan1
+	frequency:			2462 MHz
+	channel active time:		64 ms
+	channel busy time:		11 ms
+	channel transmit time:		0 ms
+Survey data from wlan1
+	frequency:			2467 MHz
+	channel active time:		65 ms
+	channel busy time:		14 ms
+	channel transmit time:		0 ms
+Survey data from wlan1
+	frequency:			2472 MHz
+	channel active time:		65 ms
+	channel busy time:		10 ms
+	channel transmit time:		0 ms
+Survey data from wlan1
+	frequency:			5180 MHz
+	channel active time:		67 ms
+	channel busy time:		0 ms
+	channel transmit time:		0 ms
+Survey data from wlan1
+	frequency:			5200 MHz
+	channel active time:		63 ms
+	channel busy time:		0 ms
+	channel transmit time:		0 ms
+Survey data from wlan1
+	frequency:			5220 MHz
+	channel active time:		63 ms
+	channel busy time:		3 ms
+	channel transmit time:		0 ms
+Survey data from wlan1
+	frequency:			5240 MHz
+	channel active time:		63 ms
+	channel busy time:		2 ms
+	channel transmit time:		0 ms
+Survey data from wlan1
+	frequency:			5260 MHz
+	channel active time:		87 ms
+	channel busy time:		2 ms
+	channel transmit time:		0 ms
+Survey data from wlan1
+	frequency:			5280 MHz
+	channel active time:		110 ms
+	channel busy time:		0 ms
+	channel transmit time:		0 ms
+Survey data from wlan1
+	frequency:			5300 MHz
+	channel active time:		82 ms
+	channel busy time:		2 ms
+	channel transmit time:		0 ms
+Survey data from wlan1
+	frequency:			5320 MHz
+	channel active time:		79 ms
+	channel busy time:		2 ms
+	channel transmit time:		0 ms
+Survey data from wlan1
+	frequency:			5500 MHz
+	channel active time:		111 ms
+	channel busy time:		3 ms
+	channel transmit time:		0 ms
+Survey data from wlan1
+	frequency:			5520 MHz
+	channel active time:		111 ms
+	channel busy time:		7 ms
+	channel transmit time:		0 ms
+Survey data from wlan1
+	frequency:			5540 MHz
+	channel active time:		111 ms
+	channel busy time:		38 ms
+	channel transmit time:		0 ms
+Survey data from wlan1
+	frequency:			5560 MHz
+	channel active time:		113 ms
+	channel busy time:		27 ms
+	channel transmit time:		0 ms
+Survey data from wlan1
+	frequency:			5580 MHz
+	channel active time:		110 ms
+	channel busy time:		20 ms
+	channel transmit time:		0 ms
+Survey data from wlan1
+	frequency:			5600 MHz
+	channel active time:		111 ms
+	channel busy time:		1 ms
+	channel transmit time:		0 ms
+Survey data from wlan1
+	frequency:			5620 MHz
+	channel active time:		111 ms
+	channel busy time:		2 ms
+	channel transmit time:		0 ms
+Survey data from wlan1
+	frequency:			5640 MHz
+	channel active time:		110 ms
+	channel busy time:		2 ms
+	channel transmit time:		0 ms
+Survey data from wlan1
+	frequency:			5660 MHz
+	channel active time:		114 ms
+	channel busy time:		38 ms
+	channel transmit time:		0 ms
+Survey data from wlan1
+	frequency:			5680 MHz
+	channel active time:		54 ms
+	channel busy time:		16 ms
+	channel transmit time:		0 ms
+Survey data from wlan1
+	frequency:			5700 MHz
+	channel active time:		110 ms
+	channel busy time:		2 ms
+	channel transmit time:		0 ms
+Survey data from wlan1
+	frequency:			5720 MHz
+	channel active time:		111 ms
+	channel busy time:		0 ms
+	channel transmit time:		0 ms
+Survey data from wlan1
+	frequency:			5745 MHz
+	channel active time:		62 ms
+	channel busy time:		0 ms
+	channel transmit time:		0 ms
+Survey data from wlan1
+	frequency:			5765 MHz
+	channel active time:		63 ms
+	channel busy time:		0 ms
+	channel transmit time:		0 ms
+Survey data from wlan1
+	frequency:			5785 MHz
+	channel active time:		63 ms
+	channel busy time:		0 ms
+	channel transmit time:		0 ms
+Survey data from wlan1
+	frequency:			5805 MHz
+	channel active time:		62 ms
+	channel busy time:		0 ms
+	channel transmit time:		0 ms
+Survey data from wlan1
+	frequency:			5825 MHz
+	channel active time:		62 ms
+	channel busy time:		0 ms
+	channel transmit time:		0 ms
+Survey data from wlan1
+	frequency:			5845 MHz
+	channel active time:		63 ms
+	channel busy time:		4 ms
+	channel transmit time:		0 ms
+Survey data from wlan1
+	frequency:			5865 MHz
+	channel active time:		71 ms
+	channel busy time:		21 ms
+	channel transmit time:		0 ms

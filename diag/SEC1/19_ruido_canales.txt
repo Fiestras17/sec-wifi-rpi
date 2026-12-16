@@ -1,0 +1,27 @@
+=== Diag 19 2026-12-02 16:27:33 SEC1
+wlan0 antes: DOWN
+--- revinfo
+firmware 7.45.189 (nexmon.org/csi: -3)
+ FWID 01-e1db26e2
+vendorid 0x14e4
+deviceid 0x43ab
+radiorev 0x58030b
+chipnum 0x4345
+--- chanspec actual: chanspec: 0x1007, 7
+--- ruido de fondo (dBm), 5 lecturas por canal, 0,3 s entre lecturas
+canal  1 | chanspec chanspec: 0x1001, 1          | ruido: 0 0 0 0 0
+canal  2 | chanspec chanspec: 0x1002, 2          | ruido: 0 0 0 0 0
+canal  3 | chanspec chanspec: 0x1003, 3          | ruido: 0 0 0 0 0
+canal  4 | chanspec chanspec: 0x1004, 4          | ruido: 0 0 0 0 0
+canal  5 | chanspec chanspec: 0x1005, 5          | ruido: 0 0 0 0 0
+canal  6 | chanspec chanspec: 0x1006, 6          | ruido: 0 0 0 0 0
+canal  7 | chanspec chanspec: 0x1007, 7          | ruido: 0 0 0 0 0
+canal  8 | chanspec chanspec: 0x1008, 8          | ruido: 0 0 0 0 0
+canal  9 | chanspec chanspec: 0x1009, 9          | ruido: 0 0 0 0 0
+canal 10 | chanspec chanspec: 0x100a, 10         | ruido: 0 0 0 0 0
+canal 11 | chanspec chanspec: 0x100b, 11         | ruido: 0 0 0 0 0
+canal 12 | chanspec chanspec: 0x100c, 12         | ruido: 0 0 0 0 0
+canal 13 | chanspec chanspec: 0x100d, 13         | ruido: 0 0 0 0 0
+--- iw survey dump wlan0 (arriba)
+wlan0 despues: DOWN
+=== fin 16:28:05

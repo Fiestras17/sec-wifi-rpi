@@ -1,0 +1,82 @@
+=== Diag 21 2026-12-02 16:47:57 SEC1
+--- 1) parar el AP antiguo
+AP parado
+hostapd parado
+--- 2) regla .link
+Copia: /home/proyecto/backups_sec1/link_20261202_164758/10-wtenda.link
+Regla nueva (/etc/systemd/network/10-wtenda.link):
+[Match]
+Type=wlan
+Property=ID_BUS=usb
+
+[Link]
+Name=wtenda
+MACAddress=02:00:00:00:00:01
+Adaptador WiFi USB: wlan1
+OK: wtenda           DOWN           02:00:00:00:00:01 <BROADCAST,MULTICAST> 
+OK: wtenda           DOWN           02:00:00:00:00:01 <BROADCAST,MULTICAST>  driver mt76x0u
+--- 3) ocupacion por canal (2,4 GHz)
+canal  1:  35 % ocupado (6/17 ms)
+canal  2:   9 % ocupado (6/65 ms)
+canal  3:  10 % ocupado (7/64 ms)
+canal  4:  10 % ocupado (7/64 ms)
+canal  5:  41 % ocupado (27/65 ms)
+canal  6:  50 % ocupado (33/65 ms)
+canal  7:  20 % ocupado (13/65 ms)
+canal  8:  26 % ocupado (17/65 ms)
+canal  9:  23 % ocupado (15/65 ms)
+canal 10:  20 % ocupado (13/65 ms)
+canal 11:  35 % ocupado (23/65 ms)
+canal 12:   9 % ocupado (6/64 ms)
+canal 13:   7 % ocupado (5/64 ms)
+--- 4) AP con ACS
+ERROR: hostapd no ha arrancado (estado: sin respuesta). Ultimas lineas del log:
+ACS: Surveys have insufficient data
+ACS: All study options have failed
+Interface initialization failed
+wtenda: interface state ACS->DISABLED
+wtenda: AP-DISABLED 
+ACS: Possibly channel configuration is invalid, please report this along with your config file.
+ACS: Failed to start
+wtenda: AP-DISABLED 
+hostapd_free_hapd_data: Interface wtenda wasn't started
+nl80211: deinit ifname=wtenda disabled_11b_rates=0
+wtenda: interface state DISABLED->DISABLED
+wtenda: interface state DISABLED->DISABLED
+wtenda: AP-DISABLED 
+wtenda: CTRL-EVENT-TERMINATING 
+hostapd_free_hapd_data: Interface wtenda wasn't started
+>>> ACS ha fallado; AP en el canal 1
+AP arriba en canal 1 (g)
+Interface wtenda
+	ifindex 6
+	wdev 0x400000001
+	addr 02:00:00:00:00:01
+	ssid tfg-star
+	type AP
+	wiphy 4
+	channel 1 (2412 MHz), width: 20 MHz, center1: 2412 MHz
+	txpower 17.00 dBm
+	multicast TXQ:
+		qsz-byt	qsz-pkt	flows	drops	marks	overlmt	hashcol	tx-bytes	tx-packets
+		0	0	0	0	0	0	0	0		0
+CSI en este canal: sudo bash /home/proyecto/sensado/red/../csi/csi_setup.sh <MAC|todos> auto
+NTP: chrony sirve la hora del AP en 10.20.0.1 (2026-12-02 16:48:38)
+--- log de hostapd
+ACS: Failed to start
+wtenda: AP-DISABLED 
+hostapd_free_hapd_data: Interface wtenda wasn't started
+nl80211: deinit ifname=wtenda disabled_11b_rates=0
+wtenda: interface state DISABLED->DISABLED
+wtenda: interface state DISABLED->DISABLED
+wtenda: AP-DISABLED 
+wtenda: CTRL-EVENT-TERMINATING 
+hostapd_free_hapd_data: Interface wtenda wasn't started
+wtenda: interface state UNINITIALIZED->COUNTRY_UPDATE
+wtenda: interface state COUNTRY_UPDATE->ENABLED
+wtenda: AP-ENABLED 
+--- 5) nexmon en el canal del AP
+auto: wtenda esta en el canal 1 -> 1/20
+CSI: wlan0 canal 1/20, emisor(es) 02:00:00:00:00:02, params ARABEQAAAQACAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAA==
+chanspec: 0x1001, 1
+=== fin 16:48:38

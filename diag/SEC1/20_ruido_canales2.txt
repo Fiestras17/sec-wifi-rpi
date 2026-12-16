@@ -1,0 +1,34 @@
+=== Diag 20 2026-12-02 16:29:48 SEC1
+wlan0 antes: DOWN
+monitor antes: monitor: 0 | promisc antes: promisc: 0
+
+################ canal 1
+chanspec: chanspec: 0x1001, 1
+A0) ruido normal:     0 0 0
+A1) ruido monitor=1:  0 0 0
+A2) ruido promisc=1:  0 0 0
+B) chanim_stats (hex):
+C1) contadores t=0:
+C2) contadores t=2s, solo los que cambian:
+C0) formato completo de -w (solo canal 1):
+
+################ canal 6
+chanspec: chanspec: 0x1006, 6
+A0) ruido normal:     0 0 0
+A1) ruido monitor=1:  0 0 0
+A2) ruido promisc=1:  0 0 0
+B) chanim_stats (hex):
+C1) contadores t=0:
+C2) contadores t=2s, solo los que cambian:
+
+################ canal 11
+chanspec: chanspec: 0x100b, 11
+A0) ruido normal:     0 0 0
+A1) ruido monitor=1:  0 0 0
+A2) ruido promisc=1:  0 0 0
+B) chanim_stats (hex):
+C1) contadores t=0:
+C2) contadores t=2s, solo los que cambian:
+
+wlan0 despues: DOWN
+=== fin 16:30:48
