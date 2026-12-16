@@ -1,0 +1,830 @@
+=== 20:30:07 interferencia 0001 ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.98 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.75 s  bloque 8/10  t= 3.14 s  bloque 9/10  t= 3.52 s  bloque 10/10  t= 3.91 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0001.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0001.png
+=== 20:30:15 interferencia 0002 ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.60 s  bloque 5/10  t= 1.98 s  bloque 6/10  t= 2.36 s  bloque 7/10  t= 2.74 s  bloque 8/10  t= 3.13 s  bloque 9/10  t= 3.50 s  bloque 10/10  t= 3.89 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0002.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0002.png
+=== 20:30:22 interferencia 0003 ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.14 s  bloque 9/10  t= 3.52 s  bloque 10/10  t= 3.90 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0003.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0003.png
+=== 20:30:29 interferencia 0004 ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.14 s  bloque 9/10  t= 3.52 s  bloque 10/10  t= 3.90 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0004.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0004.png
+=== 20:30:36 interferencia 0005 ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.93 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0005.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0005.png
+=== 21:22:20 interferencia 0006 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.98 s  bloque 6/10  t= 2.36 s  bloque 7/10  t= 2.74 s  bloque 8/10  t= 3.12 s  bloque 9/10  t= 3.49 s  bloque 10/10  t= 3.88 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0006_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0006_g40.png
+=== 21:22:27 interferencia 0007 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.14 s  bloque 9/10  t= 3.52 s  bloque 10/10  t= 3.90 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0007_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0007_g25.png
+=== 21:22:34 interferencia 0008 ganancia=10dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 10 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.98 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.75 s  bloque 8/10  t= 3.14 s  bloque 9/10  t= 3.51 s  bloque 10/10  t= 3.90 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0008_g10.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0008_g10.png
+=== 21:22:41 interferencia 0009 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0009_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0009_g40.png
+=== 21:22:48 interferencia 0010 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.35 s  bloque 7/10  t= 2.70 s  bloque 8/10  t= 3.04 s  bloque 9/10  t= 3.42 s  bloque 10/10  t= 3.80 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0010_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 3.9 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0010_g25.png
+=== 21:38:16 interferencia 0011 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0011_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0011_g40.png
+=== 21:38:23 interferencia 0012 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.98 s  bloque 6/10  t= 2.36 s  bloque 7/10  t= 2.73 s  bloque 8/10  t= 3.12 s  bloque 9/10  t= 3.50 s  bloque 10/10  t= 3.89 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0012_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0012_g25.png
+=== 21:38:31 interferencia 0013 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.60 s  bloque 5/10  t= 1.98 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.75 s  bloque 8/10  t= 3.13 s  bloque 9/10  t= 3.51 s  bloque 10/10  t= 3.89 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0013_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0013_g40.png
+=== 21:38:38 interferencia 0014 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.14 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.91 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0014_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0014_g25.png
+=== 21:38:45 interferencia 0015 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.64 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.72 s  bloque 8/10  t= 3.06 s  bloque 9/10  t= 3.45 s  bloque 10/10  t= 3.82 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0015_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 3.9 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0015_g40.png
+=== 21:38:52 interferencia 0016 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.75 s  bloque 8/10  t= 3.13 s  bloque 9/10  t= 3.51 s  bloque 10/10  t= 3.90 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0016_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0016_g25.png
+=== 21:38:59 interferencia 0017 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.60 s  bloque 5/10  t= 1.97 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.74 s  bloque 8/10  t= 3.12 s  bloque 9/10  t= 3.49 s  bloque 10/10  t= 3.88 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0017_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0017_g40.png
+=== 21:39:06 interferencia 0018 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.52 s  bloque 10/10  t= 3.90 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0018_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0018_g25.png
+=== 21:39:14 interferencia 0019 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.73 s  bloque 8/10  t= 3.08 s  bloque 9/10  t= 3.47 s  bloque 10/10  t= 3.85 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0019_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0019_g40.png
+=== 21:39:21 interferencia 0020 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.35 s  bloque 7/10  t= 2.70 s  bloque 8/10  t= 3.05 s  bloque 9/10  t= 3.44 s  bloque 10/10  t= 3.82 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0020_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 3.9 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0020_g25.png
+=== 21:39:28 interferencia 0021 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.98 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.74 s  bloque 8/10  t= 3.13 s  bloque 9/10  t= 3.51 s  bloque 10/10  t= 3.90 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0021_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0021_g40.png
+=== 21:39:35 interferencia 0022 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.98 s  bloque 6/10  t= 2.36 s  bloque 7/10  t= 2.74 s  bloque 8/10  t= 3.13 s  bloque 9/10  t= 3.50 s  bloque 10/10  t= 3.89 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0022_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0022_g25.png
+=== 21:39:42 interferencia 0023 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.75 s  bloque 8/10  t= 3.14 s  bloque 9/10  t= 3.52 s  bloque 10/10  t= 3.93 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0023_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0023_g40.png
+=== 21:39:49 interferencia 0024 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0024_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0024_g25.png
+=== 21:39:56 interferencia 0025 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.40 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0025_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0025_g40.png
+=== 21:40:04 interferencia 0026 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.75 s  bloque 8/10  t= 3.14 s  bloque 9/10  t= 3.51 s  bloque 10/10  t= 3.91 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0026_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0026_g25.png
+=== 21:40:11 interferencia 0027 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.35 s  bloque 7/10  t= 2.70 s  bloque 8/10  t= 3.04 s  bloque 9/10  t= 3.43 s  bloque 10/10  t= 3.81 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0027_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 3.9 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0027_g40.png
+=== 21:40:18 interferencia 0028 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.35 s  bloque 7/10  t= 2.70 s  bloque 8/10  t= 3.05 s  bloque 9/10  t= 3.47 s  bloque 10/10  t= 3.86 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0028_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0028_g25.png
+=== 21:40:25 interferencia 0029 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.52 s  bloque 10/10  t= 3.91 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0029_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0029_g40.png
+=== 21:40:32 interferencia 0030 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.36 s  bloque 7/10  t= 2.71 s  bloque 8/10  t= 3.06 s  bloque 9/10  t= 3.44 s  bloque 10/10  t= 3.83 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0030_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 3.9 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0030_g25.png
+=== 21:40:39 interferencia 0031 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.98 s  bloque 6/10  t= 2.36 s  bloque 7/10  t= 2.74 s  bloque 8/10  t= 3.13 s  bloque 9/10  t= 3.50 s  bloque 10/10  t= 3.88 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0031_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0031_g40.png
+=== 21:40:47 interferencia 0032 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.78 s  bloque 8/10  t= 3.17 s  bloque 9/10  t= 3.55 s  bloque 10/10  t= 3.94 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0032_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0032_g25.png
+=== 21:40:54 interferencia 0033 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.91 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0033_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0033_g40.png
+=== 21:41:01 interferencia 0034 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.93 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0034_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0034_g25.png
+=== 21:41:08 interferencia 0035 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.97 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0035_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0035_g40.png
+=== 21:41:15 interferencia 0036 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0036_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0036_g25.png
+=== 21:41:23 interferencia 0037 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.02 s  bloque 6/10  t= 2.43 s  bloque 7/10  t= 2.78 s  bloque 8/10  t= 3.14 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.91 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0037_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0037_g40.png
+=== 21:41:30 interferencia 0038 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.36 s  bloque 7/10  t= 2.71 s  bloque 8/10  t= 3.05 s  bloque 9/10  t= 3.44 s  bloque 10/10  t= 3.82 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0038_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 3.9 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0038_g25.png
+=== 21:41:37 interferencia 0039 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0039_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0039_g40.png
+=== 21:41:44 interferencia 0040 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.19 s  bloque 9/10  t= 3.57 s  bloque 10/10  t= 3.96 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0040_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0040_g25.png
+=== 21:41:52 interferencia 0041 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.93 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0041_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0041_g40.png
+=== 21:41:59 interferencia 0042 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.93 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0042_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0042_g25.png
+=== 21:42:06 interferencia 0043 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.35 s  bloque 7/10  t= 2.71 s  bloque 8/10  t= 3.06 s  bloque 9/10  t= 3.45 s  bloque 10/10  t= 3.83 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0043_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 3.9 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0043_g40.png
+=== 21:42:13 interferencia 0044 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.94 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0044_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0044_g25.png
+=== 21:42:20 interferencia 0045 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.41 s  bloque 7/10  t= 2.79 s  bloque 8/10  t= 3.17 s  bloque 9/10  t= 3.55 s  bloque 10/10  t= 3.94 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0045_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0045_g40.png
+=== 21:42:28 interferencia 0046 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.93 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0046_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0046_g25.png
+=== 21:42:35 interferencia 0047 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.91 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0047_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0047_g40.png
+=== 21:42:42 interferencia 0048 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.40 s  bloque 7/10  t= 2.78 s  bloque 8/10  t= 3.17 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.93 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0048_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0048_g25.png
+=== 21:42:49 interferencia 0049 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.64 s  bloque 5/10  t= 2.03 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.73 s  bloque 8/10  t= 3.09 s  bloque 9/10  t= 3.52 s  bloque 10/10  t= 3.90 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0049_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0049_g40.png
+=== 21:42:56 interferencia 0050 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.98 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.74 s  bloque 8/10  t= 3.13 s  bloque 9/10  t= 3.51 s  bloque 10/10  t= 3.90 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0050_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0050_g25.png
+=== 21:43:04 interferencia 0051 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.02 s  bloque 6/10  t= 2.41 s  bloque 7/10  t= 2.78 s  bloque 8/10  t= 3.17 s  bloque 9/10  t= 3.56 s  bloque 10/10  t= 3.95 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0051_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0051_g40.png
+=== 21:43:11 interferencia 0052 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.04 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.74 s  bloque 8/10  t= 3.09 s  bloque 9/10  t= 3.48 s  bloque 10/10  t= 3.87 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0052_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0052_g25.png
+=== 21:43:18 interferencia 0053 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.65 s  bloque 5/10  t= 2.03 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.74 s  bloque 8/10  t= 3.09 s  bloque 9/10  t= 3.49 s  bloque 10/10  t= 3.87 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0053_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0053_g40.png
+=== 21:43:25 interferencia 0054 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.40 s  bloque 7/10  t= 2.78 s  bloque 8/10  t= 3.17 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.94 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0054_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0054_g25.png
+=== 21:43:33 interferencia 0055 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0055_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0055_g40.png
+=== 21:43:40 interferencia 0056 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.40 s  bloque 7/10  t= 2.78 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.55 s  bloque 10/10  t= 3.94 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0056_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0056_g25.png
+=== 21:43:47 interferencia 0057 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.91 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0057_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0057_g40.png
+=== 21:43:54 interferencia 0058 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.41 s  bloque 7/10  t= 2.79 s  bloque 8/10  t= 3.18 s  bloque 9/10  t= 3.56 s  bloque 10/10  t= 3.95 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0058_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0058_g25.png
+=== 21:44:01 interferencia 0059 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.52 s  bloque 10/10  t= 3.91 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0059_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0059_g40.png
+=== 21:44:09 interferencia 0060 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.17 s  bloque 9/10  t= 3.55 s  bloque 10/10  t= 3.94 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0060_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0060_g25.png
+=== 21:44:16 interferencia 0061 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.94 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0061_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0061_g40.png
+=== 21:44:23 interferencia 0062 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.27 s  bloque 4/10  t= 1.64 s  bloque 5/10  t= 2.02 s  bloque 6/10  t= 2.41 s  bloque 7/10  t= 2.79 s  bloque 8/10  t= 3.18 s  bloque 9/10  t= 3.56 s  bloque 10/10  t= 3.96 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0062_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0062_g25.png
+=== 21:44:30 interferencia 0063 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.65 s  bloque 5/10  t= 2.03 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.74 s  bloque 8/10  t= 3.12 s  bloque 9/10  t= 3.51 s  bloque 10/10  t= 3.88 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0063_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0063_g40.png
+=== 21:44:38 interferencia 0064 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0064_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0064_g25.png
+=== 21:44:45 interferencia 0065 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.95 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0065_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0065_g40.png
+=== 21:44:52 interferencia 0066 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.40 s  bloque 7/10  t= 2.78 s  bloque 8/10  t= 3.17 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.93 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0066_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0066_g25.png
+=== 21:44:59 interferencia 0067 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.65 s  bloque 5/10  t= 2.02 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.73 s  bloque 8/10  t= 3.08 s  bloque 9/10  t= 3.47 s  bloque 10/10  t= 3.85 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0067_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0067_g40.png
+=== 21:45:07 interferencia 0068 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.64 s  bloque 5/10  t= 2.03 s  bloque 6/10  t= 2.41 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.12 s  bloque 9/10  t= 3.51 s  bloque 10/10  t= 3.90 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0068_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0068_g25.png
+=== 21:45:14 interferencia 0069 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.17 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.93 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0069_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0069_g40.png
+=== 21:45:21 interferencia 0070 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.40 s  bloque 7/10  t= 2.78 s  bloque 8/10  t= 3.17 s  bloque 9/10  t= 3.55 s  bloque 10/10  t= 3.94 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0070_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0070_g25.png
+=== 21:45:28 interferencia 0071 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.93 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0071_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0071_g40.png
+=== 21:45:35 interferencia 0072 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0072_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0072_g25.png
+=== 21:45:43 interferencia 0073 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.91 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0073_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0073_g40.png
+=== 21:45:50 interferencia 0074 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.64 s  bloque 5/10  t= 2.02 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.72 s  bloque 8/10  t= 3.07 s  bloque 9/10  t= 3.46 s  bloque 10/10  t= 3.84 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0074_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0074_g25.png
+=== 21:45:57 interferencia 0075 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.54 s  bloque 2/10  t= 0.92 s  bloque 3/10  t= 1.27 s  bloque 4/10  t= 1.64 s  bloque 5/10  t= 2.02 s  bloque 6/10  t= 2.41 s  bloque 7/10  t= 2.79 s  bloque 8/10  t= 3.18 s  bloque 9/10  t= 3.58 s  bloque 10/10  t= 3.97 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0075_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0075_g40.png
+=== 21:46:04 interferencia 0076 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.27 s  bloque 4/10  t= 1.64 s  bloque 5/10  t= 2.02 s  bloque 6/10  t= 2.42 s  bloque 7/10  t= 2.79 s  bloque 8/10  t= 3.18 s  bloque 9/10  t= 3.56 s  bloque 10/10  t= 3.95 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0076_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0076_g25.png
+=== 21:46:12 interferencia 0077 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.52 s  bloque 10/10  t= 3.91 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0077_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0077_g40.png
+=== 21:46:19 interferencia 0078 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0078_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0078_g25.png
+=== 21:46:26 interferencia 0079 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.28 s  bloque 4/10  t= 1.67 s  bloque 5/10  t= 2.05 s  bloque 6/10  t= 2.41 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.13 s  bloque 9/10  t= 3.51 s  bloque 10/10  t= 3.89 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0079_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0079_g40.png
+=== 21:46:33 interferencia 0080 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.40 s  bloque 7/10  t= 2.78 s  bloque 8/10  t= 3.17 s  bloque 9/10  t= 3.55 s  bloque 10/10  t= 3.94 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0080_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0080_g25.png
+=== 21:46:41 interferencia 0081 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.64 s  bloque 5/10  t= 2.02 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.74 s  bloque 8/10  t= 3.09 s  bloque 9/10  t= 3.48 s  bloque 10/10  t= 3.87 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0081_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0081_g40.png
+=== 21:46:48 interferencia 0082 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.14 s  bloque 9/10  t= 3.52 s  bloque 10/10  t= 3.91 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0082_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0082_g25.png
+=== 21:46:55 interferencia 0083 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.64 s  bloque 5/10  t= 2.02 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.72 s  bloque 8/10  t= 3.07 s  bloque 9/10  t= 3.46 s  bloque 10/10  t= 3.84 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0083_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 3.9 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0083_g40.png
+=== 21:47:02 interferencia 0084 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.75 s  bloque 8/10  t= 3.14 s  bloque 9/10  t= 3.52 s  bloque 10/10  t= 3.90 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0084_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0084_g25.png
+=== 21:47:09 interferencia 0085 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.14 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0085_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0085_g40.png
+=== 21:47:16 interferencia 0086 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.55 s  bloque 10/10  t= 3.94 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0086_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0086_g25.png
+=== 21:47:24 interferencia 0087 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.27 s  bloque 4/10  t= 1.64 s  bloque 5/10  t= 2.02 s  bloque 6/10  t= 2.42 s  bloque 7/10  t= 2.80 s  bloque 8/10  t= 3.19 s  bloque 9/10  t= 3.57 s  bloque 10/10  t= 3.96 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0087_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0087_g40.png
+=== 21:47:31 interferencia 0088 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.91 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0088_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0088_g25.png
+=== 21:47:38 interferencia 0089 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.92 s  bloque 3/10  t= 1.27 s  bloque 4/10  t= 1.64 s  bloque 5/10  t= 2.02 s  bloque 6/10  t= 2.41 s  bloque 7/10  t= 2.79 s  bloque 8/10  t= 3.19 s  bloque 9/10  t= 3.57 s  bloque 10/10  t= 3.96 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0089_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0089_g40.png
+=== 21:47:45 interferencia 0090 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.40 s  bloque 7/10  t= 2.78 s  bloque 8/10  t= 3.17 s  bloque 9/10  t= 3.55 s  bloque 10/10  t= 3.96 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0090_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0090_g25.png
+=== 21:47:53 interferencia 0091 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.65 s  bloque 5/10  t= 2.03 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.74 s  bloque 8/10  t= 3.09 s  bloque 9/10  t= 3.48 s  bloque 10/10  t= 3.86 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0091_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0091_g40.png
+=== 21:48:00 interferencia 0092 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.75 s  bloque 8/10  t= 3.14 s  bloque 9/10  t= 3.51 s  bloque 10/10  t= 3.90 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0092_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0092_g25.png
+=== 21:48:07 interferencia 0093 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.64 s  bloque 5/10  t= 2.02 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.12 s  bloque 9/10  t= 3.51 s  bloque 10/10  t= 3.89 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0093_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0093_g40.png
+=== 21:48:14 interferencia 0094 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.40 s  bloque 7/10  t= 2.78 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.93 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0094_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0094_g25.png
+=== 21:48:22 interferencia 0095 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.18 s  bloque 9/10  t= 3.57 s  bloque 10/10  t= 3.96 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0095_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0095_g40.png
+=== 21:48:29 interferencia 0096 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0096_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0096_g25.png
+=== 21:48:36 interferencia 0097 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.27 s  bloque 4/10  t= 1.64 s  bloque 5/10  t= 2.02 s  bloque 6/10  t= 2.42 s  bloque 7/10  t= 2.80 s  bloque 8/10  t= 3.19 s  bloque 9/10  t= 3.57 s  bloque 10/10  t= 3.96 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0097_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0097_g40.png
+=== 21:48:43 interferencia 0098 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.47 s  bloque 7/10  t= 2.84 s  bloque 8/10  t= 3.23 s  bloque 9/10  t= 3.61 s  bloque 10/10  t= 4.00 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0098_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0098_g25.png
+=== 21:48:51 interferencia 0099 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.27 s  bloque 4/10  t= 1.64 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.41 s  bloque 7/10  t= 2.78 s  bloque 8/10  t= 3.17 s  bloque 9/10  t= 3.55 s  bloque 10/10  t= 3.94 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0099_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0099_g40.png
+=== 21:48:58 interferencia 0100 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.04 s  bloque 6/10  t= 2.43 s  bloque 7/10  t= 2.82 s  bloque 8/10  t= 3.20 s  bloque 9/10  t= 3.58 s  bloque 10/10  t= 3.96 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0100_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0100_g25.png
+=== 21:49:05 interferencia 0101 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.66 s  bloque 5/10  t= 2.05 s  bloque 6/10  t= 2.40 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.11 s  bloque 9/10  t= 3.51 s  bloque 10/10  t= 3.88 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0101_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0101_g40.png
+=== 21:49:12 interferencia 0102 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.55 s  bloque 10/10  t= 3.93 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0102_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0102_g25.png
+=== 21:49:20 interferencia 0103 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.65 s  bloque 5/10  t= 2.03 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.73 s  bloque 8/10  t= 3.08 s  bloque 9/10  t= 3.47 s  bloque 10/10  t= 3.85 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0103_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0103_g40.png
+=== 21:49:27 interferencia 0104 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.57 s  bloque 10/10  t= 3.96 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0104_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0104_g25.png
+=== 21:49:34 interferencia 0105 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.52 s  bloque 10/10  t= 3.91 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0105_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0105_g40.png
+=== 21:49:41 interferencia 0106 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.93 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0106_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0106_g25.png
+=== 21:49:48 interferencia 0107 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.92 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.65 s  bloque 5/10  t= 2.06 s  bloque 6/10  t= 2.42 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.12 s  bloque 9/10  t= 3.51 s  bloque 10/10  t= 3.90 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0107_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0107_g40.png
+=== 21:49:56 interferencia 0108 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.40 s  bloque 7/10  t= 2.78 s  bloque 8/10  t= 3.17 s  bloque 9/10  t= 3.55 s  bloque 10/10  t= 3.95 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0108_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0108_g25.png
+=== 21:50:03 interferencia 0109 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.64 s  bloque 5/10  t= 2.02 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.72 s  bloque 8/10  t= 3.07 s  bloque 9/10  t= 3.47 s  bloque 10/10  t= 3.85 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0109_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0109_g40.png
+=== 21:50:10 interferencia 0110 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.40 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.17 s  bloque 9/10  t= 3.55 s  bloque 10/10  t= 3.95 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0110_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_0110_g25.png
+=== 22:44:50 interferencia bw15d0g0 0111 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.23 s  bloque 4/10  t= 1.60 s  bloque 5/10  t= 1.97 s  bloque 6/10  t= 2.36 s  bloque 7/10  t= 2.74 s  bloque 8/10  t= 3.13 s  bloque 9/10  t= 3.51 s  bloque 10/10  t= 3.91 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw15d0g0_0111_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw15d0g0_0111_g40.png
+=== 22:44:57 interferencia bw15d0g0 0112 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw15d0g0_0112_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw15d0g0_0112_g25.png
+=== 22:45:04 interferencia bw15d0g0 0113 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.91 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw15d0g0_0113_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw15d0g0_0113_g40.png
+=== 22:45:12 interferencia bw15d0g0 0114 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.02 s  bloque 6/10  t= 2.40 s  bloque 7/10  t= 2.78 s  bloque 8/10  t= 3.17 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.93 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw15d0g0_0114_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw15d0g0_0114_g25.png
+=== 22:45:44 interferencia bw15d0gn15 0115 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.64 s  bloque 5/10  t= 2.02 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.73 s  bloque 8/10  t= 3.07 s  bloque 9/10  t= 3.46 s  bloque 10/10  t= 3.84 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw15d0gn15_0115_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw15d0gn15_0115_g40.png
+=== 22:45:51 interferencia bw15d0gn15 0116 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.73 s  bloque 8/10  t= 3.08 s  bloque 9/10  t= 3.46 s  bloque 10/10  t= 3.85 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw15d0gn15_0116_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw15d0gn15_0116_g25.png
+=== 22:45:58 interferencia bw15d0gn15 0117 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.35 s  bloque 7/10  t= 2.70 s  bloque 8/10  t= 3.05 s  bloque 9/10  t= 3.43 s  bloque 10/10  t= 3.81 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw15d0gn15_0117_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 3.9 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw15d0gn15_0117_g40.png
+=== 22:46:05 interferencia bw15d0gn15 0118 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.65 s  bloque 5/10  t= 2.02 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.72 s  bloque 8/10  t= 3.10 s  bloque 9/10  t= 3.49 s  bloque 10/10  t= 3.87 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw15d0gn15_0118_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw15d0gn15_0118_g25.png
+=== 22:46:38 interferencia bw10d0gn20 0119 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.36 s  bloque 7/10  t= 2.71 s  bloque 8/10  t= 3.06 s  bloque 9/10  t= 3.45 s  bloque 10/10  t= 3.84 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw10d0gn20_0119_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 3.9 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw10d0gn20_0119_g40.png
+=== 22:46:45 interferencia bw10d0gn20 0120 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.64 s  bloque 5/10  t= 2.02 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.71 s  bloque 8/10  t= 3.06 s  bloque 9/10  t= 3.44 s  bloque 10/10  t= 3.82 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw10d0gn20_0120_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 3.9 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw10d0gn20_0120_g25.png
+=== 22:46:52 interferencia bw10d0gn20 0121 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.64 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.40 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw10d0gn20_0121_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw10d0gn20_0121_g40.png
+=== 22:47:00 interferencia bw10d0gn20 0122 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.64 s  bloque 5/10  t= 2.02 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.72 s  bloque 8/10  t= 3.10 s  bloque 9/10  t= 3.49 s  bloque 10/10  t= 3.87 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw10d0gn20_0122_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw10d0gn20_0122_g25.png
+=== 22:47:31 interferencia bw10dp3g0 0123 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw10dp3g0_0123_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw10dp3g0_0123_g40.png
+=== 22:47:39 interferencia bw10dp3g0 0124 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.02 s  bloque 6/10  t= 2.40 s  bloque 7/10  t= 2.78 s  bloque 8/10  t= 3.17 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.93 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw10dp3g0_0124_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw10dp3g0_0124_g25.png
+=== 22:47:46 interferencia bw10dp3g0 0125 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.98 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.75 s  bloque 8/10  t= 3.13 s  bloque 9/10  t= 3.51 s  bloque 10/10  t= 3.90 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw10dp3g0_0125_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw10dp3g0_0125_g40.png
+=== 22:47:53 interferencia bw10dp3g0 0126 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw10dp3g0_0126_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw10dp3g0_0126_g25.png
+=== 22:48:24 interferencia bw10dn3gn5 0127 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.36 s  bloque 7/10  t= 2.71 s  bloque 8/10  t= 3.06 s  bloque 9/10  t= 3.44 s  bloque 10/10  t= 3.82 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw10dn3gn5_0127_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 3.9 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw10dn3gn5_0127_g40.png
+=== 22:48:32 interferencia bw10dn3gn5 0128 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.34 s  bloque 7/10  t= 2.69 s  bloque 8/10  t= 3.04 s  bloque 9/10  t= 3.43 s  bloque 10/10  t= 3.81 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw10dn3gn5_0128_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 3.9 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw10dn3gn5_0128_g25.png
+=== 22:48:39 interferencia bw10dn3gn5 0129 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.65 s  bloque 5/10  t= 2.03 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.73 s  bloque 8/10  t= 3.08 s  bloque 9/10  t= 3.46 s  bloque 10/10  t= 3.84 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw10dn3gn5_0129_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw10dn3gn5_0129_g40.png
+=== 22:48:46 interferencia bw10dn3gn5 0130 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.65 s  bloque 5/10  t= 2.03 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.72 s  bloque 8/10  t= 3.07 s  bloque 9/10  t= 3.46 s  bloque 10/10  t= 3.84 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw10dn3gn5_0130_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw10dn3gn5_0130_g25.png
+=== 22:49:25 interferencia bw10dn3gn5 0127 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.65 s  bloque 5/10  t= 2.03 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.72 s  bloque 8/10  t= 3.07 s  bloque 9/10  t= 3.46 s  bloque 10/10  t= 3.84 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw10dn3gn5_0127_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw10dn3gn5_0127_g40.png
+=== 22:49:33 interferencia bw10dn3gn5 0128 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.65 s  bloque 5/10  t= 2.04 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.74 s  bloque 8/10  t= 3.09 s  bloque 9/10  t= 3.48 s  bloque 10/10  t= 3.86 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw10dn3gn5_0128_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw10dn3gn5_0128_g25.png
+=== 22:49:40 interferencia bw10dn3gn5 0129 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.65 s  bloque 5/10  t= 2.03 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.74 s  bloque 8/10  t= 3.09 s  bloque 9/10  t= 3.47 s  bloque 10/10  t= 3.85 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw10dn3gn5_0129_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw10dn3gn5_0129_g40.png
+=== 22:49:47 interferencia bw10dn3gn5 0130 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.14 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.91 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw10dn3gn5_0130_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw10dn3gn5_0130_g25.png
+=== 22:57:02 interferencia bw5d0g0 0131 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.60 s  bloque 5/10  t= 1.97 s  bloque 6/10  t= 2.36 s  bloque 7/10  t= 2.73 s  bloque 8/10  t= 3.12 s  bloque 9/10  t= 3.50 s  bloque 10/10  t= 3.88 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw5d0g0_0131_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw5d0g0_0131_g40.png
+=== 22:57:09 interferencia bw5d0g0 0132 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw5d0g0_0132_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw5d0g0_0132_g25.png
+=== 22:57:17 interferencia bw5d0g0 0133 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw5d0g0_0133_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw5d0g0_0133_g40.png
+=== 22:57:24 interferencia bw5d0g0 0134 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.94 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw5d0g0_0134_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw5d0g0_0134_g25.png
+=== 22:58:04 interferencia bw5d0gn10 0135 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.40 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw5d0gn10_0135_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw5d0gn10_0135_g40.png
+=== 22:58:11 interferencia bw5d0gn10 0136 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.75 s  bloque 8/10  t= 3.14 s  bloque 9/10  t= 3.51 s  bloque 10/10  t= 3.89 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw5d0gn10_0136_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw5d0gn10_0136_g25.png
+=== 22:58:18 interferencia bw5d0gn10 0137 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.98 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.74 s  bloque 8/10  t= 3.12 s  bloque 9/10  t= 3.50 s  bloque 10/10  t= 3.88 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw5d0gn10_0137_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw5d0gn10_0137_g40.png
+=== 22:58:25 interferencia bw5d0gn10 0138 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.75 s  bloque 8/10  t= 3.14 s  bloque 9/10  t= 3.51 s  bloque 10/10  t= 3.90 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw5d0gn10_0138_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw5d0gn10_0138_g25.png
+=== 22:59:05 interferencia bw5dn3g0 0139 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.60 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.74 s  bloque 8/10  t= 3.14 s  bloque 9/10  t= 3.51 s  bloque 10/10  t= 3.89 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw5dn3g0_0139_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw5dn3g0_0139_g40.png
+=== 22:59:12 interferencia bw5dn3g0 0140 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.54 s  bloque 10/10  t= 3.93 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw5dn3g0_0140_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw5dn3g0_0140_g25.png
+=== 22:59:19 interferencia bw5dn3g0 0141 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.98 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.75 s  bloque 8/10  t= 3.14 s  bloque 9/10  t= 3.52 s  bloque 10/10  t= 3.91 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw5dn3g0_0141_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw5dn3g0_0141_g40.png
+=== 22:59:26 interferencia bw5dn3g0 0142 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.60 s  bloque 5/10  t= 1.98 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.74 s  bloque 8/10  t= 3.13 s  bloque 9/10  t= 3.51 s  bloque 10/10  t= 3.89 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw5dn3g0_0142_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw5dn3g0_0142_g25.png
+=== 23:00:07 interferencia bw3dp5g0 0143 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.76 s  bloque 8/10  t= 3.14 s  bloque 9/10  t= 3.52 s  bloque 10/10  t= 3.91 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw3dp5g0_0143_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw3dp5g0_0143_g40.png
+=== 23:00:14 interferencia bw3dp5g0 0144 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.75 s  bloque 8/10  t= 3.14 s  bloque 9/10  t= 3.52 s  bloque 10/10  t= 3.91 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw3dp5g0_0144_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw3dp5g0_0144_g25.png
+=== 23:00:22 interferencia bw3dp5g0 0145 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.75 s  bloque 8/10  t= 3.13 s  bloque 9/10  t= 3.51 s  bloque 10/10  t= 3.90 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw3dp5g0_0145_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw3dp5g0_0145_g40.png
+=== 23:00:29 interferencia bw3dp5g0 0146 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.53 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw3dp5g0_0146_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw3dp5g0_0146_g25.png
+=== 23:01:11 interferencia bw3dn5gn10 0147 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.51 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.02 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.72 s  bloque 8/10  t= 3.08 s  bloque 9/10  t= 3.47 s  bloque 10/10  t= 3.85 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw3dn5gn10_0147_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw3dn5gn10_0147_g40.png
+=== 23:01:18 interferencia bw3dn5gn10 0148 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.36 s  bloque 7/10  t= 2.71 s  bloque 8/10  t= 3.07 s  bloque 9/10  t= 3.46 s  bloque 10/10  t= 3.84 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw3dn5gn10_0148_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 3.9 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw3dn5gn10_0148_g25.png
+=== 23:01:25 interferencia bw3dn5gn10 0149 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.64 s  bloque 5/10  t= 2.02 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.72 s  bloque 8/10  t= 3.07 s  bloque 9/10  t= 3.46 s  bloque 10/10  t= 3.84 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw3dn5gn10_0149_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw3dn5gn10_0149_g40.png
+=== 23:01:32 interferencia bw3dn5gn10 0150 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.63 s  bloque 5/10  t= 2.01 s  bloque 6/10  t= 2.35 s  bloque 7/10  t= 2.70 s  bloque 8/10  t= 3.05 s  bloque 9/10  t= 3.44 s  bloque 10/10  t= 3.82 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw3dn5gn10_0150_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 3.9 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw3dn5gn10_0150_g25.png
+=== 23:02:13 interferencia bw3d0gn15 0151 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.75 s  bloque 8/10  t= 3.14 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.92 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw3d0gn15_0151_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw3d0gn15_0151_g40.png
+=== 23:02:20 interferencia bw3d0gn15 0152 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.16 s  bloque 9/10  t= 3.53 s  bloque 10/10  t= 3.93 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw3d0gn15_0152_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw3d0gn15_0152_g25.png
+=== 23:02:27 interferencia bw3d0gn15 0153 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.75 s  bloque 8/10  t= 3.13 s  bloque 9/10  t= 3.51 s  bloque 10/10  t= 3.90 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw3d0gn15_0153_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw3d0gn15_0153_g40.png
+=== 23:02:35 interferencia bw3d0gn15 0154 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.79 s  bloque 8/10  t= 3.18 s  bloque 9/10  t= 3.56 s  bloque 10/10  t= 3.95 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw3d0gn15_0154_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw3d0gn15_0154_g25.png
+=== 23:03:15 interferencia bw2dp7g0 0155 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.89 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.98 s  bloque 6/10  t= 2.36 s  bloque 7/10  t= 2.74 s  bloque 8/10  t= 3.13 s  bloque 9/10  t= 3.50 s  bloque 10/10  t= 3.89 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw2dp7g0_0155_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw2dp7g0_0155_g40.png
+=== 23:03:22 interferencia bw2dp7g0 0156 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.24 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.75 s  bloque 8/10  t= 3.14 s  bloque 9/10  t= 3.52 s  bloque 10/10  t= 3.91 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw2dp7g0_0156_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw2dp7g0_0156_g25.png
+=== 23:03:29 interferencia bw2dp7g0 0157 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.75 s  bloque 8/10  t= 3.15 s  bloque 9/10  t= 3.52 s  bloque 10/10  t= 3.91 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw2dp7g0_0157_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw2dp7g0_0157_g40.png
+=== 23:03:37 interferencia bw2dp7g0 0158 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.17 s  bloque 9/10  t= 3.55 s  bloque 10/10  t= 3.94 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw2dp7g0_0158_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.1 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw2dp7g0_0158_g25.png
+=== 23:04:16 interferencia bw2dn3gn25 0159 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.62 s  bloque 5/10  t= 2.00 s  bloque 6/10  t= 2.39 s  bloque 7/10  t= 2.77 s  bloque 8/10  t= 3.17 s  bloque 9/10  t= 3.55 s  bloque 10/10  t= 3.93 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw2dn3gn25_0159_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw2dn3gn25_0159_g40.png
+=== 23:04:23 interferencia bw2dn3gn25 0160 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.61 s  bloque 5/10  t= 1.99 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.75 s  bloque 8/10  t= 3.13 s  bloque 9/10  t= 3.50 s  bloque 10/10  t= 3.88 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw2dn3gn25_0160_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw2dn3gn25_0160_g25.png
+=== 23:04:30 interferencia bw2dn3gn25 0161 ganancia=40dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 40 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.90 s  bloque 3/10  t= 1.25 s  bloque 4/10  t= 1.64 s  bloque 5/10  t= 2.02 s  bloque 6/10  t= 2.37 s  bloque 7/10  t= 2.72 s  bloque 8/10  t= 3.07 s  bloque 9/10  t= 3.46 s  bloque 10/10  t= 3.84 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw2dn3gn25_0161_g40.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 3.9 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw2dn3gn25_0161_g40.png
+=== 23:04:37 interferencia bw2dn3gn25 0162 ganancia=25dB ===
+Canal 11 (2462 MHz), 20 MHz, ganancia 25 dB, ventana 2048 muestras (102.4 us/fila), 10 bloques de 1048576 muestras (~52.4 ms cada uno)
+  bloque 1/10  t= 0.52 s  bloque 2/10  t= 0.91 s  bloque 3/10  t= 1.26 s  bloque 4/10  t= 1.64 s  bloque 5/10  t= 2.03 s  bloque 6/10  t= 2.38 s  bloque 7/10  t= 2.73 s  bloque 8/10  t= 3.11 s  bloque 9/10  t= 3.49 s  bloque 10/10  t= 3.87 s
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw2dn3gn25_0162_g25.npz (2048 bins x 80 columnas, 0.7 MB sin comprimir, 0.52 s cubiertos de 0.5 s pedidos; tiempo real empleado: 4.0 s, por el ancho de banda del enlace del Pluto)
+Guardado /home/proyecto/dataset_cnn/interferencia/interferencia_bw2dn3gn25_0162_g25.png
