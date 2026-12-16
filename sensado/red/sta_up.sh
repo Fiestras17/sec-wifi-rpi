@@ -1,5 +1,5 @@
 #!/bin/bash
-# Cliente de 'tfg-star' en el Tenda (wtenda), fuera de NetworkManager, con DHCP.
+# Cliente de 'tfg-star' en el adaptador WiFi USB (wtenda), fuera de NetworkManager, con DHCP.
 # wpa_supplicant ligado SOLO a wtenda; no toca el wpa_supplicant de NM ni wlan0.
 # Uso: sudo bash sta_up.sh
 set -e
